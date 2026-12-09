@@ -1,0 +1,91 @@
+
+Circuit 1 cell ppolyf_u and Circuit 2 cell ppolyf_u are black boxes.
+Warning: Equate pins:  cell ppolyf_u is a placeholder, treated as a black box.
+Warning: Equate pins:  cell ppolyf_u is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: ppolyf_u                        |Circuit 2: ppolyf_u                        
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ppolyf_u and ppolyf_u are equivalent.
+
+Circuit 1 cell pfet_03v3 and Circuit 2 cell pfet_03v3 are black boxes.
+Warning: Equate pins:  cell pfet_03v3 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_03v3 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_03v3                       |Circuit 2: pfet_03v3                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_03v3 and pfet_03v3 are equivalent.
+
+Circuit 1 cell cap_nmos_03v3_b and Circuit 2 cell cap_nmos_03v3_b are black boxes.
+Warning: Equate pins:  cell cap_nmos_03v3_b is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_nmos_03v3_b is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_nmos_03v3_b                 |Circuit 2: cap_nmos_03v3_b                 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_nmos_03v3_b and cap_nmos_03v3_b are equivalent.
+
+Circuit 1 cell nfet_03v3 and Circuit 2 cell nfet_03v3 are black boxes.
+Warning: Equate pins:  cell nfet_03v3 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_03v3 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_03v3                       |Circuit 2: nfet_03v3                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_03v3 and nfet_03v3 are equivalent.
+
+Class pll_analog (0):  Merged 76 parallel devices.
+Class pll_analog (0):  Merged 18 series devices.
+Subcircuit summary:
+Circuit 1: pll_analog                      |Circuit 2: pll_analog                      
+-------------------------------------------|-------------------------------------------
+ppolyf_u (22->4)                           |ppolyf_u (4)                               
+pfet_03v3 (96->61)                         |pfet_03v3 (68->61)                         
+cap_nmos_03v3_b (13->2)                    |cap_nmos_03v3_b (13->2)                    
+nfet_03v3 (95->65)                         |nfet_03v3 (68->65)                         
+Number of devices: 132                     |Number of devices: 132                     
+Number of nets: 64                         |Number of nets: 64                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: pll_analog                      |Circuit 2: pll_analog                      
+-------------------------------------------|-------------------------------------------
+cp_trim0                                   |cp_trim0                                   
+pll_en                                     |pll_en                                     
+bias_ref                                   |bias_ref                                   
+vco_div2                                   |vco_div2                                   
+cp_trim1                                   |cp_trim1                                   
+pfd_up                                     |pfd_up                                     
+pfd_dn                                     |pfd_dn                                     
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+vctrl                                      |vctrl                                      
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pll_analog and pll_analog are equivalent.
+
+Final result: Circuits match uniquely.
+.

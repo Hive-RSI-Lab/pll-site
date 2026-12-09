@@ -1,0 +1,38 @@
+{
+ "script": "gate",
+ "gate": "cover",
+ "phase": "P4",
+ "tool": "cover",
+ "input_digest": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+ "status": "pass",
+ "criteria": {
+  "fail_severities": [
+   "error"
+  ],
+  "max_count": 0
+ },
+ "counts": {
+  "total": 0,
+  "by_severity": {},
+  "by_source": {}
+ },
+ "failing_count": 0,
+ "failing": [],
+ "violations": [],
+ "facts": {
+  "top": "ihsan_sa_pll",
+  "line_pct": 100.0,
+  "toggle_pct": 100.0,
+  "line_covered": 124,
+  "line_total": 124,
+  "toggle_covered": 192,
+  "toggle_total": 192
+ },
+ "inputs_at_start": {
+  "rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+  "tb": "dir_text:f7358cd104e39915a80134297d74977c72c5c4f4811ada5e97ec38269be4d0e7",
+  "spec_yaml": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4"
+ },
+ "recorded_ts": "2026-11-03T05:20:48",
+ "attempts": 18
+}

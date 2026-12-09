@@ -1,0 +1,20 @@
+mutate -mode none
+mutate -mode cnot0 -module pll_divider -cell $sub$<path>/pll_divider.v:18$10 -port A -portbit 0 -ctrlbit 2 -src <path>/pll_divider.v:18.35-18.47
+mutate -mode const0 -module pll_ctrl_regs -cell $auto$proc_dff.cc:220:proc_dff$122 -port Y -portbit 0
+mutate -mode cnot1 -module pll_lock_det -cell $procdff$96 -port Q -portbit 6 -ctrlbit 1 -wire wd_cnt -wirebit 6 -src <path>/pll_lock_det.v:33.13-33.19 -src <path>/pll_lock_det.v:50.3-62.8
+mutate -mode const1 -module pll_ctrl_regs -cell $procdff$136 -port Q -portbit 0 -wire cp_trim1 -wirebit 0 -src <path>/pll_ctrl_regs.v:10.23-10.31 -src <path>/pll_ctrl_regs.v:12.3-21.8
+mutate -mode inv -module ihsan_sa_pll -cell $ternary$<path>/ihsan_sa_pll.v:66$4 -port B -portbit 0 -wire obs_q3 -wirebit 0 -src <path>/ihsan_sa_pll.v:35.8-35.14 -src <path>/ihsan_sa_pll.v:66.20-66.46
+mutate -mode inv -module pll_lock_det -cell $procdff$106 -port D -portbit 3 -src <path>/pll_lock_det.v:41.3-48.8
+mutate -mode inv -module pll_divider -cell $logic_and$<path>/pll_divider.v:17$9 -port Y -portbit 0 -wire n_legal -wirebit 0 -src <path>/pll_divider.v:17.14-17.21 -src <path>/pll_divider.v:17.24-17.58
+mutate -mode cnot0 -module pll_lock_det -cell $ternary$<path>/pll_lock_det.v:34$22 -port Y -portbit 3 -ctrlbit 2 -wire cnt_nxt -wirebit 3 -src <path>/pll_lock_det.v:34.14-34.21 -src <path>/pll_lock_det.v:34.24-35.64
+mutate -mode cnot0 -module pll_lock_det -cell $procmux$52 -port Y -portbit 2 -ctrlbit 7 -src <path>/pll_lock_det.v:57.18-57.55 -src <path>/pll_lock_det.v:57.14-62.8
+mutate -mode const1 -module pll_pfd -cell $and$<path>/pll_pfd.v:16$37 -port B -portbit 0 -wire pfd_dn -wirebit 0 -src <path>/pll_pfd.v:13.17-13.23 -src <path>/pll_pfd.v:16.19-16.39
+mutate -mode inv -module pll_lock_det -cell $not$<path>/pll_lock_det.v:59$35 -port A -portbit 0 -src <path>/pll_lock_det.v:59.18-59.26
+mutate -mode const1 -module pll_lock_det -cell $add$<path>/pll_lock_det.v:61$36 -port Y -portbit 8 -src <path>/pll_lock_det.v:61.18-61.32
+mutate -mode const0 -module pll_divider -cell $ternary$<path>/pll_divider.v:18$11 -port S -portbit 0 -wire n_legal -wirebit 0 -src <path>/pll_divider.v:17.14-17.21 -src <path>/pll_divider.v:18.24-18.55
+mutate -mode inv -module pll_lock_det -cell $ternary$<path>/pll_lock_det.v:57$33 -port A -portbit 2 -src <path>/pll_lock_det.v:57.29-57.54
+mutate -mode inv -module pll_lock_det -cell $ternary$<path>/pll_lock_det.v:35$21 -port B -portbit 0 -src <path>/pll_lock_det.v:35.24-35.64
+mutate -mode const0 -module pll_prescaler -cell $logic_not$<path>/pll_prescaler.v:24$46 -port Y -portbit 0 -src <path>/pll_prescaler.v:24.9-24.15
+mutate -mode inv -module ihsan_sa_pll -cell $or$<path>/ihsan_sa_pll.v:54$3 -port A -portbit 0 -wire pfd_dn_q -wirebit 0 -src <path>/ihsan_sa_pll.v:39.8-39.16 -src <path>/ihsan_sa_pll.v:54.19-54.37
+mutate -mode const1 -module ihsan_sa_pll -cell u_lock -port pll_en -portbit 0 -wire pll_en -wirebit 0 -src <path>/ihsan_sa_pll.v:26.23-26.29 -src <path>/ihsan_sa_pll.v:56.16-58.55
+mutate -mode const0 -module pll_lock_det -cell $procdff$106 -port Q -portbit 3 -wire lock_cnt -wirebit 3 -src <path>/pll_lock_det.v:32.13-32.21 -src <path>/pll_lock_det.v:41.3-48.8

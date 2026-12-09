@@ -1,0 +1,425 @@
+| units: 0.5 tech: gf180mcuD format: MIT
+x a_400_12162 vctrl a_400_12030 vss s=52800,1064 d=52800,1064 l=7500 w=400 x=400 y=12162 ppolyf_u
+x dqn vdd sf vdd s=26000,660 d=26000,660 l=56 w=200 x=20254 y=2036 pfet_03v3
+x vbp_vco vdd a_4150_2036 vdd s=130000,2260 d=52000,1104 l=100 w=1000 x=4280 y=3276 pfet_03v3
+x vfilt vss s=616000,14176 l=2400 w=7000 x=9016 y=40261 cap_nmos_03v3_b
+x cp_trim1 t2 vcp_n vss s=48800,1044 d=48800,1044 l=56 w=400 x=11294 y=21274 nfet_03v3
+x pll_en vdd vbp vdd s=26000,660 d=26000,660 l=56 w=200 x=14954 y=8690 pfet_03v3
+x dqb vss vco_div2 vss s=36600,844 d=15600,404 l=56 w=300 x=23474 y=0 nfet_03v3
+x clkb vdd vdd vdd d=26000,660 l=90 w=200 x=12016 y=2036 pfet_03v3
+x vfilt vss s=616000,14176 l=2400 w=7000 x=11992 y=48544 cap_nmos_03v3_b
+x a_4200_12162 vs a_4200_12030 vss s=26400,664 d=26400,664 l=4300 w=200 x=4200 y=12162 ppolyf_u
+x a_13200_12162 a_13200_19482 a_12600_12030 vss s=26400,664 d=26400,664 l=7320 w=200 x=13200 y=12162 ppolyf_u
+x vbh vdd vdump vdd s=104000,1860 d=104000,1860 l=400 w=800 x=8850 y=8690 pfet_03v3
+x vbn_vco a_6394_0 vss vss s=20800,504 d=48800,1044 l=100 w=400 x=6720 y=-1039 nfet_03v3
+x ck mf m1 vss s=12200,444 d=12200,444 l=56 w=100 x=16930 y=200 nfet_03v3
+x sf vss vss vss d=97600,1844 l=200 w=800 x=21250 y=-499 nfet_03v3
+x dqn vdd dqb vdd s=52000,1060 d=52000,1060 l=56 w=400 x=23042 y=2036 pfet_03v3
+x pll_en vi vbp_vco vss s=122000,2244 d=122000,2244 l=56 w=1000 x=23206 y=5176 nfet_03v3
+x vbp vdd vbt vdd s=104000,1860 d=104000,1860 l=400 w=800 x=6650 y=27788 pfet_03v3
+x vbh vdd vbh vdd s=104000,1860 d=104000,1860 l=400 w=800 x=7050 y=8690 pfet_03v3
+x vbl vss vbl vss s=48800,1044 d=48800,1044 l=400 w=400 x=6830 y=5176 nfet_03v3
+x vfilt vss s=616000,14176 l=2400 w=7000 x=17944 y=40261 cap_nmos_03v3_b
+x vbp vdd t2 vdd s=104000,1860 d=104000,1860 l=400 w=800 x=16070 y=27788 pfet_03v3
+x a_10200_12162 bias_ref a_10200_12030 vss s=26400,664 d=26400,664 l=7320 w=200 x=10200 y=12162 ppolyf_u
+x vcp_p vdd up_s vdd s=1300000,20260 d=1300000,20260 l=800 w=10000 x=3610 y=27788 pfet_03v3
+x a_1200_12162 a_1200_19662 a_400_12030 vss s=52800,1064 d=52800,1064 l=7500 w=400 x=1200 y=12162 ppolyf_u
+x a_9000_12162 bias_ref a_8400_12030 vss s=26400,664 d=26400,664 l=6000 w=200 x=9000 y=12162 ppolyf_u
+x vref vss vst vss s=122000,2244 d=122000,2244 l=200 w=1000 x=15266 y=5176 nfet_03v3
+x dqn vss dqb vss s=24400,644 d=24400,644 l=56 w=200 x=23038 y=100 nfet_03v3
+x r3 r4 a_5274_0 vss s=15600,404 d=36600,844 l=56 w=300 x=5556 y=0 nfet_03v3
+x r4 r5 a_7950_0 vss s=15600,404 d=36600,844 l=56 w=300 x=8232 y=0 nfet_03v3
+x vcp_n vss vcp_p vss s=488000,8244 d=488000,8244 l=800 w=4000 x=1846 y=21274 nfet_03v3
+x vbn_vco vss a_3034_0 vss s=48800,1044 d=20800,504 l=100 w=400 x=3156 y=-1039 nfet_03v3
+x pll_en vdd en_b vdd s=52000,1060 d=52000,1060 l=56 w=400 x=15510 y=8690 pfet_03v3
+x vref vss vnt vss s=48800,1044 d=48800,1044 l=400 w=400 x=11690 y=5176 nfet_03v3
+x pll_en nb vdd vdd s=20800,504 d=52000,1060 l=56 w=400 x=9952 y=2036 pfet_03v3
+x vbp vdd vcp_n vdd s=104000,1860 d=104000,1860 l=400 w=800 x=7550 y=27788 pfet_03v3
+x vfilt vss s=616000,14176 l=2400 w=7000 x=6040 y=40261 cap_nmos_03v3_b
+x vdump vnt vdump vss s=122000,2244 d=122000,2244 l=200 w=1000 x=1246 y=5176 nfet_03v3
+x en_b vss vst vss s=24400,644 d=24400,644 l=56 w=200 x=17674 y=5176 nfet_03v3
+x a_15000_12162 a_14400_19482 a_15000_12030 vss s=26400,664 d=26400,664 l=7320 w=200 x=15000 y=12162 ppolyf_u
+x vbh vdd vbh vdd s=104000,1860 d=104000,1860 l=400 w=800 x=10190 y=8690 pfet_03v3
+x en_b vss a_7950_0 vss s=12200,444 d=12200,444 l=56 w=100 x=8756 y=200 nfet_03v3
+x a_6000_12162 vref a_6000_12030 vss s=26400,664 d=26400,664 l=6000 w=200 x=6000 y=12162 ppolyf_u
+x pfd_dn vdd dn_b vdd s=52000,1060 d=52000,1060 l=56 w=400 x=13842 y=8690 pfet_03v3
+x vref vss vcl vss s=305000,5244 d=305000,5244 l=200 w=2500 x=18066 y=21274 nfet_03v3
+x pll_en vdd a_5270_2036 vdd s=26000,660 d=26000,660 l=56 w=200 x=6084 y=2036 pfet_03v3
+x m1 vdd m2 vdd s=52000,1060 d=52000,1060 l=56 w=400 x=16062 y=2036 pfet_03v3
+x vbp vdd vbt vdd s=104000,1860 d=104000,1860 l=400 w=800 x=8450 y=27788 pfet_03v3
+x vbp vdd t2 vdd s=104000,1860 d=104000,1860 l=400 w=800 x=10690 y=27788 pfet_03v3
+x vcp_n vss vcp_n vss s=488000,8244 d=488000,8244 l=800 w=4000 x=562 y=21274 nfet_03v3
+x en_b vss a_4154_0 vss s=12200,444 d=12200,444 l=56 w=100 x=4960 y=200 nfet_03v3
+x en_b vss vcp_n vss s=24400,644 d=24400,644 l=56 w=200 x=14434 y=21274 nfet_03v3
+x a_12000_12162 a_12000_19482 a_11400_12030 vss s=26400,664 d=26400,664 l=7320 w=200 x=12000 y=12162 ppolyf_u
+x r5 nb a_9070_n100 vss s=20800,504 d=48800,1044 l=56 w=400 x=9352 y=-99 nfet_03v3
+x pll_en vdd vdump vdd s=26000,660 d=26000,660 l=56 w=200 x=12846 y=8690 pfet_03v3
+x ck sf s1 vdd s=26000,660 d=26000,660 l=56 w=200 x=22424 y=2036 pfet_03v3
+x vctrl vbt vbl vdd s=130000,2260 d=130000,2260 l=200 w=1000 x=570 y=8690 pfet_03v3
+x r1 r2 a_4154_0 vss s=15600,404 d=36600,844 l=56 w=300 x=4436 y=0 nfet_03v3
+x a_2000_12162 a_1200_19662 a_2000_12030 vss s=52800,1064 d=52800,1064 l=7500 w=400 x=2000 y=12162 ppolyf_u
+x vctrl vbt vbl vdd s=130000,2260 d=130000,2260 l=200 w=1000 x=5910 y=8690 pfet_03v3
+x vbp vdd t1a vdd s=104000,1860 d=104000,1860 l=400 w=800 x=11590 y=27788 pfet_03v3
+x pll_en vdd vcp_p vdd s=26000,660 d=26000,660 l=56 w=200 x=14398 y=8690 pfet_03v3
+x vbl vss vdump vss s=48800,1044 d=48800,1044 l=400 w=400 x=5506 y=5176 nfet_03v3
+x en_b vss vbn_vco vss s=24400,644 d=24400,644 l=56 w=200 x=20318 y=5176 nfet_03v3
+x vbp vdd vcp_n vdd s=104000,1860 d=104000,1860 l=400 w=800 x=16970 y=27788 pfet_03v3
+x vdump vnt vdump vss s=122000,2244 d=122000,2244 l=200 w=1000 x=1930 y=5176 nfet_03v3
+x vbp vdd vcp_n vdd s=104000,1860 d=104000,1860 l=400 w=800 x=19210 y=27788 pfet_03v3
+x pll_en vdd vbp_vco vdd s=26000,660 d=26000,660 l=56 w=200 x=21846 y=8690 pfet_03v3
+x pfd_up vdd up_b vdd s=52000,1060 d=52000,1060 l=56 w=400 x=11090 y=8690 pfet_03v3
+x vctrl vnt vbh vss s=122000,2244 d=122000,2244 l=200 w=1000 x=562 y=5176 nfet_03v3
+x nb vco_out vss vss s=31200,704 d=73200,1444 l=56 w=600 x=10544 y=-299 nfet_03v3
+x vdump vbt vdump vdd s=130000,2260 d=130000,2260 l=200 w=1000 x=4510 y=8690 pfet_03v3
+x vbp_vco a_5270_2036 vdd vdd s=52000,1104 d=130000,2260 l=100 w=1000 x=5604 y=3276 pfet_03v3
+x vctrl vs vi vss s=122000,2244 d=122000,2244 l=200 w=1000 x=21542 y=5176 nfet_03v3
+x pll_en vss a_19434_n100 vss s=48800,1044 d=48800,1044 l=56 w=400 x=19378 y=-99 nfet_03v3
+x ck s1 m1 vdd s=52000,1060 d=52000,1060 l=56 w=400 x=14880 y=2036 pfet_03v3
+x vbp vdd vbp vdd s=104000,1860 d=104000,1860 l=400 w=800 x=12930 y=27788 pfet_03v3
+x vbp vdd vbt vdd s=104000,1860 d=104000,1860 l=400 w=800 x=17870 y=27788 pfet_03v3
+x vbp_vco vdd vbn_vco vdd s=130000,2260 d=130000,2260 l=100 w=1000 x=20046 y=8690 pfet_03v3
+x pll_en vss a_9070_n100 vss s=48800,1044 d=20800,504 l=56 w=400 x=9788 y=-99 nfet_03v3
+x dqb vco_div2 vdd vdd s=31200,704 d=78000,1460 l=56 w=600 x=23638 y=2036 pfet_03v3
+x vco_out vdd clkb vdd s=26000,660 d=26000,660 l=56 w=200 x=11580 y=2036 pfet_03v3
+x vref vss vcl vss s=305000,5244 d=305000,5244 l=200 w=2500 x=16698 y=21274 nfet_03v3
+x vref vss vnt vss s=48800,1044 d=48800,1044 l=400 w=400 x=9922 y=5176 nfet_03v3
+x vfilt vss s=616000,14176 l=2400 w=7000 x=88 y=40261 cap_nmos_03v3_b
+x vbp_vco a_6390_2036 vdd vdd s=52000,1104 d=130000,2260 l=100 w=1000 x=6724 y=3276 pfet_03v3
+x cp_trim1 t1c vcp_n vss s=48800,1044 d=48800,1044 l=56 w=400 x=12374 y=21274 nfet_03v3
+x r2 r3 a_3034_0 vss s=15600,404 d=36600,844 l=56 w=300 x=3316 y=0 nfet_03v3
+x vbp vdd va vdd s=104000,1860 d=104000,1860 l=400 w=800 x=13830 y=27788 pfet_03v3
+x cp_trim0 vdd t1a vdd s=26000,660 d=26000,660 l=56 w=200 x=21566 y=27788 pfet_03v3
+x vcp_n vss dn_s vss s=488000,8244 d=488000,8244 l=800 w=4000 x=4854 y=21274 nfet_03v3
+x vst vss vbp vss s=12200,444 d=12200,444 l=800 w=100 x=16390 y=5176 nfet_03v3
+x vcp_n vss dn_s vss s=488000,8244 d=488000,8244 l=800 w=4000 x=3570 y=21274 nfet_03v3
+x va vref vbp vss s=97600,1844 d=97600,1844 l=200 w=800 x=13898 y=5176 nfet_03v3
+x pll_en vdd nb vdd s=52000,1060 d=20800,504 l=56 w=400 x=9792 y=2036 pfet_03v3
+x a_7800_12162 a_7800_18162 a_7200_12030 vss s=26400,664 d=26400,664 l=6000 w=200 x=7800 y=12162 ppolyf_u
+x en_b vss vref vss s=24400,644 d=24400,644 l=56 w=200 x=18754 y=5176 nfet_03v3
+x pfd_dn vss dn_b vss s=24400,644 d=24400,644 l=56 w=200 x=13894 y=21274 nfet_03v3
+x vbn_vco a_7950_0 vss vss s=20800,504 d=48800,1044 l=100 w=400 x=8276 y=-1039 nfet_03v3
+x nb vdd vco_out vdd s=78000,1460 d=31200,704 l=56 w=600 x=10984 y=2036 pfet_03v3
+x vbp_vco a_3030_2036 vdd vdd s=52000,1104 d=130000,2260 l=100 w=1000 x=3364 y=3276 pfet_03v3
+x vfilt vss s=616000,14176 l=2400 w=7000 x=9016 y=48544 cap_nmos_03v3_b
+x ck m2 s1 vss s=24400,644 d=24400,644 l=56 w=200 x=18154 y=100 nfet_03v3
+x vctrl vbt vbl vdd s=130000,2260 d=130000,2260 l=200 w=1000 x=2670 y=8690 pfet_03v3
+x vfilt vss s=616000,14176 l=2400 w=7000 x=14968 y=40261 cap_nmos_03v3_b
+x vbp vdd t1b vdd s=104000,1860 d=104000,1860 l=400 w=800 x=14730 y=27788 pfet_03v3
+x a_4800_12162 vcl a_4200_12030 vss s=26400,664 d=26400,664 l=4300 w=200 x=4800 y=12162 ppolyf_u
+x a_13800_12162 a_13200_19482 a_13800_12030 vss s=26400,664 d=26400,664 l=7320 w=200 x=13800 y=12162 ppolyf_u
+x nb vco_out vdd vdd s=31200,704 d=78000,1460 l=56 w=600 x=11144 y=2036 pfet_03v3
+x vbn_vco a_3034_0 vss vss s=20800,504 d=48800,1044 l=100 w=400 x=3360 y=-1039 nfet_03v3
+x vco_out vss clkb vss s=12200,444 d=12200,444 l=56 w=100 x=11576 y=200 nfet_03v3
+x r4 r5 a_7946_2036 vdd s=31200,704 d=78000,1460 l=56 w=600 x=8236 y=2036 pfet_03v3
+x vcp_p vdd up_s vdd s=1300000,20260 d=1300000,20260 l=800 w=10000 x=1870 y=27788 pfet_03v3
+x vctrl vnt vbh vss s=122000,2244 d=122000,2244 l=200 w=1000 x=2614 y=5176 nfet_03v3
+x vbp_vco a_4150_2036 vdd vdd s=52000,1104 d=130000,2260 l=100 w=1000 x=4484 y=3276 pfet_03v3
+x vdump vbt vdump vdd s=130000,2260 d=130000,2260 l=200 w=1000 x=1270 y=8690 pfet_03v3
+x vbn_vco vss a_4154_0 vss s=48800,1044 d=20800,504 l=100 w=400 x=4276 y=-1039 nfet_03v3
+x dqb vco_div2 vss vss s=15600,404 d=36600,844 l=56 w=300 x=23634 y=0 nfet_03v3
+x a_2800_12162 vfilt a_2000_12030 vss s=52800,1064 d=52800,1064 l=7500 w=400 x=2800 y=12162 ppolyf_u
+x vfilt vss s=616000,14176 l=2400 w=7000 x=3064 y=40261 cap_nmos_03v3_b
+x vbl vss vdump vss s=48800,1044 d=48800,1044 l=400 w=400 x=4622 y=5176 nfet_03v3
+x r2 r3 a_3030_2036 vdd s=31200,704 d=78000,1460 l=56 w=600 x=3320 y=2036 pfet_03v3
+x a_10800_12162 a_10800_19482 a_10200_12030 vss s=26400,664 d=26400,664 l=7320 w=200 x=10800 y=12162 ppolyf_u
+x vbl vss vbl vss s=48800,1044 d=48800,1044 l=400 w=400 x=3738 y=5176 nfet_03v3
+x pll_en vi vbp_vco vss s=122000,2244 d=122000,2244 l=56 w=1000 x=22226 y=5176 nfet_03v3
+x cp_trim0 t1a vcp_n vss s=48800,1044 d=48800,1044 l=56 w=400 x=10754 y=21274 nfet_03v3
+x vss vco_out ck vdd s=26000,660 d=26000,660 l=56 w=200 x=13092 y=2036 pfet_03v3
+x r5 nb vdd vdd s=20800,504 d=52000,1060 l=56 w=400 x=9356 y=2036 pfet_03v3
+x vfilt vss s=616000,14176 l=2400 w=7000 x=6040 y=48544 cap_nmos_03v3_b
+x cp_trim0 vdd t1b vdd s=26000,660 d=26000,660 l=56 w=200 x=22562 y=27788 pfet_03v3
+x pfd_dn dn_s vctrl vss s=48800,1044 d=48800,1044 l=100 w=400 x=9146 y=21274 nfet_03v3
+x vref vss vcl vss s=305000,5244 d=305000,5244 l=200 w=2500 x=18750 y=21274 nfet_03v3
+x vdd vco_out ck vss s=12200,444 d=12200,444 l=56 w=100 x=12482 y=200 nfet_03v3
+x nb vco_out vdd vdd s=31200,704 d=78000,1460 l=56 w=600 x=10548 y=2036 pfet_03v3
+x pll_en vdd dqn vdd s=26000,660 d=26000,660 l=56 w=200 x=19382 y=2036 pfet_03v3
+x nb vss vco_out vss s=73200,1444 d=31200,704 l=56 w=600 x=10384 y=-299 nfet_03v3
+x r3 a_5274_0 r4 vss s=36600,844 d=15600,404 l=56 w=300 x=5396 y=0 nfet_03v3
+x vfilt vss s=616000,14176 l=2400 w=7000 x=11992 y=40261 cap_nmos_03v3_b
+x r4 a_7950_0 r5 vss s=36600,844 d=15600,404 l=56 w=300 x=8072 y=0 nfet_03v3
+x r1 r2 a_4150_2036 vdd s=31200,704 d=78000,1460 l=56 w=600 x=4440 y=2036 pfet_03v3
+x a_15600_12162 vss a_15000_12030 vss s=26400,664 d=26400,664 l=7320 w=200 x=15600 y=12162 ppolyf_u
+x a_6600_12162 a_6600_18162 a_6000_12030 vss s=26400,664 d=26400,664 l=6000 w=200 x=6600 y=12162 ppolyf_u
+x m1 vss vss vss d=97600,1844 l=200 w=800 x=13706 y=-499 nfet_03v3
+x vbn_vco a_5274_0 vss vss s=20800,504 d=48800,1044 l=100 w=400 x=5600 y=-1039 nfet_03v3
+x dqb vdd vco_div2 vdd s=78000,1460 d=31200,704 l=56 w=600 x=23478 y=2036 pfet_03v3
+x vref vss vcl vss s=305000,5244 d=305000,5244 l=200 w=2500 x=17382 y=21274 nfet_03v3
+x vbp_vco a_7946_2036 vdd vdd s=52000,1104 d=130000,2260 l=100 w=1000 x=8280 y=3276 pfet_03v3
+x vbn_vco vss a_6394_0 vss s=48800,1044 d=20800,504 l=100 w=400 x=6516 y=-1039 nfet_03v3
+x s1 a_19434_n100 dqn vss s=48800,1044 d=48800,1044 l=56 w=400 x=19814 y=-99 nfet_03v3
+x r3 r4 a_5270_2036 vdd s=31200,704 d=78000,1460 l=56 w=600 x=5560 y=2036 pfet_03v3
+x vctrl vbt vbl vdd s=130000,2260 d=130000,2260 l=200 w=1000 x=3810 y=8690 pfet_03v3
+x clkb sf s1 vss s=12200,444 d=12200,444 l=56 w=100 x=21814 y=200 nfet_03v3
+x a_12600_12162 a_12000_19482 a_12600_12030 vss s=26400,664 d=26400,664 l=7320 w=200 x=12600 y=12162 ppolyf_u
+x vcp_n vss vcp_n vss s=488000,8244 d=488000,8244 l=800 w=4000 x=7862 y=21274 nfet_03v3
+x pfd_up up_s vdump vdd s=104000,1860 d=104000,1860 l=100 w=800 x=12246 y=8690 pfet_03v3
+x m2 vss mf vss s=12200,444 d=12200,444 l=56 w=100 x=16494 y=200 nfet_03v3
+x pll_en vdd a_3030_2036 vdd s=26000,660 d=26000,660 l=56 w=200 x=3844 y=2036 pfet_03v3
+x r3 a_5270_2036 r4 vdd s=78000,1460 d=31200,704 l=56 w=600 x=5400 y=2036 pfet_03v3
+x s1 vss vss vss d=97600,1844 l=200 w=800 x=20686 y=-499 nfet_03v3
+x vbp_vco vdd vbp_vco vdd s=130000,2260 d=130000,2260 l=100 w=1000 x=19006 y=8690 pfet_03v3
+x r5 r1 a_6390_2036 vdd s=31200,704 d=78000,1460 l=56 w=600 x=6680 y=2036 pfet_03v3
+x r1 a_4154_0 r2 vss s=36600,844 d=15600,404 l=56 w=300 x=4276 y=0 nfet_03v3
+x a_8400_12162 a_7800_18162 a_8400_12030 vss s=26400,664 d=26400,664 l=6000 w=200 x=8400 y=12162 ppolyf_u
+x vbp_vco vdd vbp_vco vdd s=130000,2260 d=130000,2260 l=100 w=1000 x=21246 y=8690 pfet_03v3
+x pll_en a_9070_n100 vss vss s=20800,504 d=48800,1044 l=56 w=400 x=9948 y=-99 nfet_03v3
+x vref vss vnt vss s=48800,1044 d=48800,1044 l=400 w=400 x=13014 y=5176 nfet_03v3
+x pll_en vdd a_4150_2036 vdd s=26000,660 d=26000,660 l=56 w=200 x=4964 y=2036 pfet_03v3
+x m2 vdd mf vdd s=26000,660 d=26000,660 l=56 w=200 x=16498 y=2036 pfet_03v3
+x r4 a_7946_2036 r5 vdd s=78000,1460 d=31200,704 l=56 w=600 x=8076 y=2036 pfet_03v3
+x r5 a_6390_2036 r1 vdd s=78000,1460 d=31200,704 l=56 w=600 x=6520 y=2036 pfet_03v3
+x vfilt vss s=616000,14176 l=2400 w=7000 x=88 y=48544 cap_nmos_03v3_b
+x vref vss vnt vss s=48800,1044 d=48800,1044 l=400 w=400 x=8598 y=5176 nfet_03v3
+x clkb m2 s1 vdd s=52000,1060 d=52000,1060 l=56 w=400 x=18764 y=2036 pfet_03v3
+x vbp vdd vbt vdd s=104000,1860 d=104000,1860 l=400 w=800 x=20110 y=27788 pfet_03v3
+x pll_en vss en_b vss s=24400,644 d=24400,644 l=800 w=200 x=14974 y=21274 nfet_03v3
+x en_b vdd vst vdd s=13000,460 d=13000,460 l=2000 w=100 x=16506 y=8690 pfet_03v3
+x vref vss vi vss s=48800,1044 d=48800,1044 l=400 w=400 x=7714 y=5176 nfet_03v3
+x vcp_p vdd vcp_p vdd s=1300000,20260 d=1300000,20260 l=800 w=10000 x=4910 y=27788 pfet_03v3
+x vbn_vco vss a_7950_0 vss s=48800,1044 d=20800,504 l=100 w=400 x=8072 y=-1039 nfet_03v3
+x r5 a_9070_n100 nb vss s=48800,1044 d=20800,504 l=56 w=400 x=9192 y=-99 nfet_03v3
+x dn_b dn_s vdump vss s=48800,1044 d=48800,1044 l=100 w=400 x=10170 y=21274 nfet_03v3
+x a_14400_12162 a_14400_19482 a_13800_12030 vss s=26400,664 d=26400,664 l=7320 w=200 x=14400 y=12162 ppolyf_u
+x vdump vbt vdump vdd s=130000,2260 d=130000,2260 l=200 w=1000 x=1970 y=8690 pfet_03v3
+x up_b up_s vctrl vdd s=104000,1860 d=104000,1860 l=100 w=800 x=11646 y=8690 pfet_03v3
+x r2 a_3030_2036 r3 vdd s=78000,1460 d=31200,704 l=56 w=600 x=3160 y=2036 pfet_03v3
+x en_b vss va vss s=24400,644 d=24400,644 l=56 w=200 x=18214 y=5176 nfet_03v3
+x vbp_vco vdd a_5270_2036 vdd s=130000,2260 d=52000,1104 l=100 w=1000 x=5400 y=3276 pfet_03v3
+x pll_en vdd r1 vdd s=13000,460 d=13000,460 l=56 w=100 x=7640 y=2036 pfet_03v3
+x r5 vdd nb vdd s=52000,1060 d=20800,504 l=56 w=400 x=9196 y=2036 pfet_03v3
+x pfd_up vss up_b vss s=24400,644 d=24400,644 l=56 w=200 x=13354 y=21274 nfet_03v3
+x vctrl vs vi vss s=122000,2244 d=122000,2244 l=200 w=1000 x=20858 y=5176 nfet_03v3
+x cp_trim1 vdd t2 vdd s=26000,660 d=26000,660 l=56 w=200 x=21010 y=27788 pfet_03v3
+x vbh vdd vdump vdd s=104000,1860 d=104000,1860 l=400 w=800 x=7950 y=8690 pfet_03v3
+x clkb vss vss vss d=24400,644 l=90 w=200 x=12012 y=100 nfet_03v3
+x nb vdd vco_out vdd s=78000,1460 d=31200,704 l=56 w=600 x=10388 y=2036 pfet_03v3
+x vcp_p vdd vcp_p vdd s=1300000,20260 d=1300000,20260 l=800 w=10000 x=570 y=27788 pfet_03v3
+x vbp_vco vdd vbn_vco vdd s=130000,2260 d=130000,2260 l=100 w=1000 x=20646 y=8690 pfet_03v3
+x vref vss vst vss s=122000,2244 d=122000,2244 l=200 w=1000 x=14582 y=5176 nfet_03v3
+x a_11400_12162 a_10800_19482 a_11400_12030 vss s=26400,664 d=26400,664 l=7320 w=200 x=11400 y=12162 ppolyf_u
+x vref vss va vss s=48800,1044 d=48800,1044 l=400 w=400 x=10806 y=5176 nfet_03v3
+x vbn_vco a_4154_0 vss vss s=20800,504 d=48800,1044 l=100 w=400 x=4480 y=-1039 nfet_03v3
+x vctrl vss s=756800,17376 l=2400 w=8600 x=14968 y=48544 cap_nmos_03v3_b
+x clkb s1 m1 vss s=24400,644 d=24400,644 l=56 w=200 x=14270 y=100 nfet_03v3
+x r2 a_3034_0 r3 vss s=36600,844 d=15600,404 l=56 w=300 x=3156 y=0 nfet_03v3
+x r1 a_4150_2036 r2 vdd s=78000,1460 d=31200,704 l=56 w=600 x=4280 y=2036 pfet_03v3
+x vbp_vco vdd a_7946_2036 vdd s=130000,2260 d=52000,1104 l=100 w=1000 x=8076 y=3276 pfet_03v3
+x vbp_vco vdd a_6390_2036 vdd s=130000,2260 d=52000,1104 l=100 w=1000 x=6520 y=3276 pfet_03v3
+x en_b vss a_5274_0 vss s=12200,444 d=12200,444 l=56 w=100 x=6080 y=200 nfet_03v3
+x pll_en vdd a_7946_2036 vdd s=26000,660 d=26000,660 l=56 w=200 x=8760 y=2036 pfet_03v3
+x vbn_vco vss a_5274_0 vss s=48800,1044 d=20800,504 l=100 w=400 x=5396 y=-1039 nfet_03v3
+x vbn_vco vss vbn_vco vss s=97600,1844 d=97600,1844 l=100 w=800 x=19734 y=5176 nfet_03v3
+x s1 vdd dqn vdd s=52000,1060 d=52000,1060 l=56 w=400 x=19818 y=2036 pfet_03v3
+x vbp vdd vcp_n vdd s=104000,1860 d=104000,1860 l=400 w=800 x=9790 y=27788 pfet_03v3
+x cp_trim0 t1b t1c vss s=48800,1044 d=48800,1044 l=56 w=400 x=11834 y=21274 nfet_03v3
+x vbp_vco vdd a_3030_2036 vdd s=130000,2260 d=52000,1104 l=100 w=1000 x=3160 y=3276 pfet_03v3
+x m1 vss m2 vss s=24400,644 d=24400,644 l=56 w=200 x=16058 y=100 nfet_03v3
+x vcp_n vss vcp_p vss s=488000,8244 d=488000,8244 l=800 w=4000 x=6578 y=21274 nfet_03v3
+x vdump vbt vdump vdd s=130000,2260 d=130000,2260 l=200 w=1000 x=5210 y=8690 pfet_03v3
+x r5 r1 a_6394_0 vss s=15600,404 d=36600,844 l=56 w=300 x=6676 y=0 nfet_03v3
+x vfilt vss s=616000,14176 l=2400 w=7000 x=3064 y=48544 cap_nmos_03v3_b
+x a_7200_12162 a_6600_18162 a_7200_12030 vss s=26400,664 d=26400,664 l=6000 w=200 x=7200 y=12162 ppolyf_u
+x dqn vss sf vss s=12200,444 d=12200,444 l=56 w=100 x=20250 y=200 nfet_03v3
+x mf vss vss vss d=97600,1844 l=200 w=800 x=15494 y=-499 nfet_03v3
+x r5 a_6394_0 r1 vss s=36600,844 d=15600,404 l=56 w=300 x=6516 y=0 nfet_03v3
+x clkb mf m1 vdd s=26000,660 d=26000,660 l=56 w=200 x=17540 y=2036 pfet_03v3
+x pll_en vdd a_6390_2036 vdd s=26000,660 d=26000,660 l=56 w=200 x=7204 y=2036 pfet_03v3
+C cp_trim1 t1b 2.3
+C cp_trim1 vdd 5.1
+C pll_en va 4.1
+C en_b pll_en 4.1
+C dn_s vcp_n 2.5
+C pfd_up vdd 3.1
+C vctrl vdd 5.2
+C vbp_vco pll_en 3.0
+C vctrl vdump 7.8
+C dn_b pll_en 3.2
+C t1b vdd 5.5
+C vcp_p vdd 21.2
+C vctrl vfilt 8.2
+C vbp t1b 3.5
+C vctrl vbn_vco 4.5
+C vbp vdd 43.4
+C vnt vbp_vco 2.6
+C vdump vdd 4.9
+C va vdd 3.6
+C en_b vdd 5.8
+C vbt vdd 15.6
+C vbp va 4.3
+C vcp_n t2 2.6
+C vbp en_b 4.0
+C vctrl vref 2.7
+C vbp_vco vdd 9.3
+C vbp vbt 9.1
+C en_b va 4.2
+C vbt vdump 2.5
+C t2 cp_trim1 4.2
+C vcp_p up_s 4.5
+C up_s vdd 6.6
+C vs vcl 2.7
+C vref vdd 3.6
+C vctrl vbl 3.2
+C vco_out vdd 2.0
+C vbn_vco vbp_vco 3.6
+C cp_trim0 t1a 2.2
+C vbh vdd 5.0
+C s1 ck 2.1
+C vdump vbh 2.1
+C t2 vdd 7.4
+C vbl vdump 2.7
+C vbp t2 5.0
+C vref vcl 5.3
+C dn_b vref 3.2
+C vbt vbl 2.4
+C vcp_n vcp_p 3.5
+C vcp_n vdd 8.9
+C t1a vdd 4.7
+C cp_trim0 t1b 2.3
+C cp_trim0 vdd 5.8
+C vst en_b 2.1
+C pll_en vdd 10.1
+C vbp t1a 4.6
+C vbp vcp_n 11.7
+R vco_div2 63
+C bias_ref0 6.0
+R bias_ref 76
+C pll_en0 11.3
+R pll_en 1418
+C pfd_up0 5.7
+R pfd_up 261
+C pfd_dn0 8.9
+R pfd_dn 246
+C cp_trim00 6.3
+R cp_trim0 378
+C cp_trim10 4.8
+R cp_trim1 306
+C vctrl0 28.8
+R vctrl 361
+C vdd0 1049.3
+R vdd 24791
+R vss 189604
+R a_19434_n100 59
+R a_9070_n100 98
+R a_7950_0 114
+R a_6394_0 90
+R a_5274_0 114
+R a_4154_0 114
+R a_3034_0 90
+R sf 129
+R mf 129
+R m2 225
+R dqn 363
+C s10 2.4
+R s1 344
+C clkb0 3.3
+R clkb 406
+C m10 2.3
+R m1 247
+C ck0 2.3
+R ck 318
+C vco_out0 3.4
+R vco_out 307
+R dqb 428
+R nb 812
+R r4 458
+R r5 839
+R r3 458
+R r1 488
+R r2 456
+R a_7946_2036 197
+R a_6390_2036 197
+R a_5270_2036 197
+R a_4150_2036 197
+R a_3030_2036 197
+C vi0 4.5
+R vi 316
+C vnt0 6.6
+R vnt 418
+C vbn_vco0 9.9
+R vbn_vco 924
+C vst0 5.2
+R vst 199
+C vbh0 3.0
+R vbh 382
+C vbl0 7.1
+R vbl 466
+C vbp_vco0 5.0
+R vbp_vco 1831
+R a_15600_12162 12810
+R a_15000_12030 46
+R a_15000_12162 12810
+R a_14400_12162 12810
+R a_14400_19482 46
+R a_13800_12030 46
+R a_13800_12162 12810
+R a_13200_12162 12810
+R a_13200_19482 46
+R a_12600_12030 46
+R a_12600_12162 12810
+R a_12000_12162 12810
+R a_12000_19482 46
+R a_11400_12030 46
+R a_11400_12162 12810
+R a_10800_12162 12810
+R a_10800_19482 46
+R a_10200_12030 46
+R a_10200_12162 12810
+R a_9000_12162 10500
+R a_8400_12030 46
+R a_8400_12162 10500
+R a_7800_12162 10500
+R a_7800_18162 46
+R a_7200_12030 46
+R a_7200_12162 10500
+R a_6600_12162 10500
+R a_6600_18162 46
+R a_6000_12030 46
+R a_6000_12162 10500
+R a_4800_12162 7525
+R a_4200_12030 46
+R a_4200_12162 7525
+C vs0 9.5
+R vs 179
+R a_2800_12162 6563
+R a_2000_12030 64
+R a_2000_12162 6563
+R a_1200_12162 6563
+R a_1200_19662 64
+R a_400_12030 64
+R a_400_12162 6563
+C vcl0 9.0
+R vcl 617
+C up_b0 5.0
+R up_b 140
+C en_b0 10.9
+R en_b 428
+R t1c 72
+C vdump0 7.8
+R vdump 1115
+C dn_b0 2.7
+R dn_b 111
+C vref0 20.8
+R vref 910
+C dn_s0 5.0
+R dn_s 524
+C t1b0 3.6
+R t1b 152
+C va0 3.4
+R va 192
+C t1a0 4.7
+R t1a 149
+C t20 3.3
+R t2 227
+C vcp_n0 24.6
+R vcp_n 1220
+C vbt0 3.8
+R vbt 893
+C vbp0 7.3
+R vbp 858
+C up_s0 8.9
+R up_s 1279
+C vcp_p0 14.5
+R vcp_p 2066
+C vfilt0 117.3
+R vfilt 564

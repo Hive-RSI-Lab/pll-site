@@ -1,0 +1,229 @@
+{
+ "script": "gate",
+ "gate": "sim_tt",
+ "phase": "P4",
+ "tool": "sim_tt",
+ "input_digest": "dir_text:ba7b88937becba5ab10e589109ea5289e0221f34720bc98d7518f39026afcba5",
+ "status": "pass",
+ "criteria": {
+  "fail_severities": [
+   "error"
+  ],
+  "max_count": 0
+ },
+ "counts": {
+  "total": 1,
+  "by_severity": {
+   "warning": 1
+  },
+  "by_source": {
+   "sim_run": 1
+  }
+ },
+ "failing_count": 0,
+ "failing": [],
+ "violations": [
+  {
+   "check": "sim_tt",
+   "severity": "warning",
+   "file": "tb/pll_analog_overlap_tb.cir",
+   "module": null,
+   "line": null,
+   "kind": "tran_step_coarse",
+   "refs": [
+    "1e-10",
+    "1e-11"
+   ],
+   "msg": "pll_analog_overlap_tb.cir: the transient's max step (1e-11 s, its tmax or ngspice's default min(tstep, span/50)) is coarser than its fastest source edge (1e-10 s) / 25. A measure taken during an edge (a peak current, a crossing) then carries step error: the comparator's tail-current peak read 10% high at the default step. Give the tran line a tmax of at most 4e-12 (`.tran tstep tstop 0 tmax`), or check with xsim (docs/xsim.md) that the measure does not move with it",
+   "source": "sim_run",
+   "items": [
+    {
+     "msg": "pll_analog_overlap_tb.cir: the transient's max step (1e-11 s, its tmax or ngspice's default min(tstep, span/50)) is coarser than its fastest source edge (1e-10 s) / 25. A measure taken during an edge (a peak current, a crossing) then carries step error: the comparator's tail-current peak read 10% high at the default step. Give the tran line a tmax of at most 4e-12 (`.tran tstep tstop 0 tmax`), or check with xsim (docs/xsim.md) that the measure does not move with it",
+     "file": "tb/pll_analog_overlap_tb.cir",
+     "line": null
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "top": "pll_analog",
+  "corners": [
+   "tt"
+  ],
+  "results": [
+   {
+    "bench": "pll_analog_cp_tb.cir",
+    "corner": "tt",
+    "names": [
+     "tt",
+     "tt_27c"
+    ],
+    "process": "typical",
+    "passive": "typical",
+    "temp_c": 27,
+    "vdd": "3.3",
+    "returncode": 0,
+    "measures": {
+     "icp_up_code00_ua": 18.7934,
+     "icp_dn_code00_ua": 18.5709,
+     "icp_up_code00_tt_ua": 18.7934,
+     "icp_up_code01_ua": 23.4296,
+     "icp_up_code10_ua": 28.0572,
+     "icp_up_code11_ua": 37.2934,
+     "icp_code11_over_code00_ratio": 1.98439,
+     "cp_updn_mismatch_pct": 3.23403,
+     "vctrl_leak_off_na": 0.00277064
+    },
+    "engine_errors": [],
+    "violations": [],
+    "deck": "log/sim/pll_analog_cp_tb__tt.cir"
+   },
+   {
+    "bench": "pll_analog_ol_tb.cir",
+    "corner": "tt",
+    "names": [
+     "tt",
+     "tt_27c"
+    ],
+    "process": "typical",
+    "passive": "typical",
+    "temp_c": 27,
+    "vdd": "3.3",
+    "returncode": 0,
+    "measures": {
+     "ol_pm_pn16_nopad_pvt_deg": 49.1952,
+     "ol_pm_pn16_nopad_deg": 49.1952,
+     "ol_pm_pn16_pad5p_deg": 33.7822,
+     "ol_fc_pn16_nopad_khz": 467.079,
+     "ol_pm_pn8_nopad_deg": 55.3413,
+     "ol_pm_pn40_nopad_deg": 35.5254
+    },
+    "engine_errors": [],
+    "violations": [],
+    "deck": "log/sim/pll_analog_ol_tb__tt.cir"
+   },
+   {
+    "bench": "pll_analog_overlap_tb.cir",
+    "corner": "tt",
+    "names": [
+     "tt",
+     "tt_27c"
+    ],
+    "process": "typical",
+    "passive": "typical",
+    "temp_c": 27,
+    "vdd": "3.3",
+    "returncode": 0,
+    "measures": {
+     "cp_overlap_net_charge_fc": 2.39222
+    },
+    "engine_errors": [],
+    "violations": [],
+    "deck": "log/sim/pll_analog_overlap_tb__tt.cir"
+   },
+   {
+    "bench": "pll_analog_presc_tb.cir",
+    "corner": "tt",
+    "names": [
+     "tt",
+     "tt_27c"
+    ],
+    "process": "typical",
+    "passive": "typical",
+    "temp_c": 27,
+    "vdd": "3.3",
+    "returncode": 0,
+    "measures": {
+     "presc_div2_ratio": 1.0,
+     "presc_ckq_r_ns": 0.4355,
+     "presc_ckq_f_ns": 0.3973,
+     "presc_tr_ns": 0.07455,
+     "presc_tf_ns": 0.06853,
+     "presc_duty_pct": 49.4583
+    },
+    "engine_errors": [],
+    "violations": [],
+    "deck": "log/sim/pll_analog_presc_tb__tt.cir"
+   },
+   {
+    "bench": "pll_analog_pwr_tb.cir",
+    "corner": "tt",
+    "names": [
+     "tt",
+     "tt_27c"
+    ],
+    "process": "typical",
+    "passive": "typical",
+    "temp_c": 27,
+    "vdd": "3.3",
+    "returncode": 0,
+    "measures": {
+     "standby_current_ua": 0.000248077,
+     "vco_out_off_toggles": 0.0
+    },
+    "engine_errors": [],
+    "violations": [],
+    "deck": "log/sim/pll_analog_pwr_tb__tt.cir"
+   },
+   {
+    "bench": "pll_analog_startup_tb.cir",
+    "corner": "tt",
+    "names": [
+     "tt",
+     "tt_27c"
+    ],
+    "process": "typical",
+    "passive": "typical",
+    "temp_c": 27,
+    "vdd": "3.3",
+    "returncode": 0,
+    "measures": {
+     "startup_time_us": 0.668937
+    },
+    "engine_errors": [],
+    "violations": [],
+    "deck": "log/sim/pll_analog_startup_tb__tt.cir"
+   },
+   {
+    "bench": "pll_analog_vco_tb.cir",
+    "corner": "tt",
+    "names": [
+     "tt",
+     "tt_27c"
+    ],
+    "process": "typical",
+    "passive": "typical",
+    "temp_c": 27,
+    "vdd": "3.3",
+    "returncode": 0,
+    "measures": {
+     "vco_kvco_mhz_per_v": 89.0626,
+     "vco_df_dv_min_mhz_per_v": 13.4515,
+     "vco_fmin_tt_mhz": 9.17391,
+     "vco_fmax_tt_mhz": 249.643,
+     "vco_out_swing_pct_vdd": 100.412,
+     "vco_out_duty_pct": 54.0078,
+     "vco_fmax_ff_mhz": 278.903,
+     "vco_out_tr_ns": 0.045283,
+     "vco_out_tf_ns": 0.040948
+    },
+    "engine_errors": [],
+    "violations": [],
+    "deck": "log/sim/pll_analog_vco_tb__tt.cir"
+   }
+  ],
+  "not_scored": [],
+  "out_of_scope": []
+ },
+ "inputs_at_start": {
+  "netlist": "dir_text:ba7b88937becba5ab10e589109ea5289e0221f34720bc98d7518f39026afcba5",
+  "tb": "dir_text:c81a010383b00f3311567af41e16c5181c70ab4c0502d16ee7393b0cbffea193",
+  "spec_yaml": "json_canonical:e998517083b715903bceeb49553d4568d0c832441744c0a73deb4be79ab6b744",
+  "sizing": "json_canonical:fc13250c135bbe84a96f74a8a6232fe8844ce16557a7f90ddec70b23e28d6582",
+  "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+  "pdk_models": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8"
+ },
+ "strength_at_start": 0,
+ "recorded_ts": "2026-11-29T18:21:48",
+ "attempts": 27
+}

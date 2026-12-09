@@ -1,0 +1,126 @@
+{
+ "script": "gate",
+ "gate": "formal",
+ "phase": "P4",
+ "tool": "formal",
+ "input_digest": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+ "status": "pass",
+ "criteria": {
+  "fail_severities": [
+   "error"
+  ],
+  "max_count": 0
+ },
+ "counts": {
+  "total": 2,
+  "by_severity": {
+   "info": 2
+  },
+  "by_source": {
+   "check_formal": 2
+  }
+ },
+ "failing_count": 0,
+ "failing": [],
+ "violations": [
+  {
+   "check": "formal",
+   "severity": "info",
+   "file": null,
+   "module": null,
+   "line": null,
+   "kind": "async_reset_cut_applied",
+   "refs": [],
+   "msg": "formal model cuts the async reset of dut.u_pfd.pfd_ref_q ($adff): its ARST cone reads the cut flops' pre-reset values, not their Q (spec.yaml formal.async_reset_cuts, why: Approved by perms for Ihsan on his redirect, not his own ruling. Classic tri-state PFD: AND(up,dn) through two delay cells clears pfd_ref_q and pfd_fb_q asynchronously, a loop sby cannot model. Cut in the formal model only, RTL unchanged. The reset pulse and its width stay checked by the cocotb PFD tests and the cosim reset-width measurement (sim_pvt passed 2026-10-02).) - every verdict here is the settled zero-delay clear; the glitch and the reset pulse width stay with sim",
+   "source": "check_formal",
+   "items": [
+    {
+     "msg": "formal model cuts the async reset of dut.u_pfd.pfd_ref_q ($adff): its ARST cone reads the cut flops' pre-reset values, not their Q (spec.yaml formal.async_reset_cuts, why: Approved by perms for Ihsan on his redirect, not his own ruling. Classic tri-state PFD: AND(up,dn) through two delay cells clears pfd_ref_q and pfd_fb_q asynchronously, a loop sby cannot model. Cut in the formal model only, RTL unchanged. The reset pulse and its width stay checked by the cocotb PFD tests and the cosim reset-width measurement (sim_pvt passed 2026-10-02).) - every verdict here is the settled zero-delay clear; the glitch and the reset pulse width stay with sim",
+     "file": null,
+     "line": null
+    }
+   ],
+   "signal": "dut.u_pfd.pfd_ref_q"
+  },
+  {
+   "check": "formal",
+   "severity": "info",
+   "file": null,
+   "module": null,
+   "line": null,
+   "kind": "async_reset_cut_applied",
+   "refs": [],
+   "msg": "formal model cuts the async reset of dut.u_pfd.pfd_fb_q ($adff): its ARST cone reads the cut flops' pre-reset values, not their Q (spec.yaml formal.async_reset_cuts, why: Approved by perms for Ihsan on his redirect, not his own ruling. Classic tri-state PFD: AND(up,dn) through two delay cells clears pfd_ref_q and pfd_fb_q asynchronously, a loop sby cannot model. Cut in the formal model only, RTL unchanged. The reset pulse and its width stay checked by the cocotb PFD tests and the cosim reset-width measurement (sim_pvt passed 2026-10-02).) - every verdict here is the settled zero-delay clear; the glitch and the reset pulse width stay with sim",
+   "source": "check_formal",
+   "items": [
+    {
+     "msg": "formal model cuts the async reset of dut.u_pfd.pfd_fb_q ($adff): its ARST cone reads the cut flops' pre-reset values, not their Q (spec.yaml formal.async_reset_cuts, why: Approved by perms for Ihsan on his redirect, not his own ruling. Classic tri-state PFD: AND(up,dn) through two delay cells clears pfd_ref_q and pfd_fb_q asynchronously, a loop sby cannot model. Cut in the formal model only, RTL unchanged. The reset pulse and its width stay checked by the cocotb PFD tests and the cosim reset-width measurement (sim_pvt passed 2026-10-02).) - every verdict here is the settled zero-delay clear; the glitch and the reset pulse width stay with sim",
+     "file": null,
+     "line": null
+    }
+   ],
+   "signal": "dut.u_pfd.pfd_fb_q"
+  }
+ ],
+ "facts": {
+  "top": "ihsan_sa_pll",
+  "formal_top": "ihsan_sa_pll_formal",
+  "depth": 20,
+  "cover_depth": 300,
+  "frontend": "native",
+  "frontend_why": null,
+  "multiclock": true,
+  "multiclock_why": "5 clock signals (\\clk, \\clk_fb, \\dut.u_pre.pre_q0, \\dut.u_pre.pre_q1, \\vco_div2); negative-edge cell(s) $flatten\\dut.\\u_div.$procdff$366, $flatten\\dut.\\u_lock.$procdff$402; async reset/latch cell(s) $adff",
+  "proven": [
+   "REQ-DIV-N",
+   "REQ-LOCK-NO-WIDE",
+   "REQ-PFD-NO-OVERLAP",
+   "REQ-PFD-RESET",
+   "REQ-PRE-DIV8",
+   "REQ-RST-ASYNC"
+  ],
+  "proven_by": {
+   "REQ-DIV-N": "pdr",
+   "REQ-LOCK-NO-WIDE": "pdr",
+   "REQ-PFD-NO-OVERLAP": "pdr",
+   "REQ-PFD-RESET": "pdr",
+   "REQ-PRE-DIV8": "pdr",
+   "REQ-RST-ASYNC": "pdr"
+  },
+  "bounded": [],
+  "failed": [],
+  "vacuous": [],
+  "smt_status": "UNKNOWN",
+  "pdr_status": "PASS",
+  "cover_points": [
+   "COVER_FB_ILLEGAL",
+   "COVER_FB_N5",
+   "COVER_LOCK",
+   "COVER_LOCK_DROP",
+   "COVER_PFD_DN",
+   "COVER_PFD_RESET",
+   "COVER_PFD_UP",
+   "COVER_PRE_PERIOD"
+  ],
+  "async_reset_cuts": [
+   {
+    "signal": "dut.u_pfd.pfd_ref_q",
+    "why": "Approved by perms for Ihsan on his redirect, not his own ruling. Classic tri-state PFD: AND(up,dn) through two delay cells clears pfd_ref_q and pfd_fb_q asynchronously, a loop sby cannot model. Cut in the formal model only, RTL unchanged. The reset pulse and its width stay checked by the cocotb PFD tests and the cosim reset-width measurement (sim_pvt passed 2026-10-02).",
+    "cell_type": "$adff"
+   },
+   {
+    "signal": "dut.u_pfd.pfd_fb_q",
+    "why": "Approved by perms for Ihsan on his redirect, not his own ruling. Classic tri-state PFD: AND(up,dn) through two delay cells clears pfd_ref_q and pfd_fb_q asynchronously, a loop sby cannot model. Cut in the formal model only, RTL unchanged. The reset pulse and its width stay checked by the cocotb PFD tests and the cosim reset-width measurement (sim_pvt passed 2026-10-02).",
+    "cell_type": "$adff"
+   }
+  ],
+  "async_reset_cuts_note": "smt/pdr's proven/bounded verdicts above hold for a model in which each cut flop's async clear (formal.async_reset_cuts) reads the cut flops' PRE-RESET values instead of their Q - the clear lands in the same step the flop sets, and every other reset input (rst_n) is unchanged - so they show the settled zero-delay behaviour, not the delta-cycle glitch (both flops briefly both-set before the clear catches up) or the reset pulse's width, which stay sim's job"
+ },
+ "inputs_at_start": {
+  "rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+  "formal": "dir_text:5318ffa82294adba234a0b5607be55ec399f213273318f37d0b8d59e80b29aee",
+  "spec_yaml": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4"
+ },
+ "recorded_ts": "2026-11-03T07:49:10",
+ "attempts": 13
+}

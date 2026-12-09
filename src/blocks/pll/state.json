@@ -1,0 +1,4815 @@
+{
+ "version": 3,
+ "skill": "msde",
+ "block": "pll",
+ "workspace": "blocks/pll",
+ "created": "2026-09-27T00:27:07",
+ "updated": "2026-12-01T12:02:27",
+ "phase": "P2",
+ "toolchain": null,
+ "gates": {
+  "split": {
+   "phase": "P1",
+   "status": "pass",
+   "attempts": 9,
+   "last": {
+    "ts": "2026-11-10T04:49:33",
+    "status": "pass",
+    "failing_count": 0,
+    "total": 0,
+    "inputs": {
+     "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+     "digital_side_spec": "json_canonical:cb93edda54baaee26760eb26db6706825e81b2115551096896f59387aec11b05",
+     "analog_side_spec": "json_canonical:56f046c622cc32aaca92fcd151b4fd6a7305948a73d9d0e5d1e3b71fbcdc04b2",
+     "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+     "digital_cdc": "json_canonical:a26141c3ea0d69696371e89ac12226220b991a27c42c1f26e4c939539bfb1174"
+    },
+    "strength": 0,
+    "job": null
+   },
+   "history": [
+    {
+     "ts": "2026-09-27T00:31:08",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:ca5f9aad703d4c7ec40883f74134a38fbe6067d84288844584b8ede458639f28"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-09-27T00:32:45",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:59ad81b58467d1a224206c4f45b51eebbf5f1bfccda3739322b7699c38fd2d6b"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-09-27T00:34:05",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:59ad81b58467d1a224206c4f45b51eebbf5f1bfccda3739322b7699c38fd2d6b"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-09-27T00:42:24",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:59ad81b58467d1a224206c4f45b51eebbf5f1bfccda3739322b7699c38fd2d6b"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-10-28T15:33:45",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:63d865f95b5180ceb77702d57fcb98737fcc8f3f18778a347aca87f17099b554"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-03T03:34:31",
+     "status": "fail",
+     "failing_count": 2,
+     "total": 2,
+     "inputs": {
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_side_spec": "json_canonical:cb93edda54baaee26760eb26db6706825e81b2115551096896f59387aec11b05",
+      "analog_side_spec": "json_canonical:3d7baff99d5b8c34ec1e8e7208c9c8a5e3b7e30cddfa8ca7682aa2ebd9c766f1"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-03T04:09:12",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_side_spec": "json_canonical:cb93edda54baaee26760eb26db6706825e81b2115551096896f59387aec11b05",
+      "analog_side_spec": "json_canonical:56f046c622cc32aaca92fcd151b4fd6a7305948a73d9d0e5d1e3b71fbcdc04b2"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-03T07:54:48",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_side_spec": "json_canonical:cb93edda54baaee26760eb26db6706825e81b2115551096896f59387aec11b05",
+      "analog_side_spec": "json_canonical:56f046c622cc32aaca92fcd151b4fd6a7305948a73d9d0e5d1e3b71fbcdc04b2"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-10T04:49:33",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+      "digital_side_spec": "json_canonical:cb93edda54baaee26760eb26db6706825e81b2115551096896f59387aec11b05",
+      "analog_side_spec": "json_canonical:56f046c622cc32aaca92fcd151b4fd6a7305948a73d9d0e5d1e3b71fbcdc04b2",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "digital_cdc": "json_canonical:a26141c3ea0d69696371e89ac12226220b991a27c42c1f26e4c939539bfb1174"
+     },
+     "strength": 0,
+     "job": null
+    }
+   ]
+  },
+  "cosim": {
+   "phase": "P3",
+   "status": "pass",
+   "attempts": 12,
+   "last": {
+    "ts": "2026-11-10T05:22:06",
+    "status": "pass",
+    "failing_count": 0,
+    "total": 0,
+    "inputs": {
+     "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+     "tb": "dir_text:b09a1dc3c43c2a9d568b5612792999816a6d6751fe0ada6c026e13752514da8a",
+     "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+     "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+     "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+     "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+     "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+     "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+     "pdk_models": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8"
+    },
+    "strength": 0,
+    "job": null
+   },
+   "history": [
+    {
+     "ts": "2026-10-28T17:41:41",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:63d865f95b5180ceb77702d57fcb98737fcc8f3f18778a347aca87f17099b554",
+      "tb": "dir_text:e76601f457dd71a7c28810b6b27918c162d06d71c71d549eb23d45226ff2958b",
+      "digital_rtl": "dir_text:f808285d38575f0d883468250bf839ca71a3b20a05422f508c69e078d6d8230e",
+      "analog_netlist": "dir_text:c20767143e29ce734d55b7e2a8cacb836b60b62cefe973cc06edc21007841f07",
+      "analog_sizing": "json_canonical:429052419ccf2b75a4fc2ec239291b317f44114890a6ed0e84d86b36d91e5c78"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-10-28T19:25:27",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:63d865f95b5180ceb77702d57fcb98737fcc8f3f18778a347aca87f17099b554",
+      "tb": "dir_text:b4415f3d9f6233270ebfbb5c09577c25784ed41fcb8cc424fd541fc17a180045",
+      "digital_rtl": "dir_text:f808285d38575f0d883468250bf839ca71a3b20a05422f508c69e078d6d8230e",
+      "analog_netlist": "dir_text:c20767143e29ce734d55b7e2a8cacb836b60b62cefe973cc06edc21007841f07",
+      "analog_sizing": "json_canonical:429052419ccf2b75a4fc2ec239291b317f44114890a6ed0e84d86b36d91e5c78"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-03T03:16:39",
+     "status": "fail",
+     "failing_count": 2,
+     "total": 2,
+     "inputs": {
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "tb": "dir_text:ba82bc20255888ca49f88914f3780164c32855f12983dab9d96e7eb4fa7fb2a2",
+      "digital_rtl": "dir_text:8ab713834709240157f344d159d8f815e1e799bfaee2816c5c2ee7e46c3361ee",
+      "analog_netlist": "dir_text:8d468722a881119be9c54613b886ace04f61e03db6064e07f16a220d9cd3d0aa",
+      "analog_sizing": "json_canonical:b5624664cc18ba3a5e930f42e7e8baff661da5ac69385c8406862defbbe7256c",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_models": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-03T03:33:52",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "tb": "dir_text:061bffb87db11f11b5bb15e0d887ec6da7957b545300ebf66b086541d4ff3d2e",
+      "digital_rtl": "dir_text:8ab713834709240157f344d159d8f815e1e799bfaee2816c5c2ee7e46c3361ee",
+      "analog_netlist": "dir_text:8d468722a881119be9c54613b886ace04f61e03db6064e07f16a220d9cd3d0aa",
+      "analog_sizing": "json_canonical:b5624664cc18ba3a5e930f42e7e8baff661da5ac69385c8406862defbbe7256c",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_models": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-03T08:16:50",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "tb": "dir_text:25293049ab73c77399f8e981267c802896925e179b96260193786c41db5582d4",
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "analog_netlist": "dir_text:8d468722a881119be9c54613b886ace04f61e03db6064e07f16a220d9cd3d0aa",
+      "analog_sizing": "json_canonical:b5624664cc18ba3a5e930f42e7e8baff661da5ac69385c8406862defbbe7256c",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_models": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-04T01:28:39",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "tb": "dir_text:222e7b5d04b87192f494ee0cbbc62ca5c457268ae89cc7428447f2ccbfecca2b",
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "analog_netlist": "dir_text:8d468722a881119be9c54613b886ace04f61e03db6064e07f16a220d9cd3d0aa",
+      "analog_sizing": "json_canonical:b5624664cc18ba3a5e930f42e7e8baff661da5ac69385c8406862defbbe7256c",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_models": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-05T00:00:01",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "tb": "dir_text:717bd2aaa81ab5a4d9ed09e573d082c44eb78fde73c438d490c75465008068af",
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-05T02:47:37",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "tb": "dir_text:a1ca94b6634a013cbff8780c23741d9be78b779e05060a2d374a2a0b1e9514a8",
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-05T09:15:29",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "tb": "dir_text:a1ca94b6634a013cbff8780c23741d9be78b779e05060a2d374a2a0b1e9514a8",
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_models": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-10T04:50:47",
+     "status": "fail",
+     "failing_count": 1,
+     "total": 1,
+     "inputs": {
+      "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+      "tb": "dir_text:f64d9b56af423a59069259848ffeb1f77de247cc98dc9c6f23d93260f406f51d",
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_models": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8"
+     },
+     "strength": 0,
+     "job": null
+    },
+    {
+     "ts": "2026-11-10T05:11:30",
+     "status": "fail",
+     "failing_count": 2,
+     "total": 2,
+     "inputs": {
+      "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+      "tb": "dir_text:49195d9c00387715673c0da96fdeaf5ddd550ae5bec154eaec443c05f8e38072",
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_models": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8"
+     },
+     "strength": 0,
+     "job": null
+    },
+    {
+     "ts": "2026-11-10T05:22:06",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+      "tb": "dir_text:b09a1dc3c43c2a9d568b5612792999816a6d6751fe0ada6c026e13752514da8a",
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_models": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8"
+     },
+     "strength": 0,
+     "job": null
+    }
+   ]
+  },
+  "top_harden": {
+   "phase": "P3",
+   "status": "pass",
+   "attempts": 37,
+   "last": {
+    "ts": "2026-12-01T12:00:13",
+    "status": "pass",
+    "failing_count": 0,
+    "total": 0,
+    "inputs": {
+     "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+     "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+     "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+     "analog_layout": "dir_text:a5d6529ee6efa71b976dfffaf8359e8976d3bc5cca4c0a26262b55518d89b66d",
+     "analog_netlist": "dir_text:ba7b88937becba5ab10e589109ea5289e0221f34720bc98d7518f39026afcba5",
+     "analog_sizing": "json_canonical:fc13250c135bbe84a96f74a8a6232fe8844ce16557a7f90ddec70b23e28d6582",
+     "analog_spec": "json_canonical:e998517083b715903bceeb49553d4568d0c832441744c0a73deb4be79ab6b744",
+     "macro_lib": "dir_text:85186a9de1a0a4624a60fca84af58df087d1e471f002c1083aef3cc7d4d90a3d",
+     "top_sdc": null,
+     "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+     "top_override": "json_canonical:6bf16c230b2ccb9d79b3e6fc67f5ebb4d05cd7d90a17347c29650d216ab25014",
+     "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+     "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+     "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+     "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+     "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+     "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+     "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+    },
+    "strength": 2,
+    "job": null,
+    "facts": {
+     "wall_s": 60.16
+    }
+   },
+   "history": [
+    {
+     "ts": "2026-10-29T23:21:38",
+     "status": "fail",
+     "failing_count": 1,
+     "total": 1,
+     "inputs": {
+      "digital_rtl": "dir_text:d57e8def30c23cb7654bbd9d72b98e3c18d24c5ee8934cf63e6d13031be58a3a",
+      "analog_layout": "dir_text:f871e89792f61ba7ea4b2d522b9886e05445d877ef534151611916559197de15",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:d38df9c39f5261221c5e25b52af98125edddbf00027cdb1c2da2a7d08560b781"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 56.03
+     }
+    },
+    {
+     "ts": "2026-10-29T23:31:16",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "digital_rtl": "dir_text:d57e8def30c23cb7654bbd9d72b98e3c18d24c5ee8934cf63e6d13031be58a3a",
+      "analog_layout": "dir_text:f871e89792f61ba7ea4b2d522b9886e05445d877ef534151611916559197de15",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:d38df9c39f5261221c5e25b52af98125edddbf00027cdb1c2da2a7d08560b781"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 97.85
+     }
+    },
+    {
+     "ts": "2026-10-29T23:42:34",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "digital_rtl": "dir_text:d57e8def30c23cb7654bbd9d72b98e3c18d24c5ee8934cf63e6d13031be58a3a",
+      "analog_layout": "dir_text:f871e89792f61ba7ea4b2d522b9886e05445d877ef534151611916559197de15",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:d38df9c39f5261221c5e25b52af98125edddbf00027cdb1c2da2a7d08560b781"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 122.73
+     }
+    },
+    {
+     "ts": "2026-10-30T00:06:14",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "digital_rtl": "dir_text:d57e8def30c23cb7654bbd9d72b98e3c18d24c5ee8934cf63e6d13031be58a3a",
+      "analog_layout": "dir_text:a6938d51783925ebc9a3a8134434a8ce6bb4fff33c9c2096b8899d3cbcd69f35",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:d38df9c39f5261221c5e25b52af98125edddbf00027cdb1c2da2a7d08560b781"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 195.61
+     }
+    },
+    {
+     "ts": "2026-10-30T06:22:00",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "digital_rtl": "dir_text:d57e8def30c23cb7654bbd9d72b98e3c18d24c5ee8934cf63e6d13031be58a3a",
+      "analog_layout": "dir_text:6ba4adfca0797274560fa76e2bf12f133ec595942061dfeb8d41241b9092f8df",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:b3407de50ce5a37a91d708102d7422d935859df3cc3eda55d0b67ae11af37883"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 162.92
+     }
+    },
+    {
+     "ts": "2026-10-30T07:26:01",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "digital_rtl": "dir_text:d57e8def30c23cb7654bbd9d72b98e3c18d24c5ee8934cf63e6d13031be58a3a",
+      "analog_layout": "dir_text:6ba4adfca0797274560fa76e2bf12f133ec595942061dfeb8d41241b9092f8df",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:35451325bacf632bec0abd56a1a7f8bb95644a261c2cfc9770eb8264a1133f23"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 144.92
+     }
+    },
+    {
+     "ts": "2026-10-30T16:08:34",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "digital_rtl": "dir_text:d57e8def30c23cb7654bbd9d72b98e3c18d24c5ee8934cf63e6d13031be58a3a",
+      "analog_layout": "dir_text:6ba4adfca0797274560fa76e2bf12f133ec595942061dfeb8d41241b9092f8df",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:1f83c464b69394bbddc89288dfdf7aa426cc47e6643760c1880dc27dddb2aedc"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 376.21
+     }
+    },
+    {
+     "ts": "2026-10-31T16:06:20",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "digital_rtl": "dir_text:8ab713834709240157f344d159d8f815e1e799bfaee2816c5c2ee7e46c3361ee",
+      "analog_layout": "dir_text:8a24557ac16738d8ff17d8a08dc211532d033e8dfec532b20126c24eac9e1d1d",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 50.62
+     }
+    },
+    {
+     "ts": "2026-11-03T03:41:51",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "digital_rtl": "dir_text:8ab713834709240157f344d159d8f815e1e799bfaee2816c5c2ee7e46c3361ee",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:d15b4ee099797898779e7addb60b6c931d54bccb75498dc898ec01fc0b60f225",
+      "analog_layout": "dir_text:8a24557ac16738d8ff17d8a08dc211532d033e8dfec532b20126c24eac9e1d1d",
+      "analog_netlist": "dir_text:8d468722a881119be9c54613b886ace04f61e03db6064e07f16a220d9cd3d0aa",
+      "analog_sizing": "json_canonical:b5624664cc18ba3a5e930f42e7e8baff661da5ac69385c8406862defbbe7256c",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:b8393ce31635fcc73a2f52d5633ad96a28f2dbcdce22eec2ef19bb04e2e3b43e",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 132.52
+     }
+    },
+    {
+     "ts": "2026-11-03T05:03:52",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "digital_rtl": "dir_text:8ab713834709240157f344d159d8f815e1e799bfaee2816c5c2ee7e46c3361ee",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:d15b4ee099797898779e7addb60b6c931d54bccb75498dc898ec01fc0b60f225",
+      "analog_layout": "dir_text:8a24557ac16738d8ff17d8a08dc211532d033e8dfec532b20126c24eac9e1d1d",
+      "analog_netlist": "dir_text:8d468722a881119be9c54613b886ace04f61e03db6064e07f16a220d9cd3d0aa",
+      "analog_sizing": "json_canonical:b5624664cc18ba3a5e930f42e7e8baff661da5ac69385c8406862defbbe7256c",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:a1a1c8cae5674fe7db0c016e6f3b8a0f9ba2b18afcf7eabe7529edb31dd95b64",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 122.64
+     }
+    },
+    {
+     "ts": "2026-11-03T05:13:30",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "digital_rtl": "dir_text:8ab713834709240157f344d159d8f815e1e799bfaee2816c5c2ee7e46c3361ee",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:d15b4ee099797898779e7addb60b6c931d54bccb75498dc898ec01fc0b60f225",
+      "analog_layout": "dir_text:8a24557ac16738d8ff17d8a08dc211532d033e8dfec532b20126c24eac9e1d1d",
+      "analog_netlist": "dir_text:8d468722a881119be9c54613b886ace04f61e03db6064e07f16a220d9cd3d0aa",
+      "analog_sizing": "json_canonical:b5624664cc18ba3a5e930f42e7e8baff661da5ac69385c8406862defbbe7256c",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:a1a1c8cae5674fe7db0c016e6f3b8a0f9ba2b18afcf7eabe7529edb31dd95b64",
+      "top_sdc": "text_eol:505b52dfba5fa1190b76b631deaa4314741293b851507c151215514aa11cfebb",
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 139.75
+     }
+    },
+    {
+     "ts": "2026-11-03T05:13:53",
+     "status": "fail",
+     "failing_count": 1,
+     "total": 1,
+     "inputs": {
+      "digital_rtl": "dir_text:8ab713834709240157f344d159d8f815e1e799bfaee2816c5c2ee7e46c3361ee",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:d15b4ee099797898779e7addb60b6c931d54bccb75498dc898ec01fc0b60f225",
+      "analog_layout": "dir_text:8a24557ac16738d8ff17d8a08dc211532d033e8dfec532b20126c24eac9e1d1d",
+      "analog_netlist": "dir_text:8d468722a881119be9c54613b886ace04f61e03db6064e07f16a220d9cd3d0aa",
+      "analog_sizing": "json_canonical:b5624664cc18ba3a5e930f42e7e8baff661da5ac69385c8406862defbbe7256c",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:a1a1c8cae5674fe7db0c016e6f3b8a0f9ba2b18afcf7eabe7529edb31dd95b64",
+      "top_sdc": "text_eol:60576884c7c8c6190fde51b98c5a4beb63aef554580e707ea34c8cf4cb2b1dc8",
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 5.21
+     }
+    },
+    {
+     "ts": "2026-11-03T05:17:18",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "digital_rtl": "dir_text:8ab713834709240157f344d159d8f815e1e799bfaee2816c5c2ee7e46c3361ee",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:d15b4ee099797898779e7addb60b6c931d54bccb75498dc898ec01fc0b60f225",
+      "analog_layout": "dir_text:8a24557ac16738d8ff17d8a08dc211532d033e8dfec532b20126c24eac9e1d1d",
+      "analog_netlist": "dir_text:8d468722a881119be9c54613b886ace04f61e03db6064e07f16a220d9cd3d0aa",
+      "analog_sizing": "json_canonical:b5624664cc18ba3a5e930f42e7e8baff661da5ac69385c8406862defbbe7256c",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:a1a1c8cae5674fe7db0c016e6f3b8a0f9ba2b18afcf7eabe7529edb31dd95b64",
+      "top_sdc": null,
+      "top_override": "text_eol:a5fa733c3a4070ec7383a6355b05701f529b4f4572578f689779446a5a3d685a",
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 127.18
+     }
+    },
+    {
+     "ts": "2026-11-03T07:58:20",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:8a24557ac16738d8ff17d8a08dc211532d033e8dfec532b20126c24eac9e1d1d",
+      "analog_netlist": "dir_text:8d468722a881119be9c54613b886ace04f61e03db6064e07f16a220d9cd3d0aa",
+      "analog_sizing": "json_canonical:b5624664cc18ba3a5e930f42e7e8baff661da5ac69385c8406862defbbe7256c",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:a1a1c8cae5674fe7db0c016e6f3b8a0f9ba2b18afcf7eabe7529edb31dd95b64",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 199.33
+     }
+    },
+    {
+     "ts": "2026-11-04T06:37:47",
+     "status": "fail",
+     "failing_count": 1,
+     "total": 1,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:933a9c8ddd60fb0f7038f8d15cb8aac9a9cc03be074d2dd91765e6aca304c393",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": null,
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 26.47
+     }
+    },
+    {
+     "ts": "2026-11-04T06:43:27",
+     "status": "fail",
+     "failing_count": 1,
+     "total": 1,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:933a9c8ddd60fb0f7038f8d15cb8aac9a9cc03be074d2dd91765e6aca304c393",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": null,
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 25.34
+     }
+    },
+    {
+     "ts": "2026-11-04T06:44:50",
+     "status": "fail",
+     "failing_count": 6,
+     "total": 6,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:933a9c8ddd60fb0f7038f8d15cb8aac9a9cc03be074d2dd91765e6aca304c393",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": null,
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 55.99
+     }
+    },
+    {
+     "ts": "2026-11-04T06:45:52",
+     "status": "fail",
+     "failing_count": 3,
+     "total": 3,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:933a9c8ddd60fb0f7038f8d15cb8aac9a9cc03be074d2dd91765e6aca304c393",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": null,
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 51.19
+     }
+    },
+    {
+     "ts": "2026-11-04T06:46:20",
+     "status": "fail",
+     "failing_count": 1,
+     "total": 1,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:933a9c8ddd60fb0f7038f8d15cb8aac9a9cc03be074d2dd91765e6aca304c393",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": null,
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 24.92
+     }
+    },
+    {
+     "ts": "2026-11-04T06:47:37",
+     "status": "fail",
+     "failing_count": 6,
+     "total": 6,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:933a9c8ddd60fb0f7038f8d15cb8aac9a9cc03be074d2dd91765e6aca304c393",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": null,
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 50.69
+     }
+    },
+    {
+     "ts": "2026-11-04T06:48:31",
+     "status": "fail",
+     "failing_count": 1,
+     "total": 1,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:933a9c8ddd60fb0f7038f8d15cb8aac9a9cc03be074d2dd91765e6aca304c393",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": null,
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 25.51
+     }
+    },
+    {
+     "ts": "2026-11-04T06:49:35",
+     "status": "fail",
+     "failing_count": 6,
+     "total": 6,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:933a9c8ddd60fb0f7038f8d15cb8aac9a9cc03be074d2dd91765e6aca304c393",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": null,
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 50.56
+     }
+    },
+    {
+     "ts": "2026-11-04T06:50:40",
+     "status": "fail",
+     "failing_count": 3,
+     "total": 3,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:933a9c8ddd60fb0f7038f8d15cb8aac9a9cc03be074d2dd91765e6aca304c393",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": null,
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 52.14
+     }
+    },
+    {
+     "ts": "2026-11-04T06:51:47",
+     "status": "fail",
+     "failing_count": 3,
+     "total": 3,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:933a9c8ddd60fb0f7038f8d15cb8aac9a9cc03be074d2dd91765e6aca304c393",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": null,
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 50.74
+     }
+    },
+    {
+     "ts": "2026-11-04T06:53:49",
+     "status": "fail",
+     "failing_count": 6,
+     "total": 6,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:933a9c8ddd60fb0f7038f8d15cb8aac9a9cc03be074d2dd91765e6aca304c393",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": null,
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 50.18
+     }
+    },
+    {
+     "ts": "2026-11-04T06:54:58",
+     "status": "fail",
+     "failing_count": 3,
+     "total": 3,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:933a9c8ddd60fb0f7038f8d15cb8aac9a9cc03be074d2dd91765e6aca304c393",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": null,
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 49.38
+     }
+    },
+    {
+     "ts": "2026-11-04T06:56:05",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:933a9c8ddd60fb0f7038f8d15cb8aac9a9cc03be074d2dd91765e6aca304c393",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": null,
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 54.25
+     }
+    },
+    {
+     "ts": "2026-11-04T06:57:07",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:933a9c8ddd60fb0f7038f8d15cb8aac9a9cc03be074d2dd91765e6aca304c393",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": null,
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 54.36
+     }
+    },
+    {
+     "ts": "2026-11-04T06:58:13",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:933a9c8ddd60fb0f7038f8d15cb8aac9a9cc03be074d2dd91765e6aca304c393",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": null,
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 55.06
+     }
+    },
+    {
+     "ts": "2026-11-04T07:00:13",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:933a9c8ddd60fb0f7038f8d15cb8aac9a9cc03be074d2dd91765e6aca304c393",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": null,
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 54.86
+     }
+    },
+    {
+     "ts": "2026-11-04T07:02:54",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:933a9c8ddd60fb0f7038f8d15cb8aac9a9cc03be074d2dd91765e6aca304c393",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": "json_canonical:6697759a6f0b930a4f5c4e27662b2ca6fb0920ec7ba7e6f9eba502cea04411bb",
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null,
+     "facts": {
+      "wall_s": 54.75
+     }
+    },
+    {
+     "ts": "2026-11-10T05:22:41",
+     "status": "fail",
+     "failing_count": 1,
+     "total": 1,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:933a9c8ddd60fb0f7038f8d15cb8aac9a9cc03be074d2dd91765e6aca304c393",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": "json_canonical:6697759a6f0b930a4f5c4e27662b2ca6fb0920ec7ba7e6f9eba502cea04411bb",
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "strength": 2,
+     "job": null
+    },
+    {
+     "ts": "2026-11-10T05:42:07",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "macro_lib": "dir_text:b129fb043075d31f30cca49bb40c933ca21c17187e1430afe03ad583b2d7a34f",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": "json_canonical:6697759a6f0b930a4f5c4e27662b2ca6fb0920ec7ba7e6f9eba502cea04411bb",
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "strength": 2,
+     "job": null,
+     "facts": {
+      "wall_s": 54.73
+     }
+    },
+    {
+     "ts": "2026-11-29T11:47:14",
+     "status": "fail",
+     "failing_count": 1,
+     "total": 1,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:acf15bddcffdab85f19ba16110fe18690065947c0a245d7e13d73f648759bfa4",
+      "analog_netlist": "dir_text:ba7b88937becba5ab10e589109ea5289e0221f34720bc98d7518f39026afcba5",
+      "analog_sizing": "json_canonical:fc13250c135bbe84a96f74a8a6232fe8844ce16557a7f90ddec70b23e28d6582",
+      "analog_spec": "json_canonical:ba69187ccac443f5ab83cc017f8416143fc47fd34754801870ccddafff2da09e",
+      "macro_lib": "dir_text:4543d4f7ff5fff1886e9a93e26c2a5cf8773cd8df0d5f67c3f3785254a27472a",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": "json_canonical:6bf16c230b2ccb9d79b3e6fc67f5ebb4d05cd7d90a17347c29650d216ab25014",
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "strength": 2,
+     "job": null,
+     "facts": {
+      "wall_s": 38.42
+     }
+    },
+    {
+     "ts": "2026-11-29T17:50:25",
+     "status": "fail",
+     "failing_count": 1,
+     "total": 1,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:6a7a7abf27b10637f6a6c6eddf181e4b43a4bbabe369882378c34ffdcc32e8fe",
+      "analog_netlist": "dir_text:ba7b88937becba5ab10e589109ea5289e0221f34720bc98d7518f39026afcba5",
+      "analog_sizing": "json_canonical:fc13250c135bbe84a96f74a8a6232fe8844ce16557a7f90ddec70b23e28d6582",
+      "analog_spec": "json_canonical:ba69187ccac443f5ab83cc017f8416143fc47fd34754801870ccddafff2da09e",
+      "macro_lib": "dir_text:84a9b59f01fe473ebfd1166b2c63183f6c7b9f2eb4f800488700b772e60822ce",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": "json_canonical:6bf16c230b2ccb9d79b3e6fc67f5ebb4d05cd7d90a17347c29650d216ab25014",
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "strength": 2,
+     "job": null
+    },
+    {
+     "ts": "2026-11-29T18:43:33",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:6a7a7abf27b10637f6a6c6eddf181e4b43a4bbabe369882378c34ffdcc32e8fe",
+      "analog_netlist": "dir_text:ba7b88937becba5ab10e589109ea5289e0221f34720bc98d7518f39026afcba5",
+      "analog_sizing": "json_canonical:fc13250c135bbe84a96f74a8a6232fe8844ce16557a7f90ddec70b23e28d6582",
+      "analog_spec": "json_canonical:e998517083b715903bceeb49553d4568d0c832441744c0a73deb4be79ab6b744",
+      "macro_lib": "dir_text:402648f864e3b1f807b9e77583b530c86b7b1dce28e5426022991aaa7ad85ba5",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": "json_canonical:6bf16c230b2ccb9d79b3e6fc67f5ebb4d05cd7d90a17347c29650d216ab25014",
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "strength": 2,
+     "job": null,
+     "facts": {
+      "wall_s": 50.31
+     }
+    },
+    {
+     "ts": "2026-12-01T12:00:13",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_layout": "dir_text:a5d6529ee6efa71b976dfffaf8359e8976d3bc5cca4c0a26262b55518d89b66d",
+      "analog_netlist": "dir_text:ba7b88937becba5ab10e589109ea5289e0221f34720bc98d7518f39026afcba5",
+      "analog_sizing": "json_canonical:fc13250c135bbe84a96f74a8a6232fe8844ce16557a7f90ddec70b23e28d6582",
+      "analog_spec": "json_canonical:e998517083b715903bceeb49553d4568d0c832441744c0a73deb4be79ab6b744",
+      "macro_lib": "dir_text:85186a9de1a0a4624a60fca84af58df087d1e471f002c1083aef3cc7d4d90a3d",
+      "top_sdc": null,
+      "digital_sdc": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+      "top_override": "json_canonical:6bf16c230b2ccb9d79b3e6fc67f5ebb4d05cd7d90a17347c29650d216ab25014",
+      "digital_override": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+      "pdk_librelane": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "strength": 2,
+     "job": null,
+     "facts": {
+      "wall_s": 60.16
+     }
+    }
+   ]
+  },
+  "top_lvs": {
+   "phase": "P3",
+   "status": "pass",
+   "attempts": 15,
+   "last": {
+    "ts": "2026-12-01T12:01:22",
+    "status": "pass",
+    "failing_count": 0,
+    "total": 0,
+    "inputs": {
+     "top_gds": "dir_text:8ae650c021c191a89ade0c9ea0ba2b6014a68c7f58c4acec7876be8529038e38",
+     "top_spec": "json_canonical:06bd81544efed874943e93d3dae6a02fc121e6e7ff8398ccf8027ecf04373941",
+     "top_macros": "dir_text:dda030f43473cd2d07ba41b352f2579038b6af51831a016bde75b5221b834b0e",
+     "top_pnl": "dir_text:fb1da7534469d80015006341ce999fc5c8ce8f553619df3ecb892889f259a8a0",
+     "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+     "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+     "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+    },
+    "strength": 0,
+    "job": null
+   },
+   "history": [
+    {
+     "ts": "2026-10-29T23:34:59",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:c4d2313512d7b2b6db6a330ad70f85525a5eb581a78436e9a2e85d50f667f567",
+      "analog_layout": "dir_text:f871e89792f61ba7ea4b2d522b9886e05445d877ef534151611916559197de15"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-10-29T23:49:42",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:9ee6ff595f71bdeff00636baaecf45431157d08de9f9f6d927e7895569bbd49b",
+      "analog_layout": "dir_text:f871e89792f61ba7ea4b2d522b9886e05445d877ef534151611916559197de15"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-10-30T00:07:52",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:57b07594df052b905f84f6af356daaac21c321866ed1c3a31c1a7207c4659784",
+      "analog_layout": "dir_text:a6938d51783925ebc9a3a8134434a8ce6bb4fff33c9c2096b8899d3cbcd69f35"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-10-30T06:24:40",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:43e993d561df709831d3cb0b6555d21a69fa6b7e766bb4ec70f35bdb6b9b634e",
+      "analog_layout": "dir_text:6ba4adfca0797274560fa76e2bf12f133ec595942061dfeb8d41241b9092f8df"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-10-30T07:28:49",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:8b8186f7c4ee5f9429f31b1ab27ab1bf0294a7defb65b1f7d9693c7ca6b8acfd",
+      "analog_layout": "dir_text:6ba4adfca0797274560fa76e2bf12f133ec595942061dfeb8d41241b9092f8df"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-10-30T16:10:48",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:db7c442a863b6255027af7a1df66cd58d5136083868327e4a0f89b004bf618eb",
+      "analog_layout": "dir_text:6ba4adfca0797274560fa76e2bf12f133ec595942061dfeb8d41241b9092f8df"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-10-31T16:06:42",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:4751b38ce921d92aa3de273e3ae0b1381ce67ddd0fdcd670943e08a12e4d09f9",
+      "analog_layout": "dir_text:8a24557ac16738d8ff17d8a08dc211532d033e8dfec532b20126c24eac9e1d1d"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-03T04:00:01",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:99d06e63fea6efdeb9108c6d38b30bff5b16ad63a0e5b147b23a6bdc68cdac1a",
+      "analog_layout": "dir_text:8a24557ac16738d8ff17d8a08dc211532d033e8dfec532b20126c24eac9e1d1d",
+      "top_spec": "json_canonical:5e3315432e78da4e991ed4f549cf7ec071a10f19f731c95a2749b35e7ab15f3f",
+      "top_macros": "dir_text:3835e8adb58a4c2cc1419417e89b8aff91d7be8a75ef6ee2d334f6d930cb19b6",
+      "top_pnl": "dir_text:62b6225f1abfe5a4bbfd9d8b6bc14620552ecb60edf0ab21348758ae17c4c505",
+      "analog_netlist": "dir_text:8d468722a881119be9c54613b886ace04f61e03db6064e07f16a220d9cd3d0aa",
+      "analog_sizing": "json_canonical:b5624664cc18ba3a5e930f42e7e8baff661da5ac69385c8406862defbbe7256c",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-03T05:05:51",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:f908598ed768b0d00f8eb82f0b06e5621d4fad822a211d761709cad92c584f45",
+      "analog_layout": "dir_text:8a24557ac16738d8ff17d8a08dc211532d033e8dfec532b20126c24eac9e1d1d",
+      "top_spec": "json_canonical:5e3315432e78da4e991ed4f549cf7ec071a10f19f731c95a2749b35e7ab15f3f",
+      "top_macros": "dir_text:c5dc1edea074c6ccef20d0fc0839391b438bd716a0260dddbe7b4c15ea2fd215",
+      "top_pnl": "dir_text:3a1c6014987e4a5f31bf5267af1850cd1adeccadec5a4b91572f84f2fd0b6fca",
+      "analog_netlist": "dir_text:8d468722a881119be9c54613b886ace04f61e03db6064e07f16a220d9cd3d0aa",
+      "analog_sizing": "json_canonical:b5624664cc18ba3a5e930f42e7e8baff661da5ac69385c8406862defbbe7256c",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-03T08:00:13",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:ac9cc9f663d8b2f57c4657524d1d09537743a45d36ee3b945e8b294dc959e2b5",
+      "analog_layout": "dir_text:8a24557ac16738d8ff17d8a08dc211532d033e8dfec532b20126c24eac9e1d1d",
+      "top_spec": "json_canonical:d3efceb3e56fa1ff06f874f117b53413ef77950820ca9b578adaa2000f5521fd",
+      "top_macros": "dir_text:a84015943c1e852bb2c981e76921a72567726c3c69d5f1dda5e61dab2674dc1c",
+      "top_pnl": "dir_text:6b955fda1c0f1bf0743ae83ddd646d275e512c0f4e78b1007e2c23d87aee9ec0",
+      "analog_netlist": "dir_text:8d468722a881119be9c54613b886ace04f61e03db6064e07f16a220d9cd3d0aa",
+      "analog_sizing": "json_canonical:b5624664cc18ba3a5e930f42e7e8baff661da5ac69385c8406862defbbe7256c",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-04T07:00:39",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:955618bcc6ea6d4e7d0ece79c51c35fbec44491dd1a27dbc782b81ee13f08bdb",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "top_spec": "json_canonical:d78dabbac9023fd2f18c8eae16c20e7c0b9f5cff0ea49bd92df20f961ac503db",
+      "top_macros": "dir_text:ed1ec98e14dc177ae1376f7a1a0947fabc4750d03ebb6bb1d4868a6fa469cf53",
+      "top_pnl": "dir_text:4ae12bae35ed69302edac7e9bf571d6b391df42167700ec8f79b0fbc2b1ad2a0",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-04T07:03:20",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:055130e2f29a2c4e35d08a453f44fc006b077d8b6040c6c9b7cc40b9dce6b334",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "top_spec": "json_canonical:d78dabbac9023fd2f18c8eae16c20e7c0b9f5cff0ea49bd92df20f961ac503db",
+      "top_macros": "dir_text:39ecdc5c84db80e42507e086729a76ec28e381f46a9ee04e3ad115dda0fb8afb",
+      "top_pnl": "dir_text:4ae12bae35ed69302edac7e9bf571d6b391df42167700ec8f79b0fbc2b1ad2a0",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-10T05:43:35",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:71e9491c9789ad2efea53dcfb53cdf1629997a228c3cffbccb2cc7cb662e5903",
+      "top_spec": "json_canonical:63a18759ee083459ec5890f9d3f26bfdd649586173c55fc2318ad0fc9f52244c",
+      "top_macros": "dir_text:50f423f8e7a3eef8237eb7a5719731b72450412ba7b892289093bffefb089ce0",
+      "top_pnl": "dir_text:d56383669a326d4c474398f73fc2af5955abc735106c806b95ae382efeafa8b1",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "strength": 0,
+     "job": null
+    },
+    {
+     "ts": "2026-11-29T19:02:50",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:4ed99c3b90398e713dd1610c23dbece8a270c4871cc14cd5631243770681bfa6",
+      "top_spec": "json_canonical:06bd81544efed874943e93d3dae6a02fc121e6e7ff8398ccf8027ecf04373941",
+      "top_macros": "dir_text:d64bd5ab9ea7864308076558c2e6c9a20a03733459fc7bcfa0750089e0dfe782",
+      "top_pnl": "dir_text:fb1da7534469d80015006341ce999fc5c8ce8f553619df3ecb892889f259a8a0",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "strength": 0,
+     "job": null
+    },
+    {
+     "ts": "2026-12-01T12:01:22",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:8ae650c021c191a89ade0c9ea0ba2b6014a68c7f58c4acec7876be8529038e38",
+      "top_spec": "json_canonical:06bd81544efed874943e93d3dae6a02fc121e6e7ff8398ccf8027ecf04373941",
+      "top_macros": "dir_text:dda030f43473cd2d07ba41b352f2579038b6af51831a016bde75b5221b834b0e",
+      "top_pnl": "dir_text:fb1da7534469d80015006341ce999fc5c8ce8f553619df3ecb892889f259a8a0",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+     },
+     "strength": 0,
+     "job": null
+    }
+   ]
+  },
+  "top_drc": {
+   "phase": "P3",
+   "status": "pass",
+   "attempts": 15,
+   "last": {
+    "ts": "2026-12-01T12:00:45",
+    "status": "pass",
+    "failing_count": 0,
+    "total": 0,
+    "inputs": {
+     "top_gds": "dir_text:8ae650c021c191a89ade0c9ea0ba2b6014a68c7f58c4acec7876be8529038e38",
+     "top_spec": "json_canonical:06bd81544efed874943e93d3dae6a02fc121e6e7ff8398ccf8027ecf04373941",
+     "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+     "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+     "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+    },
+    "strength": 0,
+    "job": null,
+    "facts": {
+     "magic_count": 0,
+     "klayout_count": 0
+    }
+   },
+   "history": [
+    {
+     "ts": "2026-10-29T23:35:36",
+     "status": "fail",
+     "failing_count": 1,
+     "total": 1,
+     "inputs": {
+      "top_gds": "dir_text:c4d2313512d7b2b6db6a330ad70f85525a5eb581a78436e9a2e85d50f667f567"
+     },
+     "job": null,
+     "facts": {
+      "magic_count": 0,
+      "klayout_count": 1
+     }
+    },
+    {
+     "ts": "2026-10-29T23:46:26",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:9ee6ff595f71bdeff00636baaecf45431157d08de9f9f6d927e7895569bbd49b"
+     },
+     "job": null,
+     "facts": {
+      "magic_count": 0,
+      "klayout_count": 0
+     }
+    },
+    {
+     "ts": "2026-10-30T00:07:18",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:57b07594df052b905f84f6af356daaac21c321866ed1c3a31c1a7207c4659784"
+     },
+     "job": null,
+     "facts": {
+      "magic_count": 0,
+      "klayout_count": 0
+     }
+    },
+    {
+     "ts": "2026-10-30T06:24:32",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:43e993d561df709831d3cb0b6555d21a69fa6b7e766bb4ec70f35bdb6b9b634e"
+     },
+     "job": null,
+     "facts": {
+      "magic_count": 0,
+      "klayout_count": 0
+     }
+    },
+    {
+     "ts": "2026-10-30T07:28:19",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:8b8186f7c4ee5f9429f31b1ab27ab1bf0294a7defb65b1f7d9693c7ca6b8acfd"
+     },
+     "job": null,
+     "facts": {
+      "magic_count": 0,
+      "klayout_count": 0
+     }
+    },
+    {
+     "ts": "2026-10-30T16:09:37",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:db7c442a863b6255027af7a1df66cd58d5136083868327e4a0f89b004bf618eb"
+     },
+     "job": null,
+     "facts": {
+      "magic_count": 0,
+      "klayout_count": 0
+     }
+    },
+    {
+     "ts": "2026-10-31T16:06:41",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:4751b38ce921d92aa3de273e3ae0b1381ce67ddd0fdcd670943e08a12e4d09f9"
+     },
+     "job": null,
+     "facts": {
+      "magic_count": 0,
+      "klayout_count": 0
+     }
+    },
+    {
+     "ts": "2026-11-03T03:59:58",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:99d06e63fea6efdeb9108c6d38b30bff5b16ad63a0e5b147b23a6bdc68cdac1a",
+      "top_spec": "json_canonical:5e3315432e78da4e991ed4f549cf7ec071a10f19f731c95a2749b35e7ab15f3f",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+     },
+     "job": null,
+     "facts": {
+      "magic_count": 0,
+      "klayout_count": 0
+     }
+    },
+    {
+     "ts": "2026-11-03T05:05:43",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:f908598ed768b0d00f8eb82f0b06e5621d4fad822a211d761709cad92c584f45",
+      "top_spec": "json_canonical:5e3315432e78da4e991ed4f549cf7ec071a10f19f731c95a2749b35e7ab15f3f",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+     },
+     "job": null,
+     "facts": {
+      "magic_count": 0,
+      "klayout_count": 0
+     }
+    },
+    {
+     "ts": "2026-11-03T08:00:09",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:ac9cc9f663d8b2f57c4657524d1d09537743a45d36ee3b945e8b294dc959e2b5",
+      "top_spec": "json_canonical:d3efceb3e56fa1ff06f874f117b53413ef77950820ca9b578adaa2000f5521fd",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+     },
+     "job": null,
+     "facts": {
+      "magic_count": 0,
+      "klayout_count": 0
+     }
+    },
+    {
+     "ts": "2026-11-04T07:00:38",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:955618bcc6ea6d4e7d0ece79c51c35fbec44491dd1a27dbc782b81ee13f08bdb",
+      "top_spec": "json_canonical:d78dabbac9023fd2f18c8eae16c20e7c0b9f5cff0ea49bd92df20f961ac503db",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+     },
+     "job": null,
+     "facts": {
+      "magic_count": 0,
+      "klayout_count": 0
+     }
+    },
+    {
+     "ts": "2026-11-04T07:03:18",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:055130e2f29a2c4e35d08a453f44fc006b077d8b6040c6c9b7cc40b9dce6b334",
+      "top_spec": "json_canonical:d78dabbac9023fd2f18c8eae16c20e7c0b9f5cff0ea49bd92df20f961ac503db",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+     },
+     "job": null,
+     "facts": {
+      "magic_count": 0,
+      "klayout_count": 0
+     }
+    },
+    {
+     "ts": "2026-11-10T05:43:33",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:71e9491c9789ad2efea53dcfb53cdf1629997a228c3cffbccb2cc7cb662e5903",
+      "top_spec": "json_canonical:63a18759ee083459ec5890f9d3f26bfdd649586173c55fc2318ad0fc9f52244c",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+     },
+     "strength": 0,
+     "job": null,
+     "facts": {
+      "magic_count": 0,
+      "klayout_count": 0
+     }
+    },
+    {
+     "ts": "2026-11-29T18:48:23",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:4ed99c3b90398e713dd1610c23dbece8a270c4871cc14cd5631243770681bfa6",
+      "top_spec": "json_canonical:06bd81544efed874943e93d3dae6a02fc121e6e7ff8398ccf8027ecf04373941",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+     },
+     "strength": 0,
+     "job": null,
+     "facts": {
+      "magic_count": 0,
+      "klayout_count": 0
+     }
+    },
+    {
+     "ts": "2026-12-01T12:00:45",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:8ae650c021c191a89ade0c9ea0ba2b6014a68c7f58c4acec7876be8529038e38",
+      "top_spec": "json_canonical:06bd81544efed874943e93d3dae6a02fc121e6e7ff8398ccf8027ecf04373941",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+     },
+     "strength": 0,
+     "job": null,
+     "facts": {
+      "magic_count": 0,
+      "klayout_count": 0
+     }
+    }
+   ]
+  },
+  "precheck": {
+   "phase": "P3",
+   "status": "pass",
+   "attempts": 14,
+   "last": {
+    "ts": "2026-12-01T12:02:27",
+    "status": "pass",
+    "failing_count": 0,
+    "total": 0,
+    "inputs": {
+     "top_gds": "dir_text:8ae650c021c191a89ade0c9ea0ba2b6014a68c7f58c4acec7876be8529038e38",
+     "top_lef": "dir_text:599de5d6ace5dbe4649ee9ed4915140cf898e93de4a129fd870429579b05912c",
+     "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+     "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+     "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+     "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+    },
+    "strength": 0,
+    "job": null,
+    "facts": {
+     "checks_run": 12
+    }
+   },
+   "history": [
+    {
+     "ts": "2026-10-29T23:54:27",
+     "status": "fail",
+     "failing_count": 2,
+     "total": 2,
+     "inputs": {
+      "top_gds": "dir_text:9ee6ff595f71bdeff00636baaecf45431157d08de9f9f6d927e7895569bbd49b",
+      "interface": "json_canonical:63d865f95b5180ceb77702d57fcb98737fcc8f3f18778a347aca87f17099b554"
+     },
+     "job": null,
+     "facts": {
+      "checks_run": 12
+     }
+    },
+    {
+     "ts": "2026-10-30T00:08:52",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:57b07594df052b905f84f6af356daaac21c321866ed1c3a31c1a7207c4659784",
+      "interface": "json_canonical:63d865f95b5180ceb77702d57fcb98737fcc8f3f18778a347aca87f17099b554"
+     },
+     "job": null,
+     "facts": {
+      "checks_run": 12
+     }
+    },
+    {
+     "ts": "2026-10-30T06:40:35",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:43e993d561df709831d3cb0b6555d21a69fa6b7e766bb4ec70f35bdb6b9b634e",
+      "interface": "json_canonical:63d865f95b5180ceb77702d57fcb98737fcc8f3f18778a347aca87f17099b554"
+     },
+     "job": null,
+     "facts": {
+      "checks_run": 12
+     }
+    },
+    {
+     "ts": "2026-10-30T07:29:33",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:8b8186f7c4ee5f9429f31b1ab27ab1bf0294a7defb65b1f7d9693c7ca6b8acfd",
+      "interface": "json_canonical:63d865f95b5180ceb77702d57fcb98737fcc8f3f18778a347aca87f17099b554"
+     },
+     "job": null,
+     "facts": {
+      "checks_run": 12
+     }
+    },
+    {
+     "ts": "2026-10-30T16:14:46",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:db7c442a863b6255027af7a1df66cd58d5136083868327e4a0f89b004bf618eb",
+      "interface": "json_canonical:63d865f95b5180ceb77702d57fcb98737fcc8f3f18778a347aca87f17099b554"
+     },
+     "job": null,
+     "facts": {
+      "checks_run": 12
+     }
+    },
+    {
+     "ts": "2026-10-31T16:07:06",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:4751b38ce921d92aa3de273e3ae0b1381ce67ddd0fdcd670943e08a12e4d09f9",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993"
+     },
+     "job": null,
+     "facts": {
+      "checks_run": 12
+     }
+    },
+    {
+     "ts": "2026-11-03T04:01:21",
+     "status": "fail",
+     "failing_count": 1,
+     "total": 1,
+     "inputs": {
+      "top_gds": "dir_text:99d06e63fea6efdeb9108c6d38b30bff5b16ad63a0e5b147b23a6bdc68cdac1a",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+     },
+     "job": null,
+     "facts": {
+      "checks_run": 12
+     }
+    },
+    {
+     "ts": "2026-11-03T05:08:15",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:f908598ed768b0d00f8eb82f0b06e5621d4fad822a211d761709cad92c584f45",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+     },
+     "job": null,
+     "facts": {
+      "checks_run": 12
+     }
+    },
+    {
+     "ts": "2026-11-03T08:01:55",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:ac9cc9f663d8b2f57c4657524d1d09537743a45d36ee3b945e8b294dc959e2b5",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+     },
+     "job": null,
+     "facts": {
+      "checks_run": 12
+     }
+    },
+    {
+     "ts": "2026-11-04T07:01:05",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:955618bcc6ea6d4e7d0ece79c51c35fbec44491dd1a27dbc782b81ee13f08bdb",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+     },
+     "job": null,
+     "facts": {
+      "checks_run": 12
+     }
+    },
+    {
+     "ts": "2026-11-04T07:03:45",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:055130e2f29a2c4e35d08a453f44fc006b077d8b6040c6c9b7cc40b9dce6b334",
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+     },
+     "job": null,
+     "facts": {
+      "checks_run": 12
+     }
+    },
+    {
+     "ts": "2026-11-10T05:44:31",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:71e9491c9789ad2efea53dcfb53cdf1629997a228c3cffbccb2cc7cb662e5903",
+      "top_lef": "dir_text:7c30ce3d75f9941ba858c0b7eee87c7fa53f44d6c9c95f321e4d19cd8b26c539",
+      "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+     },
+     "strength": 0,
+     "job": null,
+     "facts": {
+      "checks_run": 12
+     }
+    },
+    {
+     "ts": "2026-11-29T19:13:58",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:4ed99c3b90398e713dd1610c23dbece8a270c4871cc14cd5631243770681bfa6",
+      "top_lef": "dir_text:599de5d6ace5dbe4649ee9ed4915140cf898e93de4a129fd870429579b05912c",
+      "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+     },
+     "strength": 0,
+     "job": null,
+     "facts": {
+      "checks_run": 12
+     }
+    },
+    {
+     "ts": "2026-12-01T12:02:27",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "top_gds": "dir_text:8ae650c021c191a89ade0c9ea0ba2b6014a68c7f58c4acec7876be8529038e38",
+      "top_lef": "dir_text:599de5d6ace5dbe4649ee9ed4915140cf898e93de4a129fd870429579b05912c",
+      "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+      "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+     },
+     "strength": 0,
+     "job": null,
+     "facts": {
+      "checks_run": 12
+     }
+    }
+   ]
+  },
+  "macro_lib": {
+   "phase": "P3",
+   "status": "pass",
+   "attempts": 8,
+   "last": {
+    "ts": "2026-12-01T11:58:38",
+    "status": "pass",
+    "failing_count": 0,
+    "total": 0,
+    "inputs": {
+     "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+     "analog_netlist": "dir_text:ba7b88937becba5ab10e589109ea5289e0221f34720bc98d7518f39026afcba5",
+     "analog_sizing": "json_canonical:fc13250c135bbe84a96f74a8a6232fe8844ce16557a7f90ddec70b23e28d6582",
+     "analog_spec": "json_canonical:e998517083b715903bceeb49553d4568d0c832441744c0a73deb4be79ab6b744",
+     "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+     "pdk_models": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8",
+     "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32"
+    },
+    "strength": 1,
+    "job": null,
+    "facts": {
+     "corners": {
+      "tt_025C_3v30": {
+       "lib": "pll_analog__tt_025C_3v30.lib",
+       "vdd": 3.3,
+       "input_cap_pf": {
+        "cp_trim0": {
+         "capacitance": 0.03159060606060606,
+         "rise_capacitance": 0.03043030303030303,
+         "fall_capacitance": 0.03159060606060606
+        },
+        "cp_trim1": {
+         "capacitance": 0.03236,
+         "rise_capacitance": 0.03223242424242424,
+         "fall_capacitance": 0.03236
+        },
+        "pfd_dn": {
+         "capacitance": 0.026279757575757578,
+         "rise_capacitance": 0.026278272727272727,
+         "fall_capacitance": 0.026279757575757578
+        },
+        "pfd_up": {
+         "capacitance": 0.031636363636363636,
+         "rise_capacitance": 0.03156151515151515,
+         "fall_capacitance": 0.031636363636363636
+        },
+        "pll_en": {
+         "capacitance": 0.10358636363636364,
+         "rise_capacitance": 0.1024148484848485,
+         "fall_capacitance": 0.10358636363636364
+        }
+       },
+       "running_mhz_by_load": {
+        "vco_div2": [
+         125.68,
+         125.66,
+         125.66
+        ]
+       }
+      },
+      "ss_125C_3v00": {
+       "lib": "pll_analog__ss_125C_3v00.lib",
+       "vdd": 3.0,
+       "input_cap_pf": {
+        "cp_trim0": {
+         "capacitance": 0.0316691,
+         "rise_capacitance": 0.030597700000000002,
+         "fall_capacitance": 0.0316691
+        },
+        "cp_trim1": {
+         "capacitance": 0.032196166666666665,
+         "rise_capacitance": 0.032051500000000004,
+         "fall_capacitance": 0.032196166666666665
+        },
+        "pfd_dn": {
+         "capacitance": 0.026565066666666665,
+         "rise_capacitance": 0.026564366666666665,
+         "fall_capacitance": 0.026565066666666665
+        },
+        "pfd_up": {
+         "capacitance": 0.0314307,
+         "rise_capacitance": 0.031312266666666665,
+         "fall_capacitance": 0.0314307
+        },
+        "pll_en": {
+         "capacitance": 0.10208799999999998,
+         "rise_capacitance": 0.101036,
+         "fall_capacitance": 0.10208799999999998
+        }
+       },
+       "running_mhz_by_load": {
+        "vco_div2": [
+         95.72,
+         95.72,
+         95.71
+        ]
+       }
+      },
+      "ff_n40C_3v60": {
+       "lib": "pll_analog__ff_n40C_3v60.lib",
+       "vdd": 3.6,
+       "input_cap_pf": {
+        "cp_trim0": {
+         "capacitance": 0.031510555555555556,
+         "rise_capacitance": 0.030297222222222222,
+         "fall_capacitance": 0.031510555555555556
+        },
+        "cp_trim1": {
+         "capacitance": 0.03251972222222222,
+         "rise_capacitance": 0.032419444444444445,
+         "fall_capacitance": 0.03251972222222222
+        },
+        "pfd_dn": {
+         "capacitance": 0.026010305555555554,
+         "rise_capacitance": 0.026010305555555554,
+         "fall_capacitance": 0.02600808333333333
+        },
+        "pfd_up": {
+         "capacitance": 0.03185027777777778,
+         "rise_capacitance": 0.03181083333333334,
+         "fall_capacitance": 0.03185027777777778
+        },
+        "pll_en": {
+         "capacitance": 0.10500472222222222,
+         "rise_capacitance": 0.10384916666666667,
+         "fall_capacitance": 0.10500472222222222
+        }
+       },
+       "running_mhz_by_load": {
+        "vco_div2": [
+         151.35,
+         151.35,
+         151.29
+        ]
+       }
+      }
+     }
+    }
+   },
+   "history": [
+    {
+     "ts": "2026-11-03T06:15:47",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "analog_netlist": "dir_text:8d468722a881119be9c54613b886ace04f61e03db6064e07f16a220d9cd3d0aa",
+      "analog_sizing": "json_canonical:b5624664cc18ba3a5e930f42e7e8baff661da5ac69385c8406862defbbe7256c",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_models": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32"
+     },
+     "job": null,
+     "facts": {
+      "corners": {
+       "tt_025C_3v30": {
+        "lib": "pll_analog__tt_025C_3v30.lib",
+        "vdd": 3.3,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.012682,
+          "rise_capacitance": 0.012099181818181818,
+          "fall_capacitance": 0.012682
+         },
+         "cp_trim1": {
+          "capacitance": 0.013496333333333332,
+          "rise_capacitance": 0.013496333333333332,
+          "fall_capacitance": 0.013418242424242423
+         },
+         "pfd_dn": {
+          "capacitance": 0.028648000000000003,
+          "rise_capacitance": 0.0286249696969697,
+          "fall_capacitance": 0.028648000000000003
+         },
+         "pfd_up": {
+          "capacitance": 0.03311454545454545,
+          "rise_capacitance": 0.033100000000000004,
+          "fall_capacitance": 0.03311454545454545
+         },
+         "pll_en": {
+          "capacitance": 0.059432727272727276,
+          "rise_capacitance": 0.05777787878787879,
+          "fall_capacitance": 0.059432727272727276
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          147.28,
+          147.21,
+          147.02
+         ]
+        }
+       },
+       "ss_125C_3v00": {
+        "lib": "pll_analog__ss_125C_3v00.lib",
+        "vdd": 3.0,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.012831333333333333,
+          "rise_capacitance": 0.012302766666666668,
+          "fall_capacitance": 0.012831333333333333
+         },
+         "cp_trim1": {
+          "capacitance": 0.013464466666666666,
+          "rise_capacitance": 0.013464466666666666,
+          "fall_capacitance": 0.013382066666666668
+         },
+         "pfd_dn": {
+          "capacitance": 0.028954166666666666,
+          "rise_capacitance": 0.028943233333333332,
+          "fall_capacitance": 0.028954166666666666
+         },
+         "pfd_up": {
+          "capacitance": 0.03291476666666667,
+          "rise_capacitance": 0.03287133333333333,
+          "fall_capacitance": 0.03291476666666667
+         },
+         "pll_en": {
+          "capacitance": 0.06095966666666666,
+          "rise_capacitance": 0.05945233333333333,
+          "fall_capacitance": 0.06095966666666666
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          109.97,
+          109.94,
+          109.78
+         ]
+        }
+       },
+       "ff_n40C_3v60": {
+        "lib": "pll_analog__ff_n40C_3v60.lib",
+        "vdd": 3.6,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.012539611111111112,
+          "rise_capacitance": 0.011916222222222222,
+          "fall_capacitance": 0.012539611111111112
+         },
+         "cp_trim1": {
+          "capacitance": 0.013531833333333333,
+          "rise_capacitance": 0.013531833333333333,
+          "fall_capacitance": 0.01345825
+         },
+         "pfd_dn": {
+          "capacitance": 0.02834361111111111,
+          "rise_capacitance": 0.028343055555555555,
+          "fall_capacitance": 0.02834361111111111
+         },
+         "pfd_up": {
+          "capacitance": 0.03334111111111111,
+          "rise_capacitance": 0.03333166666666666,
+          "fall_capacitance": 0.03334111111111111
+         },
+         "pll_en": {
+          "capacitance": 0.05777222222222221,
+          "rise_capacitance": 0.05621361111111111,
+          "fall_capacitance": 0.05777222222222221
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          180.44,
+          180.34,
+          179.92
+         ]
+        }
+       }
+      }
+     }
+    },
+    {
+     "ts": "2026-11-04T06:37:17",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_models": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32"
+     },
+     "job": null,
+     "facts": {
+      "corners": {
+       "tt_025C_3v30": {
+        "lib": "pll_analog__tt_025C_3v30.lib",
+        "vdd": 3.3,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.012933151515151516,
+          "rise_capacitance": 0.012267363636363635,
+          "fall_capacitance": 0.012933151515151516
+         },
+         "cp_trim1": {
+          "capacitance": 0.013874696969696971,
+          "rise_capacitance": 0.013874696969696971,
+          "fall_capacitance": 0.013794606060606061
+         },
+         "pfd_dn": {
+          "capacitance": 0.02946024242424243,
+          "rise_capacitance": 0.029439060606060607,
+          "fall_capacitance": 0.02946024242424243
+         },
+         "pfd_up": {
+          "capacitance": 0.03382484848484849,
+          "rise_capacitance": 0.033746060606060606,
+          "fall_capacitance": 0.03382484848484849
+         },
+         "pll_en": {
+          "capacitance": 0.059892727272727285,
+          "rise_capacitance": 0.05830575757575757,
+          "fall_capacitance": 0.059892727272727285
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          129.2,
+          129.15,
+          128.95
+         ]
+        }
+       },
+       "ss_125C_3v00": {
+        "lib": "pll_analog__ss_125C_3v00.lib",
+        "vdd": 3.0,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.013081700000000002,
+          "rise_capacitance": 0.0124854,
+          "fall_capacitance": 0.013081700000000002
+         },
+         "cp_trim1": {
+          "capacitance": 0.013842533333333332,
+          "rise_capacitance": 0.013842533333333332,
+          "fall_capacitance": 0.013759833333333332
+         },
+         "pfd_dn": {
+          "capacitance": 0.029795433333333333,
+          "rise_capacitance": 0.029775066666666666,
+          "fall_capacitance": 0.029795433333333333
+         },
+         "pfd_up": {
+          "capacitance": 0.03358166666666667,
+          "rise_capacitance": 0.03351966666666667,
+          "fall_capacitance": 0.03358166666666667
+         },
+         "pll_en": {
+          "capacitance": 0.061400333333333335,
+          "rise_capacitance": 0.059957,
+          "fall_capacitance": 0.061400333333333335
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          99.36,
+          99.34,
+          99.22
+         ]
+        }
+       },
+       "ff_n40C_3v60": {
+        "lib": "pll_analog__ff_n40C_3v60.lib",
+        "vdd": 3.6,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.012801444444444443,
+          "rise_capacitance": 0.012075361111111111,
+          "fall_capacitance": 0.012801444444444443
+         },
+         "cp_trim1": {
+          "capacitance": 0.013907055555555556,
+          "rise_capacitance": 0.013907055555555556,
+          "fall_capacitance": 0.013835749999999999
+         },
+         "pfd_dn": {
+          "capacitance": 0.02916,
+          "rise_capacitance": 0.029159444444444446,
+          "fall_capacitance": 0.02916
+         },
+         "pfd_up": {
+          "capacitance": 0.033971388888888884,
+          "rise_capacitance": 0.03396138888888889,
+          "fall_capacitance": 0.033971388888888884
+         },
+         "pll_en": {
+          "capacitance": 0.058097777777777776,
+          "rise_capacitance": 0.05668583333333334,
+          "fall_capacitance": 0.058097777777777776
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          156.01,
+          155.93,
+          155.52
+         ]
+        }
+       }
+      }
+     }
+    },
+    {
+     "ts": "2026-11-10T05:40:44",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "analog_spec": "json_canonical:e83ce1631a319ff62b62a11b82ac06db943156d3cd5f10ddac3860926b9e644f",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_models": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32"
+     },
+     "strength": 1,
+     "job": null,
+     "facts": {
+      "corners": {
+       "tt_025C_3v30": {
+        "lib": "pll_analog__tt_025C_3v30.lib",
+        "vdd": 3.3,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.012933151515151516,
+          "rise_capacitance": 0.01226739393939394,
+          "fall_capacitance": 0.012933151515151516
+         },
+         "cp_trim1": {
+          "capacitance": 0.013874696969696971,
+          "rise_capacitance": 0.013874696969696971,
+          "fall_capacitance": 0.013794545454545455
+         },
+         "pfd_dn": {
+          "capacitance": 0.029460272727272727,
+          "rise_capacitance": 0.029438727272727273,
+          "fall_capacitance": 0.029460272727272727
+         },
+         "pfd_up": {
+          "capacitance": 0.03381515151515151,
+          "rise_capacitance": 0.033746060606060606,
+          "fall_capacitance": 0.03381515151515151
+         },
+         "pll_en": {
+          "capacitance": 0.05992060606060606,
+          "rise_capacitance": 0.0583460606060606,
+          "fall_capacitance": 0.05992060606060606
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          129.23,
+          129.18,
+          128.98
+         ]
+        }
+       },
+       "ss_125C_3v00": {
+        "lib": "pll_analog__ss_125C_3v00.lib",
+        "vdd": 3.0,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.013082,
+          "rise_capacitance": 0.012483433333333334,
+          "fall_capacitance": 0.013082
+         },
+         "cp_trim1": {
+          "capacitance": 0.013840266666666665,
+          "rise_capacitance": 0.013840266666666665,
+          "fall_capacitance": 0.013759033333333334
+         },
+         "pfd_dn": {
+          "capacitance": 0.02978503333333333,
+          "rise_capacitance": 0.029773233333333333,
+          "fall_capacitance": 0.02978503333333333
+         },
+         "pfd_up": {
+          "capacitance": 0.033569666666666664,
+          "rise_capacitance": 0.033524,
+          "fall_capacitance": 0.033569666666666664
+         },
+         "pll_en": {
+          "capacitance": 0.061448,
+          "rise_capacitance": 0.060005666666666665,
+          "fall_capacitance": 0.061448
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          99.31,
+          99.29,
+          99.15
+         ]
+        }
+       },
+       "ff_n40C_3v60": {
+        "lib": "pll_analog__ff_n40C_3v60.lib",
+        "vdd": 3.6,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.012801472222222223,
+          "rise_capacitance": 0.012075388888888887,
+          "fall_capacitance": 0.012801472222222223
+         },
+         "cp_trim1": {
+          "capacitance": 0.013907083333333332,
+          "rise_capacitance": 0.013907083333333332,
+          "fall_capacitance": 0.013835583333333333
+         },
+         "pfd_dn": {
+          "capacitance": 0.02916,
+          "rise_capacitance": 0.029159444444444446,
+          "fall_capacitance": 0.02916
+         },
+         "pfd_up": {
+          "capacitance": 0.033971388888888884,
+          "rise_capacitance": 0.03396138888888889,
+          "fall_capacitance": 0.033971388888888884
+         },
+         "pll_en": {
+          "capacitance": 0.058020555555555554,
+          "rise_capacitance": 0.0566575,
+          "fall_capacitance": 0.058020555555555554
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          156.05,
+          155.98,
+          155.57
+         ]
+        }
+       }
+      }
+     }
+    },
+    {
+     "ts": "2026-11-29T11:45:51",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+      "analog_netlist": "dir_text:ba7b88937becba5ab10e589109ea5289e0221f34720bc98d7518f39026afcba5",
+      "analog_sizing": "json_canonical:fc13250c135bbe84a96f74a8a6232fe8844ce16557a7f90ddec70b23e28d6582",
+      "analog_spec": "json_canonical:ba69187ccac443f5ab83cc017f8416143fc47fd34754801870ccddafff2da09e",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_models": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32"
+     },
+     "strength": 1,
+     "job": null,
+     "facts": {
+      "corners": {
+       "tt_025C_3v30": {
+        "lib": "pll_analog__tt_025C_3v30.lib",
+        "vdd": 3.3,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.032005757575757576,
+          "rise_capacitance": 0.03085151515151515,
+          "fall_capacitance": 0.032005757575757576
+         },
+         "cp_trim1": {
+          "capacitance": 0.03246727272727273,
+          "rise_capacitance": 0.0323369696969697,
+          "fall_capacitance": 0.03246727272727273
+         },
+         "pfd_dn": {
+          "capacitance": 0.025812787878787883,
+          "rise_capacitance": 0.025808121212121213,
+          "fall_capacitance": 0.025812787878787883
+         },
+         "pfd_up": {
+          "capacitance": 0.030749090909090913,
+          "rise_capacitance": 0.030670606060606058,
+          "fall_capacitance": 0.030749090909090913
+         },
+         "pll_en": {
+          "capacitance": 0.10268848484848485,
+          "rise_capacitance": 0.10136545454545455,
+          "fall_capacitance": 0.10268848484848485
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          125.09,
+          125.08,
+          125.06
+         ]
+        }
+       },
+       "ss_125C_3v00": {
+        "lib": "pll_analog__ss_125C_3v00.lib",
+        "vdd": 3.0,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.032077166666666664,
+          "rise_capacitance": 0.03100416666666667,
+          "fall_capacitance": 0.032077166666666664
+         },
+         "cp_trim1": {
+          "capacitance": 0.032299966666666666,
+          "rise_capacitance": 0.03215423333333334,
+          "fall_capacitance": 0.032299966666666666
+         },
+         "pfd_dn": {
+          "capacitance": 0.026096499999999998,
+          "rise_capacitance": 0.026093433333333336,
+          "fall_capacitance": 0.026096499999999998
+         },
+         "pfd_up": {
+          "capacitance": 0.030529499999999998,
+          "rise_capacitance": 0.030408300000000003,
+          "fall_capacitance": 0.030529499999999998
+         },
+         "pll_en": {
+          "capacitance": 0.101144,
+          "rise_capacitance": 0.09990133333333334,
+          "fall_capacitance": 0.101144
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          95.62,
+          95.62,
+          95.61
+         ]
+        }
+       },
+       "ff_n40C_3v60": {
+        "lib": "pll_analog__ff_n40C_3v60.lib",
+        "vdd": 3.6,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.031946111111111106,
+          "rise_capacitance": 0.030731666666666668,
+          "fall_capacitance": 0.031946111111111106
+         },
+         "cp_trim1": {
+          "capacitance": 0.03262388888888889,
+          "rise_capacitance": 0.032523611111111114,
+          "fall_capacitance": 0.03262388888888889
+         },
+         "pfd_dn": {
+          "capacitance": 0.025539916666666666,
+          "rise_capacitance": 0.025539055555555554,
+          "fall_capacitance": 0.025539916666666666
+         },
+         "pfd_up": {
+          "capacitance": 0.030951666666666666,
+          "rise_capacitance": 0.03091027777777778,
+          "fall_capacitance": 0.030951666666666666
+         },
+         "pll_en": {
+          "capacitance": 0.10425861111111111,
+          "rise_capacitance": 0.10294388888888889,
+          "fall_capacitance": 0.10425861111111111
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          151.22,
+          151.22,
+          151.17
+         ]
+        }
+       }
+      }
+     }
+    },
+    {
+     "ts": "2026-11-29T17:33:26",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+      "analog_netlist": "dir_text:ba7b88937becba5ab10e589109ea5289e0221f34720bc98d7518f39026afcba5",
+      "analog_sizing": "json_canonical:fc13250c135bbe84a96f74a8a6232fe8844ce16557a7f90ddec70b23e28d6582",
+      "analog_spec": "json_canonical:ba69187ccac443f5ab83cc017f8416143fc47fd34754801870ccddafff2da09e",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_models": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32"
+     },
+     "strength": 1,
+     "job": null,
+     "facts": {
+      "corners": {
+       "tt_025C_3v30": {
+        "lib": "pll_analog__tt_025C_3v30.lib",
+        "vdd": 3.3,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.03159060606060606,
+          "rise_capacitance": 0.03043030303030303,
+          "fall_capacitance": 0.03159060606060606
+         },
+         "cp_trim1": {
+          "capacitance": 0.03236,
+          "rise_capacitance": 0.03223242424242424,
+          "fall_capacitance": 0.03236
+         },
+         "pfd_dn": {
+          "capacitance": 0.026279818181818182,
+          "rise_capacitance": 0.026278272727272727,
+          "fall_capacitance": 0.026279818181818182
+         },
+         "pfd_up": {
+          "capacitance": 0.031636363636363636,
+          "rise_capacitance": 0.03156151515151515,
+          "fall_capacitance": 0.031636363636363636
+         },
+         "pll_en": {
+          "capacitance": 0.1035869696969697,
+          "rise_capacitance": 0.10241454545454545,
+          "fall_capacitance": 0.1035869696969697
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          125.68,
+          125.66,
+          125.64
+         ]
+        }
+       },
+       "ss_125C_3v00": {
+        "lib": "pll_analog__ss_125C_3v00.lib",
+        "vdd": 3.0,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.031668800000000004,
+          "rise_capacitance": 0.030596166666666667,
+          "fall_capacitance": 0.031668800000000004
+         },
+         "cp_trim1": {
+          "capacitance": 0.032195966666666666,
+          "rise_capacitance": 0.03205003333333333,
+          "fall_capacitance": 0.032195966666666666
+         },
+         "pfd_dn": {
+          "capacitance": 0.026563866666666668,
+          "rise_capacitance": 0.026562099999999998,
+          "fall_capacitance": 0.026563866666666668
+         },
+         "pfd_up": {
+          "capacitance": 0.03143086666666667,
+          "rise_capacitance": 0.03130823333333334,
+          "fall_capacitance": 0.03143086666666667
+         },
+         "pll_en": {
+          "capacitance": 0.10209166666666665,
+          "rise_capacitance": 0.101038,
+          "fall_capacitance": 0.10209166666666665
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          95.71,
+          95.71,
+          95.7
+         ]
+        }
+       },
+       "ff_n40C_3v60": {
+        "lib": "pll_analog__ff_n40C_3v60.lib",
+        "vdd": 3.6,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.031510555555555556,
+          "rise_capacitance": 0.030297222222222222,
+          "fall_capacitance": 0.031510555555555556
+         },
+         "cp_trim1": {
+          "capacitance": 0.03251972222222222,
+          "rise_capacitance": 0.032419444444444445,
+          "fall_capacitance": 0.03251972222222222
+         },
+         "pfd_dn": {
+          "capacitance": 0.026010305555555554,
+          "rise_capacitance": 0.026010305555555554,
+          "fall_capacitance": 0.02600808333333333
+         },
+         "pfd_up": {
+          "capacitance": 0.03185027777777778,
+          "rise_capacitance": 0.03181083333333334,
+          "fall_capacitance": 0.03185027777777778
+         },
+         "pll_en": {
+          "capacitance": 0.10500416666666666,
+          "rise_capacitance": 0.10384861111111111,
+          "fall_capacitance": 0.10500416666666666
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          151.33,
+          151.33,
+          151.29
+         ]
+        }
+       }
+      }
+     }
+    },
+    {
+     "ts": "2026-11-29T18:12:29",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+      "analog_netlist": "dir_text:ba7b88937becba5ab10e589109ea5289e0221f34720bc98d7518f39026afcba5",
+      "analog_sizing": "json_canonical:fc13250c135bbe84a96f74a8a6232fe8844ce16557a7f90ddec70b23e28d6582",
+      "analog_spec": "json_canonical:b38800cfd701410e6643005600e3d8f51be47c4b114acb59e27df7e5d3d69e78",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_models": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32"
+     },
+     "strength": 1,
+     "job": null,
+     "facts": {
+      "corners": {
+       "tt_025C_3v30": {
+        "lib": "pll_analog__tt_025C_3v30.lib",
+        "vdd": 3.3,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.03159060606060606,
+          "rise_capacitance": 0.03043030303030303,
+          "fall_capacitance": 0.03159060606060606
+         },
+         "cp_trim1": {
+          "capacitance": 0.03236,
+          "rise_capacitance": 0.03223242424242424,
+          "fall_capacitance": 0.03236
+         },
+         "pfd_dn": {
+          "capacitance": 0.026279818181818182,
+          "rise_capacitance": 0.026278272727272727,
+          "fall_capacitance": 0.026279818181818182
+         },
+         "pfd_up": {
+          "capacitance": 0.031636363636363636,
+          "rise_capacitance": 0.03156151515151515,
+          "fall_capacitance": 0.031636363636363636
+         },
+         "pll_en": {
+          "capacitance": 0.1035869696969697,
+          "rise_capacitance": 0.10241454545454545,
+          "fall_capacitance": 0.1035869696969697
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          125.68,
+          125.66,
+          125.64
+         ]
+        }
+       },
+       "ss_125C_3v00": {
+        "lib": "pll_analog__ss_125C_3v00.lib",
+        "vdd": 3.0,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.031668800000000004,
+          "rise_capacitance": 0.030596166666666667,
+          "fall_capacitance": 0.031668800000000004
+         },
+         "cp_trim1": {
+          "capacitance": 0.032195966666666666,
+          "rise_capacitance": 0.03205003333333333,
+          "fall_capacitance": 0.032195966666666666
+         },
+         "pfd_dn": {
+          "capacitance": 0.026563866666666668,
+          "rise_capacitance": 0.026562099999999998,
+          "fall_capacitance": 0.026563866666666668
+         },
+         "pfd_up": {
+          "capacitance": 0.03143086666666667,
+          "rise_capacitance": 0.03130823333333334,
+          "fall_capacitance": 0.03143086666666667
+         },
+         "pll_en": {
+          "capacitance": 0.10209166666666665,
+          "rise_capacitance": 0.101038,
+          "fall_capacitance": 0.10209166666666665
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          95.71,
+          95.71,
+          95.7
+         ]
+        }
+       },
+       "ff_n40C_3v60": {
+        "lib": "pll_analog__ff_n40C_3v60.lib",
+        "vdd": 3.6,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.031510555555555556,
+          "rise_capacitance": 0.030297222222222222,
+          "fall_capacitance": 0.031510555555555556
+         },
+         "cp_trim1": {
+          "capacitance": 0.03251972222222222,
+          "rise_capacitance": 0.032419444444444445,
+          "fall_capacitance": 0.03251972222222222
+         },
+         "pfd_dn": {
+          "capacitance": 0.026010305555555554,
+          "rise_capacitance": 0.026010305555555554,
+          "fall_capacitance": 0.02600808333333333
+         },
+         "pfd_up": {
+          "capacitance": 0.03185027777777778,
+          "rise_capacitance": 0.03181083333333334,
+          "fall_capacitance": 0.03185027777777778
+         },
+         "pll_en": {
+          "capacitance": 0.10500416666666666,
+          "rise_capacitance": 0.10384861111111111,
+          "fall_capacitance": 0.10500416666666666
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          151.33,
+          151.33,
+          151.29
+         ]
+        }
+       }
+      }
+     }
+    },
+    {
+     "ts": "2026-11-29T18:34:45",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+      "analog_netlist": "dir_text:ba7b88937becba5ab10e589109ea5289e0221f34720bc98d7518f39026afcba5",
+      "analog_sizing": "json_canonical:fc13250c135bbe84a96f74a8a6232fe8844ce16557a7f90ddec70b23e28d6582",
+      "analog_spec": "json_canonical:e998517083b715903bceeb49553d4568d0c832441744c0a73deb4be79ab6b744",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_models": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32"
+     },
+     "strength": 1,
+     "job": null,
+     "facts": {
+      "corners": {
+       "tt_025C_3v30": {
+        "lib": "pll_analog__tt_025C_3v30.lib",
+        "vdd": 3.3,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.03159060606060606,
+          "rise_capacitance": 0.03043030303030303,
+          "fall_capacitance": 0.03159060606060606
+         },
+         "cp_trim1": {
+          "capacitance": 0.03236,
+          "rise_capacitance": 0.03223242424242424,
+          "fall_capacitance": 0.03236
+         },
+         "pfd_dn": {
+          "capacitance": 0.026279818181818182,
+          "rise_capacitance": 0.026278272727272727,
+          "fall_capacitance": 0.026279818181818182
+         },
+         "pfd_up": {
+          "capacitance": 0.031636363636363636,
+          "rise_capacitance": 0.03156151515151515,
+          "fall_capacitance": 0.031636363636363636
+         },
+         "pll_en": {
+          "capacitance": 0.1035869696969697,
+          "rise_capacitance": 0.10241454545454545,
+          "fall_capacitance": 0.1035869696969697
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          125.68,
+          125.66,
+          125.64
+         ]
+        }
+       },
+       "ss_125C_3v00": {
+        "lib": "pll_analog__ss_125C_3v00.lib",
+        "vdd": 3.0,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.031668800000000004,
+          "rise_capacitance": 0.030596166666666667,
+          "fall_capacitance": 0.031668800000000004
+         },
+         "cp_trim1": {
+          "capacitance": 0.032195966666666666,
+          "rise_capacitance": 0.03205003333333333,
+          "fall_capacitance": 0.032195966666666666
+         },
+         "pfd_dn": {
+          "capacitance": 0.026563866666666668,
+          "rise_capacitance": 0.026562099999999998,
+          "fall_capacitance": 0.026563866666666668
+         },
+         "pfd_up": {
+          "capacitance": 0.03143086666666667,
+          "rise_capacitance": 0.03130823333333334,
+          "fall_capacitance": 0.03143086666666667
+         },
+         "pll_en": {
+          "capacitance": 0.10209166666666665,
+          "rise_capacitance": 0.101038,
+          "fall_capacitance": 0.10209166666666665
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          95.71,
+          95.71,
+          95.7
+         ]
+        }
+       },
+       "ff_n40C_3v60": {
+        "lib": "pll_analog__ff_n40C_3v60.lib",
+        "vdd": 3.6,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.031510555555555556,
+          "rise_capacitance": 0.030297222222222222,
+          "fall_capacitance": 0.031510555555555556
+         },
+         "cp_trim1": {
+          "capacitance": 0.03251972222222222,
+          "rise_capacitance": 0.032419444444444445,
+          "fall_capacitance": 0.03251972222222222
+         },
+         "pfd_dn": {
+          "capacitance": 0.026010305555555554,
+          "rise_capacitance": 0.026010305555555554,
+          "fall_capacitance": 0.02600808333333333
+         },
+         "pfd_up": {
+          "capacitance": 0.03185027777777778,
+          "rise_capacitance": 0.03181083333333334,
+          "fall_capacitance": 0.03185027777777778
+         },
+         "pll_en": {
+          "capacitance": 0.10500416666666666,
+          "rise_capacitance": 0.10384861111111111,
+          "fall_capacitance": 0.10500416666666666
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          151.33,
+          151.33,
+          151.29
+         ]
+        }
+       }
+      }
+     }
+    },
+    {
+     "ts": "2026-12-01T11:58:38",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+      "analog_netlist": "dir_text:ba7b88937becba5ab10e589109ea5289e0221f34720bc98d7518f39026afcba5",
+      "analog_sizing": "json_canonical:fc13250c135bbe84a96f74a8a6232fe8844ce16557a7f90ddec70b23e28d6582",
+      "analog_spec": "json_canonical:e998517083b715903bceeb49553d4568d0c832441744c0a73deb4be79ab6b744",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+      "pdk_models": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8",
+      "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32"
+     },
+     "strength": 1,
+     "job": null,
+     "facts": {
+      "corners": {
+       "tt_025C_3v30": {
+        "lib": "pll_analog__tt_025C_3v30.lib",
+        "vdd": 3.3,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.03159060606060606,
+          "rise_capacitance": 0.03043030303030303,
+          "fall_capacitance": 0.03159060606060606
+         },
+         "cp_trim1": {
+          "capacitance": 0.03236,
+          "rise_capacitance": 0.03223242424242424,
+          "fall_capacitance": 0.03236
+         },
+         "pfd_dn": {
+          "capacitance": 0.026279757575757578,
+          "rise_capacitance": 0.026278272727272727,
+          "fall_capacitance": 0.026279757575757578
+         },
+         "pfd_up": {
+          "capacitance": 0.031636363636363636,
+          "rise_capacitance": 0.03156151515151515,
+          "fall_capacitance": 0.031636363636363636
+         },
+         "pll_en": {
+          "capacitance": 0.10358636363636364,
+          "rise_capacitance": 0.1024148484848485,
+          "fall_capacitance": 0.10358636363636364
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          125.68,
+          125.66,
+          125.66
+         ]
+        }
+       },
+       "ss_125C_3v00": {
+        "lib": "pll_analog__ss_125C_3v00.lib",
+        "vdd": 3.0,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.0316691,
+          "rise_capacitance": 0.030597700000000002,
+          "fall_capacitance": 0.0316691
+         },
+         "cp_trim1": {
+          "capacitance": 0.032196166666666665,
+          "rise_capacitance": 0.032051500000000004,
+          "fall_capacitance": 0.032196166666666665
+         },
+         "pfd_dn": {
+          "capacitance": 0.026565066666666665,
+          "rise_capacitance": 0.026564366666666665,
+          "fall_capacitance": 0.026565066666666665
+         },
+         "pfd_up": {
+          "capacitance": 0.0314307,
+          "rise_capacitance": 0.031312266666666665,
+          "fall_capacitance": 0.0314307
+         },
+         "pll_en": {
+          "capacitance": 0.10208799999999998,
+          "rise_capacitance": 0.101036,
+          "fall_capacitance": 0.10208799999999998
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          95.72,
+          95.72,
+          95.71
+         ]
+        }
+       },
+       "ff_n40C_3v60": {
+        "lib": "pll_analog__ff_n40C_3v60.lib",
+        "vdd": 3.6,
+        "input_cap_pf": {
+         "cp_trim0": {
+          "capacitance": 0.031510555555555556,
+          "rise_capacitance": 0.030297222222222222,
+          "fall_capacitance": 0.031510555555555556
+         },
+         "cp_trim1": {
+          "capacitance": 0.03251972222222222,
+          "rise_capacitance": 0.032419444444444445,
+          "fall_capacitance": 0.03251972222222222
+         },
+         "pfd_dn": {
+          "capacitance": 0.026010305555555554,
+          "rise_capacitance": 0.026010305555555554,
+          "fall_capacitance": 0.02600808333333333
+         },
+         "pfd_up": {
+          "capacitance": 0.03185027777777778,
+          "rise_capacitance": 0.03181083333333334,
+          "fall_capacitance": 0.03185027777777778
+         },
+         "pll_en": {
+          "capacitance": 0.10500472222222222,
+          "rise_capacitance": 0.10384916666666667,
+          "fall_capacitance": 0.10500472222222222
+         }
+        },
+        "running_mhz_by_load": {
+         "vco_div2": [
+          151.35,
+          151.35,
+          151.29
+         ]
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  "release": {
+   "phase": "P4",
+   "status": "pass",
+   "attempts": 8,
+   "last": {
+    "ts": "2026-11-05T15:23:05",
+    "status": "pass",
+    "failing_count": 0,
+    "total": 0,
+    "inputs": {
+     "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+     "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+     "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+     "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+     "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+     "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+     "digital_side_spec": "json_canonical:cb93edda54baaee26760eb26db6706825e81b2115551096896f59387aec11b05",
+     "analog_side_spec": "json_canonical:56f046c622cc32aaca92fcd151b4fd6a7305948a73d9d0e5d1e3b71fbcdc04b2",
+     "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2"
+    },
+    "job": null
+   },
+   "history": [
+    {
+     "ts": "2026-11-04T01:31:57",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "analog_layout": "dir_text:8a24557ac16738d8ff17d8a08dc211532d033e8dfec532b20126c24eac9e1d1d",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_netlist": "dir_text:8d468722a881119be9c54613b886ace04f61e03db6064e07f16a220d9cd3d0aa",
+      "analog_sizing": "json_canonical:b5624664cc18ba3a5e930f42e7e8baff661da5ac69385c8406862defbbe7256c",
+      "digital_side_spec": "json_canonical:cb93edda54baaee26760eb26db6706825e81b2115551096896f59387aec11b05",
+      "analog_side_spec": "json_canonical:56f046c622cc32aaca92fcd151b4fd6a7305948a73d9d0e5d1e3b71fbcdc04b2",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-04T02:12:59",
+     "status": "fail",
+     "failing_count": 5,
+     "total": 5,
+     "inputs": {
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "analog_layout": "dir_text:08c5be02f2620045b3efa91239e1c46e80deeccb8818d50b1b1ac6633ac18791",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "digital_side_spec": "json_canonical:cb93edda54baaee26760eb26db6706825e81b2115551096896f59387aec11b05",
+      "analog_side_spec": "json_canonical:56f046c622cc32aaca92fcd151b4fd6a7305948a73d9d0e5d1e3b71fbcdc04b2",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-05T05:56:23",
+     "status": "fail",
+     "failing_count": 7,
+     "total": 7,
+     "inputs": {
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-05T05:58:09",
+     "status": "fail",
+     "failing_count": 2,
+     "total": 2,
+     "inputs": {
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "digital_side_spec": "json_canonical:cb93edda54baaee26760eb26db6706825e81b2115551096896f59387aec11b05",
+      "analog_side_spec": "json_canonical:56f046c622cc32aaca92fcd151b4fd6a7305948a73d9d0e5d1e3b71fbcdc04b2",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-05T05:58:41",
+     "status": "fail",
+     "failing_count": 1,
+     "total": 1,
+     "inputs": {
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "digital_side_spec": "json_canonical:cb93edda54baaee26760eb26db6706825e81b2115551096896f59387aec11b05",
+      "analog_side_spec": "json_canonical:56f046c622cc32aaca92fcd151b4fd6a7305948a73d9d0e5d1e3b71fbcdc04b2",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-05T09:15:32",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "digital_side_spec": "json_canonical:cb93edda54baaee26760eb26db6706825e81b2115551096896f59387aec11b05",
+      "analog_side_spec": "json_canonical:56f046c622cc32aaca92fcd151b4fd6a7305948a73d9d0e5d1e3b71fbcdc04b2",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-05T15:22:56",
+     "status": "fail",
+     "failing_count": 2,
+     "total": 2,
+     "inputs": {
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "digital_spec": "json_canonical:9a59398a3893b42f9e92d65173f9fe3ea000b07f8f258d38e7b09f77b38e04a8",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "digital_side_spec": "json_canonical:cb93edda54baaee26760eb26db6706825e81b2115551096896f59387aec11b05",
+      "analog_side_spec": "json_canonical:56f046c622cc32aaca92fcd151b4fd6a7305948a73d9d0e5d1e3b71fbcdc04b2",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2"
+     },
+     "job": null
+    },
+    {
+     "ts": "2026-11-05T15:23:05",
+     "status": "pass",
+     "failing_count": 0,
+     "total": 0,
+     "inputs": {
+      "interface": "json_canonical:30046614966aa2dee60c415e751aaac80bfd4e168c3e0882f0236b147c8b0993",
+      "digital_rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+      "analog_layout": "dir_text:694748310b756094dbb36e66d23d1777dd45ce98ec61883ee98ec538c342f7c2",
+      "digital_spec": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+      "analog_netlist": "dir_text:72e7200a3c9e02cd78bdc112073ef262fb3544a58a254495026d2470c42bd773",
+      "analog_sizing": "json_canonical:08a286fe28cea1d5117d2aa1388d5be8b26279f33d4eb29b189e9030a66e8b0e",
+      "digital_side_spec": "json_canonical:cb93edda54baaee26760eb26db6706825e81b2115551096896f59387aec11b05",
+      "analog_side_spec": "json_canonical:56f046c622cc32aaca92fcd151b4fd6a7305948a73d9d0e5d1e3b71fbcdc04b2",
+      "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2"
+     },
+     "job": null
+    }
+   ]
+  }
+ },
+ "jobs": {
+  "1": {
+   "gate": "top_harden",
+   "pid": 1042181,
+   "started": "2026-11-10T05:22:37",
+   "finished": "2026-11-10T05:22:45",
+   "status": "done",
+   "log": "log/jobs/job-1.log",
+   "result": {
+    "exit_code": 1
+   }
+  },
+  "2": {
+   "gate": "top_harden",
+   "pid": 1707890,
+   "started": "2026-11-10T05:41:04",
+   "finished": "2026-11-10T05:42:07",
+   "status": "done",
+   "log": "log/jobs/job-2.log",
+   "result": {
+    "exit_code": 0
+   }
+  }
+ },
+ "holdout": null,
+ "optimise": null,
+ "human": {},
+ "artifacts": {
+  "interface": {
+   "path": "interface.yaml",
+   "kind": "interface",
+   "sha256": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+   "hashed": "2026-12-01T12:02:27"
+  },
+  "tb": {
+   "path": "tb",
+   "kind": "tb",
+   "sha256": "dir_text:b09a1dc3c43c2a9d568b5612792999816a6d6751fe0ada6c026e13752514da8a",
+   "hashed": "2026-11-10T05:22:06"
+  },
+  "digital_rtl": {
+   "path": "digital/rtl",
+   "kind": "digital_rtl",
+   "sha256": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+   "hashed": "2026-12-01T12:00:13"
+  },
+  "analog_netlist": {
+   "path": "analog/netlist",
+   "kind": "analog_netlist",
+   "sha256": "dir_text:ba7b88937becba5ab10e589109ea5289e0221f34720bc98d7518f39026afcba5",
+   "hashed": "2026-12-01T12:00:13"
+  },
+  "analog_sizing": {
+   "path": "analog/sizing/sizing.yaml",
+   "kind": "analog_sizing",
+   "sha256": "json_canonical:fc13250c135bbe84a96f74a8a6232fe8844ce16557a7f90ddec70b23e28d6582",
+   "hashed": "2026-12-01T12:00:13"
+  },
+  "analog_layout": {
+   "path": "analog/layout",
+   "kind": "analog_layout",
+   "sha256": "dir_text:a5d6529ee6efa71b976dfffaf8359e8976d3bc5cca4c0a26262b55518d89b66d",
+   "hashed": "2026-12-01T12:00:13"
+  },
+  "top_sdc": {
+   "path": "top.sdc",
+   "kind": "top_sdc",
+   "sha256": null,
+   "hashed": "2026-12-01T12:00:13"
+  },
+  "digital_sdc": {
+   "path": "digital/harden/constraints.sdc",
+   "kind": "digital_sdc",
+   "sha256": "text_eol:ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+   "hashed": "2026-12-01T12:00:13"
+  },
+  "top_gds": {
+   "path": "top/harden/runs/run/final/gds",
+   "kind": "top_gds",
+   "sha256": "dir_text:8ae650c021c191a89ade0c9ea0ba2b6014a68c7f58c4acec7876be8529038e38",
+   "hashed": "2026-12-01T12:02:27"
+  },
+  "pdk_version": {
+   "path": "${PDK_ROOT}/SOURCES",
+   "kind": "pdk_version",
+   "sha256": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+   "hashed": "2026-12-01T12:02:27"
+  },
+  "pdk_models": {
+   "path": "${PDK_ROOT}/libs.tech/ngspice",
+   "kind": "pdk_models",
+   "sha256": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8",
+   "hashed": "2026-12-01T11:58:38"
+  },
+  "digital_side_spec": {
+   "path": "digital_spec.yaml",
+   "kind": "digital_side_spec",
+   "sha256": "json_canonical:cb93edda54baaee26760eb26db6706825e81b2115551096896f59387aec11b05",
+   "hashed": "2026-11-10T04:49:33"
+  },
+  "analog_side_spec": {
+   "path": "analog_spec.yaml",
+   "kind": "analog_side_spec",
+   "sha256": "json_canonical:56f046c622cc32aaca92fcd151b4fd6a7305948a73d9d0e5d1e3b71fbcdc04b2",
+   "hashed": "2026-11-10T04:49:33"
+  },
+  "digital_spec": {
+   "path": "digital/spec/spec.yaml",
+   "kind": "digital_spec",
+   "sha256": "json_canonical:78b4a0f063fd37769f3297d0430caafbbb18aa3a196a0e96455aef00c64a68d4",
+   "hashed": "2026-12-01T12:00:13"
+  },
+  "analog_spec": {
+   "path": "analog/spec/spec.yaml",
+   "kind": "analog_spec",
+   "sha256": "json_canonical:e998517083b715903bceeb49553d4568d0c832441744c0a73deb4be79ab6b744",
+   "hashed": "2026-12-01T12:00:13"
+  },
+  "macro_lib": {
+   "path": "macro_lib",
+   "kind": "macro_lib",
+   "sha256": "dir_text:85186a9de1a0a4624a60fca84af58df087d1e471f002c1083aef3cc7d4d90a3d",
+   "hashed": "2026-12-01T12:00:13"
+  },
+  "pdk_liberty": {
+   "path": "${PDK_ROOT}/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib",
+   "kind": "pdk_liberty",
+   "sha256": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32",
+   "hashed": "2026-12-01T12:00:13"
+  },
+  "pdk_librelane": {
+   "path": "${PDK_ROOT}/libs.tech/librelane",
+   "kind": "pdk_librelane",
+   "sha256": "dir_text:34d9ac7321e45f53bb312360322931fa53cbee081929f4bd7047d6e84b5fdb37",
+   "hashed": "2026-12-01T12:00:13"
+  },
+  "pdk_magic": {
+   "path": "${PDK_ROOT}/libs.tech/magic",
+   "kind": "pdk_magic",
+   "sha256": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+   "hashed": "2026-12-01T12:02:27"
+  },
+  "pdk_klayout": {
+   "path": "${PDK_ROOT}/libs.tech/klayout",
+   "kind": "pdk_klayout",
+   "sha256": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d",
+   "hashed": "2026-12-01T12:02:27"
+  },
+  "pdk_netgen": {
+   "path": "${PDK_ROOT}/libs.tech/netgen",
+   "kind": "pdk_netgen",
+   "sha256": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04",
+   "hashed": "2026-12-01T12:01:22"
+  },
+  "top_spec": {
+   "path": "top/spec/spec.yaml",
+   "kind": "top_spec",
+   "sha256": "json_canonical:06bd81544efed874943e93d3dae6a02fc121e6e7ff8398ccf8027ecf04373941",
+   "hashed": "2026-12-01T12:01:22"
+  },
+  "top_macros": {
+   "path": "top/macros",
+   "kind": "top_macros",
+   "sha256": "dir_text:dda030f43473cd2d07ba41b352f2579038b6af51831a016bde75b5221b834b0e",
+   "hashed": "2026-12-01T12:01:22"
+  },
+  "top_pnl": {
+   "path": "top/harden/runs/run/final/pnl",
+   "kind": "top_pnl",
+   "sha256": "dir_text:fb1da7534469d80015006341ce999fc5c8ce8f553619df3ecb892889f259a8a0",
+   "hashed": "2026-12-01T12:01:22"
+  },
+  "top_override": {
+   "path": "top.override.json",
+   "kind": "top_override",
+   "sha256": "json_canonical:6bf16c230b2ccb9d79b3e6fc67f5ebb4d05cd7d90a17347c29650d216ab25014",
+   "hashed": "2026-12-01T12:00:13"
+  },
+  "digital_override": {
+   "path": "digital/harden/config.override.json",
+   "kind": "digital_override",
+   "sha256": "json_canonical:63af259ef061e65a95c14cfc962522bbc4dde79425aa893e1ee9aae447b2b3bf",
+   "hashed": "2026-12-01T12:00:13"
+  },
+  "digital_cdc": {
+   "path": "digital/spec/cdc.yaml",
+   "kind": "digital_cdc",
+   "sha256": "json_canonical:a26141c3ea0d69696371e89ac12226220b991a27c42c1f26e4c939539bfb1174",
+   "hashed": "2026-11-10T04:49:33"
+  },
+  "top_lef": {
+   "path": "top/harden/runs/run/final/lef",
+   "kind": "top_lef",
+   "sha256": "dir_text:599de5d6ace5dbe4649ee9ed4915140cf898e93de4a129fd870429579b05912c",
+   "hashed": "2026-12-01T12:02:27"
+  }
+ },
+ "open_issues": [],
+ "next_issue_id": 1,
+ "next_job_id": 3,
+ "budgets": {
+  "fix_loops": {}
+ },
+ "decisions": [],
+ "edits": [
+  {
+   "ts": "2026-10-28T15:33:38",
+   "class": "interface_edit",
+   "refs": [
+    "interface.yaml",
+    "analog_spec.yaml",
+    "digital_spec.yaml"
+   ],
+   "note": "vco_out load: up to 370 MHz (the analog VCO ceiling at every corner); clk_fb <= 46 MHz",
+   "human_hold": 2,
+   "gates": [
+    "split",
+    "cosim",
+    "top_harden",
+    "top_drc",
+    "top_lvs",
+    "precheck",
+    "release"
+   ],
+   "gates_marked": [
+    "split"
+   ],
+   "stale_artifacts": []
+  }
+ ],
+ "spawns": [
+  {
+   "ts": "2026-09-27T00:27:24",
+   "role": "splitter",
+   "model": "fable",
+   "phase": "P1"
+  },
+  {
+   "ts": "2026-10-28T15:35:06",
+   "role": "integrator",
+   "model": "opus",
+   "effort": "high",
+   "phase": "P3"
+  }
+ ],
+ "history": [
+  {
+   "ts": "2026-09-27T00:27:07",
+   "event": "init",
+   "skill": "msde",
+   "block": "pll",
+   "phase": "P0"
+  },
+  {
+   "ts": "2026-09-27T00:27:23",
+   "event": "phase",
+   "phase": "P1",
+   "prev": "P0"
+  },
+  {
+   "ts": "2026-09-27T00:27:24",
+   "event": "spawn",
+   "role": "splitter",
+   "model": "fable"
+  },
+  {
+   "ts": "2026-09-27T00:31:08",
+   "event": "gate",
+   "gate": "split",
+   "status": "pass",
+   "attempt": 1,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-09-27T00:32:45",
+   "event": "gate",
+   "gate": "split",
+   "status": "pass",
+   "attempt": 2,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-09-27T00:34:05",
+   "event": "gate",
+   "gate": "split",
+   "status": "pass",
+   "attempt": 3,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-09-27T00:35:03",
+   "event": "phase",
+   "phase": "P2",
+   "prev": "P1"
+  },
+  {
+   "ts": "2026-09-27T00:42:24",
+   "event": "gate",
+   "gate": "split",
+   "status": "pass",
+   "attempt": 4,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-28T15:33:38",
+   "event": "edit",
+   "edit_class": "interface_edit",
+   "refs": [
+    "interface.yaml",
+    "analog_spec.yaml",
+    "digital_spec.yaml"
+   ],
+   "human_hold": 2
+  },
+  {
+   "ts": "2026-10-28T15:33:45",
+   "event": "gate",
+   "gate": "split",
+   "status": "pass",
+   "attempt": 5,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-28T15:35:06",
+   "event": "spawn",
+   "role": "integrator",
+   "model": "opus"
+  },
+  {
+   "ts": "2026-10-28T17:41:41",
+   "event": "gate",
+   "gate": "cosim",
+   "status": "pass",
+   "attempt": 1,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-28T19:25:27",
+   "event": "gate",
+   "gate": "cosim",
+   "status": "pass",
+   "attempt": 2,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-29T23:21:38",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "fail",
+   "attempt": 1,
+   "failing_count": 1
+  },
+  {
+   "ts": "2026-10-29T23:31:16",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "pass",
+   "attempt": 2,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-29T23:34:59",
+   "event": "gate",
+   "gate": "top_lvs",
+   "status": "pass",
+   "attempt": 1,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-29T23:35:36",
+   "event": "gate",
+   "gate": "top_drc",
+   "status": "fail",
+   "attempt": 1,
+   "failing_count": 1
+  },
+  {
+   "ts": "2026-10-29T23:42:34",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "pass",
+   "attempt": 3,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-29T23:46:26",
+   "event": "gate",
+   "gate": "top_drc",
+   "status": "pass",
+   "attempt": 2,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-29T23:49:42",
+   "event": "gate",
+   "gate": "top_lvs",
+   "status": "pass",
+   "attempt": 2,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-29T23:54:27",
+   "event": "gate",
+   "gate": "precheck",
+   "status": "fail",
+   "attempt": 1,
+   "failing_count": 2
+  },
+  {
+   "ts": "2026-10-30T00:06:14",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "pass",
+   "attempt": 4,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-30T00:07:18",
+   "event": "gate",
+   "gate": "top_drc",
+   "status": "pass",
+   "attempt": 3,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-30T00:07:52",
+   "event": "gate",
+   "gate": "top_lvs",
+   "status": "pass",
+   "attempt": 3,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-30T00:08:52",
+   "event": "gate",
+   "gate": "precheck",
+   "status": "pass",
+   "attempt": 2,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-30T06:22:00",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "pass",
+   "attempt": 5,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-30T06:24:32",
+   "event": "gate",
+   "gate": "top_drc",
+   "status": "pass",
+   "attempt": 4,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-30T06:24:40",
+   "event": "gate",
+   "gate": "top_lvs",
+   "status": "pass",
+   "attempt": 4,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-30T06:31:04",
+   "event": "gate_error",
+   "gate": "precheck",
+   "error": "CheckError: precheck.py timed out after 300s: Command '['<modules>/chip-flow/bin/eda', 'python3', '/work/blocks/pll/top/log/precheck_run/precheck/precheck.py', '--gds', '/work/blocks/pll/top/"
+  },
+  {
+   "ts": "2026-10-30T06:40:35",
+   "event": "gate",
+   "gate": "precheck",
+   "status": "pass",
+   "attempt": 3,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-30T07:26:01",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "pass",
+   "attempt": 6,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-30T07:28:19",
+   "event": "gate",
+   "gate": "top_drc",
+   "status": "pass",
+   "attempt": 5,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-30T07:28:49",
+   "event": "gate",
+   "gate": "top_lvs",
+   "status": "pass",
+   "attempt": 5,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-30T07:29:33",
+   "event": "gate",
+   "gate": "precheck",
+   "status": "pass",
+   "attempt": 4,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-30T16:08:34",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "pass",
+   "attempt": 7,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-30T16:09:37",
+   "event": "gate",
+   "gate": "top_drc",
+   "status": "pass",
+   "attempt": 6,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-30T16:10:48",
+   "event": "gate",
+   "gate": "top_lvs",
+   "status": "pass",
+   "attempt": 6,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-30T16:14:46",
+   "event": "gate",
+   "gate": "precheck",
+   "status": "pass",
+   "attempt": 5,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-31T16:06:20",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "pass",
+   "attempt": 8,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-31T16:06:41",
+   "event": "gate",
+   "gate": "top_drc",
+   "status": "pass",
+   "attempt": 7,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-31T16:06:42",
+   "event": "gate",
+   "gate": "top_lvs",
+   "status": "pass",
+   "attempt": 7,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-10-31T16:07:06",
+   "event": "gate",
+   "gate": "precheck",
+   "status": "pass",
+   "attempt": 6,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-03T03:16:39",
+   "event": "gate",
+   "gate": "cosim",
+   "status": "fail",
+   "attempt": 3,
+   "failing_count": 2
+  },
+  {
+   "ts": "2026-11-03T03:33:52",
+   "event": "gate",
+   "gate": "cosim",
+   "status": "pass",
+   "attempt": 4,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-03T03:34:31",
+   "event": "gate",
+   "gate": "split",
+   "status": "fail",
+   "attempt": 6,
+   "failing_count": 2
+  },
+  {
+   "ts": "2026-11-03T03:41:51",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "pass",
+   "attempt": 9,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-03T03:59:58",
+   "event": "gate",
+   "gate": "top_drc",
+   "status": "pass",
+   "attempt": 8,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-03T04:00:01",
+   "event": "gate",
+   "gate": "top_lvs",
+   "status": "pass",
+   "attempt": 8,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-03T04:01:21",
+   "event": "gate",
+   "gate": "precheck",
+   "status": "fail",
+   "attempt": 7,
+   "failing_count": 1
+  },
+  {
+   "ts": "2026-11-03T04:09:12",
+   "event": "gate",
+   "gate": "split",
+   "status": "pass",
+   "attempt": 7,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-03T05:03:52",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "pass",
+   "attempt": 10,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-03T05:05:43",
+   "event": "gate",
+   "gate": "top_drc",
+   "status": "pass",
+   "attempt": 9,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-03T05:05:51",
+   "event": "gate",
+   "gate": "top_lvs",
+   "status": "pass",
+   "attempt": 9,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-03T05:08:15",
+   "event": "gate",
+   "gate": "precheck",
+   "status": "pass",
+   "attempt": 8,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-03T05:13:30",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "pass",
+   "attempt": 11,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-03T05:13:53",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "fail",
+   "attempt": 12,
+   "failing_count": 1
+  },
+  {
+   "ts": "2026-11-03T05:14:53",
+   "event": "gate_error",
+   "gate": "top_harden",
+   "error": "CheckError: ~/projects/ece298a-pll/blocks/pll/top/harden/config.override.json sets ['DEFAULT_CORNER'], which the engine or the TT template owns (tile/PDK keys, the design's own file list, th"
+  },
+  {
+   "ts": "2026-11-03T05:17:18",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "pass",
+   "attempt": 13,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-03T06:15:47",
+   "event": "gate",
+   "gate": "macro_lib",
+   "status": "pass",
+   "attempt": 1,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-03T07:54:48",
+   "event": "gate",
+   "gate": "split",
+   "status": "pass",
+   "attempt": 8,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-03T07:58:20",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "pass",
+   "attempt": 14,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-03T08:00:09",
+   "event": "gate",
+   "gate": "top_drc",
+   "status": "pass",
+   "attempt": 10,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-03T08:00:13",
+   "event": "gate",
+   "gate": "top_lvs",
+   "status": "pass",
+   "attempt": 10,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-03T08:01:55",
+   "event": "gate",
+   "gate": "precheck",
+   "status": "pass",
+   "attempt": 9,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-03T08:16:50",
+   "event": "gate",
+   "gate": "cosim",
+   "status": "pass",
+   "attempt": 5,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-04T01:28:39",
+   "event": "gate",
+   "gate": "cosim",
+   "status": "pass",
+   "attempt": 6,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-04T01:31:57",
+   "event": "gate",
+   "gate": "release",
+   "status": "pass",
+   "attempt": 1,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-04T02:12:59",
+   "event": "gate",
+   "gate": "release",
+   "status": "fail",
+   "attempt": 2,
+   "failing_count": 5
+  },
+  {
+   "ts": "2026-11-04T06:37:17",
+   "event": "gate",
+   "gate": "macro_lib",
+   "status": "pass",
+   "attempt": 2,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-04T06:37:47",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "fail",
+   "attempt": 15,
+   "failing_count": 1
+  },
+  {
+   "ts": "2026-11-04T06:43:27",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "fail",
+   "attempt": 16,
+   "failing_count": 1
+  },
+  {
+   "ts": "2026-11-04T06:44:50",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "fail",
+   "attempt": 17,
+   "failing_count": 6
+  },
+  {
+   "ts": "2026-11-04T06:45:52",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "fail",
+   "attempt": 18,
+   "failing_count": 3
+  },
+  {
+   "ts": "2026-11-04T06:46:20",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "fail",
+   "attempt": 19,
+   "failing_count": 1
+  },
+  {
+   "ts": "2026-11-04T06:47:37",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "fail",
+   "attempt": 20,
+   "failing_count": 6
+  },
+  {
+   "ts": "2026-11-04T06:48:31",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "fail",
+   "attempt": 21,
+   "failing_count": 1
+  },
+  {
+   "ts": "2026-11-04T06:49:35",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "fail",
+   "attempt": 22,
+   "failing_count": 6
+  },
+  {
+   "ts": "2026-11-04T06:50:40",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "fail",
+   "attempt": 23,
+   "failing_count": 3
+  },
+  {
+   "ts": "2026-11-04T06:51:47",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "fail",
+   "attempt": 24,
+   "failing_count": 3
+  },
+  {
+   "ts": "2026-11-04T06:53:49",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "fail",
+   "attempt": 25,
+   "failing_count": 6
+  },
+  {
+   "ts": "2026-11-04T06:54:58",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "fail",
+   "attempt": 26,
+   "failing_count": 3
+  },
+  {
+   "ts": "2026-11-04T06:56:05",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "pass",
+   "attempt": 27,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-04T06:57:07",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "pass",
+   "attempt": 28,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-04T06:58:13",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "pass",
+   "attempt": 29,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-04T07:00:13",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "pass",
+   "attempt": 30,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-04T07:00:38",
+   "event": "gate",
+   "gate": "top_drc",
+   "status": "pass",
+   "attempt": 11,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-04T07:00:39",
+   "event": "gate",
+   "gate": "top_lvs",
+   "status": "pass",
+   "attempt": 11,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-04T07:01:05",
+   "event": "gate",
+   "gate": "precheck",
+   "status": "pass",
+   "attempt": 10,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-04T07:01:54",
+   "event": "artifact",
+   "name": "top_override",
+   "path": "top.override.json"
+  },
+  {
+   "ts": "2026-11-04T07:02:54",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "pass",
+   "attempt": 31,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-04T07:03:18",
+   "event": "gate",
+   "gate": "top_drc",
+   "status": "pass",
+   "attempt": 12,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-04T07:03:20",
+   "event": "gate",
+   "gate": "top_lvs",
+   "status": "pass",
+   "attempt": 12,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-04T07:03:45",
+   "event": "gate",
+   "gate": "precheck",
+   "status": "pass",
+   "attempt": 11,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-05T00:00:01",
+   "event": "gate",
+   "gate": "cosim",
+   "status": "pass",
+   "attempt": 7,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-05T02:47:37",
+   "event": "gate",
+   "gate": "cosim",
+   "status": "pass",
+   "attempt": 8,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-05T05:56:23",
+   "event": "gate",
+   "gate": "release",
+   "status": "fail",
+   "attempt": 3,
+   "failing_count": 7
+  },
+  {
+   "ts": "2026-11-05T05:58:09",
+   "event": "gate",
+   "gate": "release",
+   "status": "fail",
+   "attempt": 4,
+   "failing_count": 2
+  },
+  {
+   "ts": "2026-11-05T05:58:41",
+   "event": "gate",
+   "gate": "release",
+   "status": "fail",
+   "attempt": 5,
+   "failing_count": 1
+  },
+  {
+   "ts": "2026-11-05T09:15:29",
+   "event": "gate",
+   "gate": "cosim",
+   "status": "pass",
+   "attempt": 9,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-05T09:15:32",
+   "event": "gate",
+   "gate": "release",
+   "status": "pass",
+   "attempt": 6,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-05T15:22:56",
+   "event": "gate",
+   "gate": "release",
+   "status": "fail",
+   "attempt": 7,
+   "failing_count": 2
+  },
+  {
+   "ts": "2026-11-05T15:23:05",
+   "event": "gate",
+   "gate": "release",
+   "status": "pass",
+   "attempt": 8,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-10T04:49:33",
+   "event": "gate",
+   "gate": "split",
+   "status": "pass",
+   "attempt": 9,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-10T04:50:47",
+   "event": "gate",
+   "gate": "cosim",
+   "status": "fail",
+   "attempt": 10,
+   "failing_count": 1
+  },
+  {
+   "ts": "2026-11-10T05:01:18",
+   "event": "gate_error",
+   "gate": "cosim",
+   "error": "CheckError: cosim_top_unframed: u_dig (ihsan_sa_pll) sits in pll_cosim_top, not in tt_um_ihsan_sa_pll. The tile ships ihsan_sa_pll behind its pad reset synchroniser, so the bench must instantiate tt_f"
+  },
+  {
+   "ts": "2026-11-10T05:11:30",
+   "event": "gate",
+   "gate": "cosim",
+   "status": "fail",
+   "attempt": 11,
+   "failing_count": 2
+  },
+  {
+   "ts": "2026-11-10T05:22:06",
+   "event": "gate",
+   "gate": "cosim",
+   "status": "pass",
+   "attempt": 12,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-10T05:22:37",
+   "event": "job_start",
+   "job": "1",
+   "gate": "top_harden",
+   "pid": 1042181
+  },
+  {
+   "ts": "2026-11-10T05:22:41",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "fail",
+   "attempt": 32,
+   "failing_count": 1
+  },
+  {
+   "ts": "2026-11-10T05:22:45",
+   "event": "job_update",
+   "job": "1",
+   "status": "done"
+  },
+  {
+   "ts": "2026-11-10T05:40:44",
+   "event": "gate",
+   "gate": "macro_lib",
+   "status": "pass",
+   "attempt": 3,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-10T05:41:04",
+   "event": "job_start",
+   "job": "2",
+   "gate": "top_harden",
+   "pid": 1707890
+  },
+  {
+   "ts": "2026-11-10T05:42:07",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "pass",
+   "attempt": 33,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-10T05:42:07",
+   "event": "job_update",
+   "job": "2",
+   "status": "done"
+  },
+  {
+   "ts": "2026-11-10T05:43:33",
+   "event": "gate",
+   "gate": "top_drc",
+   "status": "pass",
+   "attempt": 13,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-10T05:43:35",
+   "event": "gate",
+   "gate": "top_lvs",
+   "status": "pass",
+   "attempt": 13,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-10T05:44:31",
+   "event": "gate",
+   "gate": "precheck",
+   "status": "pass",
+   "attempt": 12,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-29T11:45:51",
+   "event": "gate",
+   "gate": "macro_lib",
+   "status": "pass",
+   "attempt": 4,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-29T11:47:14",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "fail",
+   "attempt": 34,
+   "failing_count": 1
+  },
+  {
+   "ts": "2026-11-29T17:33:26",
+   "event": "gate",
+   "gate": "macro_lib",
+   "status": "pass",
+   "attempt": 5,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-29T17:50:25",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "fail",
+   "attempt": 35,
+   "failing_count": 1
+  },
+  {
+   "ts": "2026-11-29T18:12:29",
+   "event": "gate",
+   "gate": "macro_lib",
+   "status": "pass",
+   "attempt": 6,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-29T18:34:45",
+   "event": "gate",
+   "gate": "macro_lib",
+   "status": "pass",
+   "attempt": 7,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-29T18:43:33",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "pass",
+   "attempt": 36,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-29T18:48:23",
+   "event": "gate",
+   "gate": "top_drc",
+   "status": "pass",
+   "attempt": 14,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-29T19:02:50",
+   "event": "gate",
+   "gate": "top_lvs",
+   "status": "pass",
+   "attempt": 14,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-11-29T19:13:58",
+   "event": "gate",
+   "gate": "precheck",
+   "status": "pass",
+   "attempt": 13,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-12-01T11:58:38",
+   "event": "gate",
+   "gate": "macro_lib",
+   "status": "pass",
+   "attempt": 8,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-12-01T12:00:13",
+   "event": "gate",
+   "gate": "top_harden",
+   "status": "pass",
+   "attempt": 37,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-12-01T12:00:45",
+   "event": "gate",
+   "gate": "top_drc",
+   "status": "pass",
+   "attempt": 15,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-12-01T12:01:22",
+   "event": "gate",
+   "gate": "top_lvs",
+   "status": "pass",
+   "attempt": 15,
+   "failing_count": 0
+  },
+  {
+   "ts": "2026-12-01T12:02:27",
+   "event": "gate",
+   "gate": "precheck",
+   "status": "pass",
+   "attempt": 14,
+   "failing_count": 0
+  }
+ ]
+}

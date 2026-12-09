@@ -1,0 +1,204 @@
+** sch_path: <path>/pll_loop_graph.sch
+**.subckt pll_loop_graph
+vdd_src vdd 0 3.3
+vss_src vss 0 0
+ven pll_en 0 pwl(0 0 320n 0 320.1n 3.3)
+vref ref 0 pulse(0 3.3 1n 100p 100p 79.9n 160n)
+vt0 cp_trim0 0 0
+vt1 cp_trim1 0 0
+xdut vco_div2 pfd_up pfd_dn pll_en cp_trim0 cp_trim1 vctrl bias_ref vdd vss pll_analog
+cload vco_div2 vss 30f
+cbias bias_ref vss 5p
+**** begin user architecture code
+
+.include <path>/design.spice
+.lib <path>/sm141064.spice typical
+.lib <path>/sm141064.spice res_typical
+.lib <path>/sm141064.spice mimcap_typical
+.param cap_nmos_03v3_b_corner=mim_corner_2p0ff
+.subckt cap_nmos_03v3_b 1 2 c_length=1e-6 c_width=1e-6 dtemp=0
+.param cvar1=0.002458 cvar2=0.001533 cvar3=1.515152 cvar4=0.560606
+C1 1 2 q='cap_nmos_03v3_b_corner*c_length*c_width*(cvar1*v(1,2)+cvar2/cvar3*ln(cosh(cvar3*v(1,2)+cvar4)))'
+.ends cap_nmos_03v3_b
+.options reltol=1e-3
+* loop filter starts discharged, as at power-up and as in the co-sim (vctrl is a floating cap node while pll_en is low)
+.ic v(vctrl)=0 v(xdut.vfilt)=0
+* ---- behavioural digital (XSPICE, ideal logic) ----
+* analog -> digital at 1.65 V
+aadc_vco [vco_div2] [d_vco] adc_buff
+aadc_ref [ref] [d_ref] adc_buff
+aadc_en [pll_en] [d_en] adc_buff
+a_one d_one dlo_one
+a_rst d_en d_rst dlo_inv
+* /16 divider: vco_div2 -> /2 q0 -> /2 clk_pre -> /2 cnt, fb_en on negedge, clk_fb = clk_pre and fb_en
+a_q0 d_one d_vco NULL d_rst d_q0 NULL dlo_tff
+a_q1 d_one d_q0 NULL d_rst d_pre NULL dlo_tff
+a_cnt d_one d_pre NULL d_rst d_cnt NULL dlo_tff
+a_pren d_pre d_pre_n dlo_inv
+a_fben d_cnt d_pre_n NULL d_rst d_fben NULL dlo_dff
+a_fb [d_pre d_fben] d_fb dlo_and
+* tri-state PFD: two D=1 flops, cleared by up and dn (or reset)
+a_up d_one d_ref NULL d_clr d_up NULL dlo_dff
+a_dn d_one d_fb NULL d_clr d_dn NULL dlo_dff
+a_both [d_up d_dn] d_both dlo_and_rst
+a_clr [d_both d_rst] d_clr dlo_or
+* digital -> analog 0 / 3.3 V, 100 ps edges
+adac_up [d_up] [pfd_up] dac_buff
+adac_dn [d_dn] [pfd_dn] dac_buff
+adac_fb [d_fb] [clk_fb] dac_buff
+.model adc_buff adc_bridge(in_low=1.65 in_high=1.65 rise_delay=1p fall_delay=1p)
+.model dac_buff dac_bridge(out_low=0 out_high=3.3 out_undef=1.65 t_rise=100p t_fall=100p)
+.model dlo_tff d_tff(clk_delay=20p set_delay=20p reset_delay=20p rise_delay=1p fall_delay=1p ic=0)
+.model dlo_dff d_dff(clk_delay=20p set_delay=20p reset_delay=20p rise_delay=1p fall_delay=1p ic=0)
+.model dlo_and d_and(rise_delay=10p fall_delay=10p)
+.model dlo_and_rst d_and(rise_delay=150p fall_delay=10p)
+.model dlo_or d_or(rise_delay=10p fall_delay=10p)
+.model dlo_inv d_inverter(rise_delay=10p fall_delay=10p)
+.model dlo_one d_pullup
+.control
+pre_codemodel <path>/digital.cm
+save vctrl vco_div2 ref clk_fb pfd_up pfd_dn pll_en xdut.vco_out
+tran 50p 30u
+write long.raw
+let f_vco_div2_mhz = 40/tper40/1e6
+let f_vco_mhz = 2*f_vco_div2_mhz
+print f_vco_div2_mhz f_vco_mhz
+.endc
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  pll_analog.sym # of pins=10
+** sym_path: <path>/pll_analog.sym
+** sch_path: <path>/pll_analog.sch
+.subckt pll_analog vco_div2 pfd_up pfd_dn pll_en cp_trim0 cp_trim1 vctrl bias_ref vdd vss
+*.iopin vco_div2
+*.iopin pfd_up
+*.iopin pfd_dn
+*.iopin pll_en
+*.iopin cp_trim0
+*.iopin cp_trim1
+*.iopin vctrl
+*.iopin bias_ref
+*.iopin vdd
+*.iopin vss
+XMP_ENI en_b pll_en vdd vdd pfet_03v3 w=2e-6 l=2.8e-7
+XMN_ENI en_b pll_en vss vss nfet_03v3 w=1e-6 l=2.8e-7
+XMP_B2 vbp vbp vdd vdd pfet_03v3 w=w_bp l=l_bp
+XMP_B1 va vbp vdd vdd pfet_03v3 w=w_bp l=l_bp
+XMN_B1 va vref vss vss nfet_03v3 w=w_b1 l=l_b1
+XMN_B2 vbp va vref vss nfet_03v3 w=w_b2 l=l_b2
+XRBIAS_TOP vref bias_ref vss ppolyf_u r_width=1e-6 r_length=rbt_l
+XRBIAS_INT bias_ref vss vss ppolyf_u r_width=1e-6 r_length=rb_l
+XMP_STL vst en_b vdd vdd pfet_03v3 w=5e-7 l=1e-5
+XMN_STD vst vref vss vss nfet_03v3 w=1e-5 l=1e-6
+XMN_ST vbp vst vss vss nfet_03v3 w=5e-7 l=4e-6
+XMN_STE vst en_b vss vss nfet_03v3 w=1e-6 l=2.8e-7
+XMP_ENB vbp pll_en vdd vdd pfet_03v3 w=1e-6 l=2.8e-7
+XMN_ENA va en_b vss vss nfet_03v3 w=1e-6 l=2.8e-7
+XMN_ENB vref en_b vss vss nfet_03v3 w=1e-6 l=2.8e-7
+XMP_T4 vcp_n vbp vdd vdd pfet_03v3 w=w_bp l=l_bp m=4
+XMP_T1A t1a vbp vdd vdd pfet_03v3 w=w_bp l=l_bp
+XMN_SW0 vcp_n cp_trim0 t1a vss nfet_03v3 w=2e-6 l=2.8e-7
+XMP_T2 t2 vbp vdd vdd pfet_03v3 w=w_bp l=l_bp m=2
+XMN_SW1 vcp_n cp_trim1 t2 vss nfet_03v3 w=2e-6 l=2.8e-7
+XMP_T1B t1b vbp vdd vdd pfet_03v3 w=w_bp l=l_bp
+XMN_SW0B t1c cp_trim0 t1b vss nfet_03v3 w=2e-6 l=2.8e-7
+XMN_SW1B vcp_n cp_trim1 t1c vss nfet_03v3 w=2e-6 l=2.8e-7
+XMN_CPREF vcp_n vcp_n vss vss nfet_03v3 w=w_cpn l=l_cpn
+XMN_CPREF2 vcp_p vcp_n vss vss nfet_03v3 w=w_cpn l=l_cpn
+XMP_CPREF vcp_p vcp_p vdd vdd pfet_03v3 w=w_cpp l=l_cpp
+XMP_UPS up_s vcp_p vdd vdd pfet_03v3 w=w_cpp l=l_cpp
+XMP_UP vctrl up_b up_s vdd pfet_03v3 w=w_swp l=l_sw
+XMP_UPD vdump pfd_up up_s vdd pfet_03v3 w=w_swp l=l_sw
+XMP_UPI up_b pfd_up vdd vdd pfet_03v3 w=2e-6 l=2.8e-7
+XMN_UPI up_b pfd_up vss vss nfet_03v3 w=1e-6 l=2.8e-7
+XMN_DNS dn_s vcp_n vss vss nfet_03v3 w=w_cpn l=l_cpn
+XMN_DN vctrl pfd_dn dn_s vss nfet_03v3 w=w_swn l=l_sw
+XMN_DND vdump dn_b dn_s vss nfet_03v3 w=w_swn l=l_sw
+XMP_DNI dn_b pfd_dn vdd vdd pfet_03v3 w=2e-6 l=2.8e-7
+XMN_DNI dn_b pfd_dn vss vss nfet_03v3 w=1e-6 l=2.8e-7
+XMP_ENP vcp_p pll_en vdd vdd pfet_03v3 w=1e-6 l=2.8e-7
+XMN_ENN vcp_n en_b vss vss nfet_03v3 w=1e-6 l=2.8e-7
+XMP_BUFT vbt vbp vdd vdd pfet_03v3 w=w_bp l=l_bp m=m_buft
+XMP_BUF1 vbl vctrl vbt vdd pfet_03v3 w=w_bufp l=l_bufp
+XMP_BUF2 vdump vdump vbt vdd pfet_03v3 w=w_bufp l=l_bufp
+XMN_BUFL1 vbl vbl vss vss nfet_03v3 w=w_bufln l=l_bufl
+XMN_BUFL2 vdump vbl vss vss nfet_03v3 w=w_bufln l=l_bufl
+XMN_BUFT vnt vref vss vss nfet_03v3 w=w_b1 l=l_b1 m=m_buft
+XMN_BUF1 vbh vctrl vnt vss nfet_03v3 w=w_bufn l=l_bufn
+XMN_BUF2 vdump vdump vnt vss nfet_03v3 w=w_bufn l=l_bufn
+XMP_BUFL1 vbh vbh vdd vdd pfet_03v3 w=w_buflp l=l_bufl
+XMP_BUFL2 vdump vbh vdd vdd pfet_03v3 w=w_buflp l=l_bufl
+XR1 vctrl vfilt vss ppolyf_u r_width=2e-6 r_length=r1_l
+XC1 vfilt vss cap_nmos_03v3_b c_width=c1_w c_length=c1_l
+XC2 vctrl vss cap_nmos_03v3_b c_width=c2_w c_length=c2_l
+XMN_V2I vi vctrl vs vss nfet_03v3 w=w_v2i l=l_v2i
+XR_V2I vs vcl vss ppolyf_u r_width=1e-6 r_length=rv2i_l
+XMN_CL vcl vref vss vss nfet_03v3 w=w_cl l=l_cl
+XMN_FLR vi vref vss vss nfet_03v3 w=w_flr l=l_flr
+XMN_ENS vbp_vco pll_en vi vss nfet_03v3 w=1e-5 l=2.8e-7
+XMP_V2I vbp_vco vbp_vco vdd vdd pfet_03v3 w=w_v2ip l=l_v2i2
+XMP_V2IB vbn_vco vbp_vco vdd vdd pfet_03v3 w=w_v2ip l=l_v2i2
+XMN_V2IM vbn_vco vbn_vco vss vss nfet_03v3 w=w_v2in l=l_v2i2
+XMP_ENV vbp_vco pll_en vdd vdd pfet_03v3 w=1e-6 l=2.8e-7
+XMN_ENV vbn_vco en_b vss vss nfet_03v3 w=1e-6 l=2.8e-7
+XMP_S1 p1 vbp_vco vdd vdd pfet_03v3 w=w_sp l=l_s
+XMP_I1 r1 r5 p1 vdd pfet_03v3 w=w_rp l=l_r
+XMN_I1 r1 r5 n1 vss nfet_03v3 w=w_rn l=l_r
+XMN_S1 n1 vbn_vco vss vss nfet_03v3 w=w_sn l=l_s
+XMP_S2 p2 vbp_vco vdd vdd pfet_03v3 w=w_sp l=l_s
+XMP_I2 r2 r1 p2 vdd pfet_03v3 w=w_rp l=l_r
+XMN_I2 r2 r1 n2 vss nfet_03v3 w=w_rn l=l_r
+XMN_S2 n2 vbn_vco vss vss nfet_03v3 w=w_sn l=l_s
+XMP_S3 p3 vbp_vco vdd vdd pfet_03v3 w=w_sp l=l_s
+XMP_I3 r3 r2 p3 vdd pfet_03v3 w=w_rp l=l_r
+XMN_I3 r3 r2 n3 vss nfet_03v3 w=w_rn l=l_r
+XMN_S3 n3 vbn_vco vss vss nfet_03v3 w=w_sn l=l_s
+XMP_S4 p4 vbp_vco vdd vdd pfet_03v3 w=w_sp l=l_s
+XMP_I4 r4 r3 p4 vdd pfet_03v3 w=w_rp l=l_r
+XMN_I4 r4 r3 n4 vss nfet_03v3 w=w_rn l=l_r
+XMN_S4 n4 vbn_vco vss vss nfet_03v3 w=w_sn l=l_s
+XMP_S5 p5 vbp_vco vdd vdd pfet_03v3 w=w_sp l=l_s
+XMP_I5 r5 r4 p5 vdd pfet_03v3 w=w_rp l=l_r
+XMN_I5 r5 r4 n5 vss nfet_03v3 w=w_rn l=l_r
+XMN_S5 n5 vbn_vco vss vss nfet_03v3 w=w_sn l=l_s
+XMP_G1 nb r5 vdd vdd pfet_03v3 w=w_gp l=2.8e-7
+XMP_G2 nb pll_en vdd vdd pfet_03v3 w=w_gp l=2.8e-7
+XMN_G1 nb r5 ng vss nfet_03v3 w=w_gn l=2.8e-7
+XMN_G2 ng pll_en vss vss nfet_03v3 w=w_gn l=2.8e-7
+XMP_O vco_out nb vdd vdd pfet_03v3 w=w_op l=2.8e-7
+XMN_O vco_out nb vss vss nfet_03v3 w=w_on l=2.8e-7
+XMP_DA da dqn vdd vdd pfet_03v3 w=2e-6 l=2.8e-7
+XMP_DB dx vco_out da vdd pfet_03v3 w=2e-6 l=2.8e-7
+XMN_DA dx dqn vss vss nfet_03v3 w=1e-6 l=2.8e-7
+XMP_DC dy vco_out vdd vdd pfet_03v3 w=2e-6 l=2.8e-7
+XMN_DB dy dx db vss nfet_03v3 w=2e-6 l=2.8e-7
+XMN_DC db vco_out vss vss nfet_03v3 w=2e-6 l=2.8e-7
+XMP_DD dqn dy vdd vdd pfet_03v3 w=2e-6 l=2.8e-7
+XMN_DD dqn vco_out dc vss nfet_03v3 w=2e-6 l=2.8e-7
+XMN_DE dc dy vss vss nfet_03v3 w=2e-6 l=2.8e-7
+XMP_DR dqn pll_en vdd vdd pfet_03v3 w=5e-7 l=2.8e-7
+XMP_DO1 dqb dqn vdd vdd pfet_03v3 w=2e-6 l=2.8e-7
+XMN_DO1 dqb dqn vss vss nfet_03v3 w=1e-6 l=2.8e-7
+XMP_DO2 vco_div2 dqb vdd vdd pfet_03v3 w=6e-6 l=2.8e-7
+XMN_DO2 vco_div2 dqb vss vss nfet_03v3 w=3e-6 l=2.8e-7
+**** begin user architecture code
+
+.param w_bp=4e-06 l_bp=2e-06 w_b1=2e-06 l_b1=2e-06
+.param w_b2=4e-06 l_b2=1e-06 rb_l=0.000366 rbt_l=0.00018 w_cpn=2e-05
+.param l_cpn=2e-06 w_cpp=5e-05 l_cpp=2e-06 w_swn=2e-06
+.param w_swp=4e-06 l_sw=5e-07 r1_l=0.00015 c1_w=0.00042 c1_l=1.2e-05
+.param c2_w=4.3e-05 c2_l=1.2e-05 w_v2i=1e-05 l_v2i=1e-06 rv2i_l=4.3e-05
+.param w_flr=2e-06 l_flr=2e-06 w_v2ip=1e-05 w_v2in=4e-06
+.param l_v2i2=5e-07 w_sp=1e-05 w_sn=4e-06 l_s=5e-07
+.param w_rp=6e-06 w_rn=3e-06 l_r=2.8e-07 w_gp=4e-06
+.param w_gn=4e-06 w_op=1.2e-05 w_on=6e-06
+.param m_buft=4 w_bufp=2e-05 l_bufp=1e-06 w_bufn=1e-05 l_bufn=1e-06
+.param w_bufln=4e-06 w_buflp=8e-06 l_bufl=2e-06
+.param w_cl=5e-05 l_cl=1e-06
+
+**** end user architecture code
+.ends
+
+.end

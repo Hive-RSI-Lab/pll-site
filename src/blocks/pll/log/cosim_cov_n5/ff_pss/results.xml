@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites name="cocotb tests"><testsuite name="test_pll_cov" errors="0" failures="1" skipped="0" tests="1" time="6958.369" timestamp="2026-11-05T19:04:31.003189+00:00" hostname="host"><testcase classname="test_pll_cov" name="test_pll_cov" time="6958.369"><failure message="not locked at the right frequency: segment 0 (N=5)&#10;assert not ['segment 0 (N=5)']" type="AssertionError">Traceback (most recent call last):
+  File "blocks/pll/tb/cov/test_pll_cov.py", line 165, in test_pll_cov
+    assert not bad, "not locked at the right frequency: " + ", ".join(bad)
+AssertionError: not locked at the right frequency: segment 0 (N=5)
+assert not ['segment 0 (N=5)']
+</failure><properties><property name="cocotb" value="True" /><property name="random_seed" value="1793898509" /><property name="file" value="blocks/pll/tb/cov/test_pll_cov.py" /><property name="line" value="43" /><property name="sim_time_unit" value="ns" /><property name="sim_time_start" value="0.0" /><property name="sim_time_stop" value="30000.722" /><property name="sim_time_duration" value="30000.722" /><property name="sim_time_ratio" value="4.311459157682093" /><property name="attachment" value="blocks/pll/log/cosim_cov/ff_pss/build/sim.log" /></properties><system-out>[[ATTACHMENT|blocks/pll/log/cosim_cov/ff_pss/build/sim.log]]
+</system-out><system-err>Test failed with COCOTB_RANDOM_SEED=1793898509
+</system-err></testcase></testsuite></testsuites>

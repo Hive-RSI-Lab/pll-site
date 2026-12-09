@@ -1,0 +1,23 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.69 (git sha1 9f75ca1f9, Release, GNU /usr/bin/c++ 13.3.0)
+
+-- Executing script file `database/mutations.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: database/design.il
+
+2. Executing MUTATE pass.
+Raw database size: 1801
+Covered 27/108 src attributes (25.00%).
+Covered 9/49 wires (18.37%).
+Covered 9/74 wire bits (12.16%).
+Reduced database size: 19
+
+End of script. Logfile hash: 2597bb38f0, time: 0.01s, user: 0.01s, system: 0.01s, MEM: 27.83 MB peak
+Yosys 0.69 (git sha1 9f75ca1f9, Release, GNU /usr/bin/c++ 13.3.0)
+Time spent: 82% 1x mutate (0 sec), 17% 2x read_rtlil (0 sec), ...

@@ -1,0 +1,107 @@
+{
+ "script": "gate",
+ "gate": "glsim",
+ "phase": "P6",
+ "tool": "glsim",
+ "input_digest": "harden_signoff:2889c1d1f8c2eaa94228ac92026ed131df8b2cb79b736a47f3194d655aab0961",
+ "status": "pass",
+ "criteria": {
+  "fail_severities": [
+   "error"
+  ],
+  "max_count": 0
+ },
+ "counts": {
+  "total": 0,
+  "by_severity": {},
+  "by_source": {}
+ },
+ "failing_count": 0,
+ "failing": [],
+ "violations": [],
+ "facts": {
+  "top": "ihsan_sa_pll",
+  "results": {
+   "functional": {
+    "test_prescaler_div8": true,
+    "test_obs_sel": true,
+    "test_divider_ratio": true,
+    "test_divider_illegal_codes": true,
+    "test_reset_release_clean": true,
+    "test_pfd_up_lead": true,
+    "test_pfd_dn_lead": true,
+    "test_pfd_frequency": true,
+    "test_lock_assert": true,
+    "test_lock_deassert": true,
+    "test_lock_deassert_dn": true,
+    "test_ctrl_regs": true,
+    "test_async_reset_outputs": true,
+    "test_tt_tieoff": true,
+    "test_no_vctrl_bias_ua": true,
+    "test_recover_unlocked": true,
+    "test_recover_lock_clears": true,
+    "test_recover_pll_en": true
+   },
+   "sdf": {
+    "test_prescaler_div8": true,
+    "test_obs_sel": true,
+    "test_divider_ratio": true,
+    "test_divider_illegal_codes": true,
+    "test_reset_release_clean": true,
+    "test_pfd_up_lead": true,
+    "test_pfd_dn_lead": true,
+    "test_pfd_frequency": true,
+    "test_lock_assert": true,
+    "test_lock_deassert": true,
+    "test_lock_deassert_dn": true,
+    "test_ctrl_regs": true,
+    "test_async_reset_outputs": true,
+    "test_tt_tieoff": true,
+    "test_no_vctrl_bias_ua": true,
+    "test_recover_unlocked": true,
+    "test_recover_lock_clears": true,
+    "test_recover_pll_en": true
+   }
+  },
+  "sdf": {
+   "zero_interconnects_dropped": 256,
+   "sdf_unannotated": [
+    "_098_ (gf180mcu_fd_sc_mcu7t5v0__xor2_1)",
+    "_103_ (gf180mcu_fd_sc_mcu7t5v0__xor2_1)",
+    "_123_ (gf180mcu_fd_sc_mcu7t5v0__xor2_1)",
+    "_137_ (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)"
+   ],
+   "instances_renamed": {
+    "u_ihsan_sa_pll.u_obs_obuf": "u_ihsan_sa_pll__u_obs_obuf",
+    "u_ihsan_sa_pll.u_pfd_up_obuf": "u_ihsan_sa_pll__u_pfd_up_obuf",
+    "u_ihsan_sa_pll.u_pfd_dn_obuf": "u_ihsan_sa_pll__u_pfd_dn_obuf",
+    "clkbuf_0_u_ihsan_sa_pll.clk_fb_int": "clkbuf_0_u_ihsan_sa_pll__clk_fb_int",
+    "u_ihsan_sa_pll.u_pfd.pfd_dly0": "u_ihsan_sa_pll__u_pfd__pfd_dly0",
+    "clkbuf_0_u_ihsan_sa_pll.u_pre.pre_q0": "clkbuf_0_u_ihsan_sa_pll__u_pre__pre_q0",
+    "clkbuf_0_u_ihsan_sa_pll.clk_pre": "clkbuf_0_u_ihsan_sa_pll__clk_pre",
+    "clkbuf_1_0__f_u_ihsan_sa_pll.clk_fb_int": "clkbuf_1_0__f_u_ihsan_sa_pll__clk_fb_int",
+    "clkbuf_0_u_ihsan_sa_pll.clk_fb_int_regs": "clkbuf_0_u_ihsan_sa_pll__clk_fb_int_regs",
+    "clkbuf_1_0__f_u_ihsan_sa_pll.clk_fb_int_regs": "clkbuf_1_0__f_u_ihsan_sa_pll__clk_fb_int_regs",
+    "clkbuf_1_0__f_u_ihsan_sa_pll.clk_pre": "clkbuf_1_0__f_u_ihsan_sa_pll__clk_pre",
+    "clkbuf_0_u_ihsan_sa_pll.clk_pre_regs": "clkbuf_0_u_ihsan_sa_pll__clk_pre_regs",
+    "clkbuf_1_0__f_u_ihsan_sa_pll.clk_pre_regs": "clkbuf_1_0__f_u_ihsan_sa_pll__clk_pre_regs",
+    "clkbuf_1_1__f_u_ihsan_sa_pll.clk_pre_regs": "clkbuf_1_1__f_u_ihsan_sa_pll__clk_pre_regs",
+    "clkbuf_1_0__f_u_ihsan_sa_pll.u_pre.pre_q0": "clkbuf_1_0__f_u_ihsan_sa_pll__u_pre__pre_q0",
+    "u_ihsan_sa_pll.u_clk_fb_obuf": "u_ihsan_sa_pll__u_clk_fb_obuf",
+    "u_ihsan_sa_pll.u_pfd.pfd_dly1": "u_ihsan_sa_pll__u_pfd__pfd_dly1"
+   }
+  },
+  "netlists": {
+   "nl_sha256": "cc11b006bbb3a8229d03340b489099786ed56d9fb022464d7d3da72d0a76fe12",
+   "pnl_sha256": "6fa4214d8ebbaa78eed8ded3b39ac1dc1c812aec98e277b20c104a724d8a095e"
+  }
+ },
+ "inputs_at_start": {
+  "harden": "harden_signoff:2889c1d1f8c2eaa94228ac92026ed131df8b2cb79b736a47f3194d655aab0961",
+  "tb": "dir_text:f7358cd104e39915a80134297d74977c72c5c4f4811ada5e97ec38269be4d0e7",
+  "spec_yaml_sans_formal": "json_canonical_sans_formal:eb5c9843c0cc6ab34ab5dcb4b60a0f10b368d6bf90b0f5b61970bd3cf8468200",
+  "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2"
+ },
+ "recorded_ts": "2026-11-03T07:43:28",
+ "attempts": 13
+}

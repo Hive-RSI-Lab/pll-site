@@ -1,0 +1,56 @@
+{
+ "script": "gate",
+ "gate": "drc",
+ "phase": "P5",
+ "tool": "analog_drc",
+ "input_digest": "dir_text:a5d6529ee6efa71b976dfffaf8359e8976d3bc5cca4c0a26262b55518d89b66d",
+ "status": "pass",
+ "criteria": {
+  "fail_severities": [
+   "error"
+  ],
+  "max_count": 0
+ },
+ "counts": {
+  "total": 0,
+  "by_severity": {},
+  "by_source": {}
+ },
+ "failing_count": 0,
+ "failing": [],
+ "violations": [],
+ "facts": {
+  "topcell": "pll_analog",
+  "gds": "layout/pll_analog.gds",
+  "report": "log/analog_drc.lyrdb",
+  "decks_skipped": {
+   "density": "metal and poly density is a whole-chip figure; a lone block has no fill around it",
+   "dummy": "the dummy-fill decks (DCF/DPF/DMF, e.g. DCF.1a: the space between COMP must be filled) check fill a lone block does not have yet; the chip's fill step adds it (msde's top_harden fills an analog macro, which the chip's fill skips), for the same reason density is off"
+  },
+  "antenna": {
+   "report": "log/analog_drc_antenna.lyrdb",
+   "pins_from": "netlist",
+   "internal": 0,
+   "pin_nets": 0
+  },
+  "bbox_um": {
+   "x0": -1.1,
+   "y0": -9.3,
+   "x1": 120.92,
+   "y1": 289.29,
+   "width": 122.02,
+   "height": 298.59
+  },
+  "footprint": null
+ },
+ "inputs_at_start": {
+  "layout": "dir_text:a5d6529ee6efa71b976dfffaf8359e8976d3bc5cca4c0a26262b55518d89b66d",
+  "spec_yaml": "json_canonical:e998517083b715903bceeb49553d4568d0c832441744c0a73deb4be79ab6b744",
+  "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+  "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+  "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+ },
+ "strength_at_start": 0,
+ "recorded_ts": "2026-12-01T04:52:03",
+ "attempts": 30
+}

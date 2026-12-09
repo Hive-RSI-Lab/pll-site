@@ -1,0 +1,1300 @@
+{
+ "id": 6,
+ "created": "2026-10-06T17:22:59",
+ "gate": "bench_strength",
+ "phase": "P4",
+ "workspace": ".",
+ "fixer": "testbench",
+ "role_prompt": "skills/ade/agents/bench-writer.md",
+ "allowed_scripts": [
+  "engine/scripts/gate.py",
+  "engine/scripts/state.py"
+ ],
+ "guidance": [
+  "Read the remediation reference(s) listed in `remediations` FIRST: what the finding means, known false-positive classes, the cheapest-first fix ladder, and the traps this project already hit. They are keyed to your cluster's kinds.",
+  "Edit tb/ (and the reference model it scores against) only; a mutate survivor names the mutant class the test must now kill."
+ ],
+ "remediations": [
+  "<home>/.claude/skills/chip-flow/skills/ade/reference/remediations/survivor_size_doubled.md"
+ ],
+ "cluster": {
+  "file": null,
+  "module": null,
+  "kinds": [
+   "survivor_size_doubled"
+  ],
+  "checks": [
+   "netlistlib"
+  ],
+  "severity": "error",
+  "count": 63,
+  "violations": [
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_B2"
+    ],
+    "msg": "mutant xMN_B2_size_doubled_w (xMN_B2: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_B2_size_doubled_w (xMN_B2: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_BUF1"
+    ],
+    "msg": "mutant xMN_BUF1_size_doubled_w (xMN_BUF1: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_BUF1_size_doubled_w (xMN_BUF1: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_BUF2"
+    ],
+    "msg": "mutant xMN_BUF2_size_doubled_w (xMN_BUF2: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_BUF2_size_doubled_w (xMN_BUF2: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_BUFL1"
+    ],
+    "msg": "mutant xMN_BUFL1_size_doubled_w (xMN_BUFL1: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_BUFL1_size_doubled_w (xMN_BUFL1: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_BUFL2"
+    ],
+    "msg": "mutant xMN_BUFL2_size_doubled_w (xMN_BUFL2: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_BUFL2_size_doubled_w (xMN_BUFL2: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_BUFT"
+    ],
+    "msg": "mutant xMN_BUFT_size_doubled_w (xMN_BUFT: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_BUFT_size_doubled_w (xMN_BUFT: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_DND"
+    ],
+    "msg": "mutant xMN_DND_size_doubled_w (xMN_DND: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_DND_size_doubled_w (xMN_DND: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_DNI"
+    ],
+    "msg": "mutant xMN_DNI_size_doubled_w (xMN_DNI: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_DNI_size_doubled_w (xMN_DNI: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_DN"
+    ],
+    "msg": "mutant xMN_DN_size_doubled_w (xMN_DN: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_DN_size_doubled_w (xMN_DN: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_ENA"
+    ],
+    "msg": "mutant xMN_ENA_size_doubled_w (xMN_ENA: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_ENA_size_doubled_w (xMN_ENA: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_ENB"
+    ],
+    "msg": "mutant xMN_ENB_size_doubled_w (xMN_ENB: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_ENB_size_doubled_w (xMN_ENB: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_ENI"
+    ],
+    "msg": "mutant xMN_ENI_size_doubled_w (xMN_ENI: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_ENI_size_doubled_w (xMN_ENI: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_ENN"
+    ],
+    "msg": "mutant xMN_ENN_size_doubled_w (xMN_ENN: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_ENN_size_doubled_w (xMN_ENN: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_ENS"
+    ],
+    "msg": "mutant xMN_ENS_size_doubled_w (xMN_ENS: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_ENS_size_doubled_w (xMN_ENS: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_ENV"
+    ],
+    "msg": "mutant xMN_ENV_size_doubled_w (xMN_ENV: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_ENV_size_doubled_w (xMN_ENV: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_FLR"
+    ],
+    "msg": "mutant xMN_FLR_size_doubled_w (xMN_FLR: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_FLR_size_doubled_w (xMN_FLR: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_G1"
+    ],
+    "msg": "mutant xMN_G1_size_doubled_w (xMN_G1: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_G1_size_doubled_w (xMN_G1: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_G2"
+    ],
+    "msg": "mutant xMN_G2_size_doubled_w (xMN_G2: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_G2_size_doubled_w (xMN_G2: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_I1"
+    ],
+    "msg": "mutant xMN_I1_size_doubled_w (xMN_I1: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_I1_size_doubled_w (xMN_I1: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_I2"
+    ],
+    "msg": "mutant xMN_I2_size_doubled_w (xMN_I2: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_I2_size_doubled_w (xMN_I2: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_I3"
+    ],
+    "msg": "mutant xMN_I3_size_doubled_w (xMN_I3: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_I3_size_doubled_w (xMN_I3: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_I4"
+    ],
+    "msg": "mutant xMN_I4_size_doubled_w (xMN_I4: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_I4_size_doubled_w (xMN_I4: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_I5"
+    ],
+    "msg": "mutant xMN_I5_size_doubled_w (xMN_I5: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_I5_size_doubled_w (xMN_I5: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_O"
+    ],
+    "msg": "mutant xMN_O_size_doubled_w (xMN_O: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_O_size_doubled_w (xMN_O: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_STD"
+    ],
+    "msg": "mutant xMN_STD_size_doubled_w (xMN_STD: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_STD_size_doubled_w (xMN_STD: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_STE"
+    ],
+    "msg": "mutant xMN_STE_size_doubled_w (xMN_STE: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_STE_size_doubled_w (xMN_STE: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_ST"
+    ],
+    "msg": "mutant xMN_ST_size_doubled_w (xMN_ST: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_ST_size_doubled_w (xMN_ST: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_SW0B"
+    ],
+    "msg": "mutant xMN_SW0B_size_doubled_w (xMN_SW0B: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_SW0B_size_doubled_w (xMN_SW0B: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_SW0"
+    ],
+    "msg": "mutant xMN_SW0_size_doubled_w (xMN_SW0: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_SW0_size_doubled_w (xMN_SW0: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_SW1B"
+    ],
+    "msg": "mutant xMN_SW1B_size_doubled_w (xMN_SW1B: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_SW1B_size_doubled_w (xMN_SW1B: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_SW1"
+    ],
+    "msg": "mutant xMN_SW1_size_doubled_w (xMN_SW1: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_SW1_size_doubled_w (xMN_SW1: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_UPI"
+    ],
+    "msg": "mutant xMN_UPI_size_doubled_w (xMN_UPI: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_UPI_size_doubled_w (xMN_UPI: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMN_V2I"
+    ],
+    "msg": "mutant xMN_V2I_size_doubled_w (xMN_V2I: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMN_V2I_size_doubled_w (xMN_V2I: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_BUF1"
+    ],
+    "msg": "mutant xMP_BUF1_size_doubled_w (xMP_BUF1: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_BUF1_size_doubled_w (xMP_BUF1: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_BUF2"
+    ],
+    "msg": "mutant xMP_BUF2_size_doubled_w (xMP_BUF2: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_BUF2_size_doubled_w (xMP_BUF2: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_BUFL1"
+    ],
+    "msg": "mutant xMP_BUFL1_size_doubled_w (xMP_BUFL1: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_BUFL1_size_doubled_w (xMP_BUFL1: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_BUFL2"
+    ],
+    "msg": "mutant xMP_BUFL2_size_doubled_w (xMP_BUFL2: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_BUFL2_size_doubled_w (xMP_BUFL2: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_BUFT"
+    ],
+    "msg": "mutant xMP_BUFT_size_doubled_w (xMP_BUFT: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_BUFT_size_doubled_w (xMP_BUFT: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_DNI"
+    ],
+    "msg": "mutant xMP_DNI_size_doubled_w (xMP_DNI: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_DNI_size_doubled_w (xMP_DNI: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_ENB"
+    ],
+    "msg": "mutant xMP_ENB_size_doubled_w (xMP_ENB: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_ENB_size_doubled_w (xMP_ENB: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_ENI"
+    ],
+    "msg": "mutant xMP_ENI_size_doubled_w (xMP_ENI: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_ENI_size_doubled_w (xMP_ENI: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_ENP"
+    ],
+    "msg": "mutant xMP_ENP_size_doubled_w (xMP_ENP: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_ENP_size_doubled_w (xMP_ENP: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_ENV"
+    ],
+    "msg": "mutant xMP_ENV_size_doubled_w (xMP_ENV: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_ENV_size_doubled_w (xMP_ENV: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_G1"
+    ],
+    "msg": "mutant xMP_G1_size_doubled_w (xMP_G1: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_G1_size_doubled_w (xMP_G1: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_G2"
+    ],
+    "msg": "mutant xMP_G2_size_doubled_w (xMP_G2: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_G2_size_doubled_w (xMP_G2: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_I1"
+    ],
+    "msg": "mutant xMP_I1_size_doubled_w (xMP_I1: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_I1_size_doubled_w (xMP_I1: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_I2"
+    ],
+    "msg": "mutant xMP_I2_size_doubled_w (xMP_I2: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_I2_size_doubled_w (xMP_I2: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_I3"
+    ],
+    "msg": "mutant xMP_I3_size_doubled_w (xMP_I3: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_I3_size_doubled_w (xMP_I3: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_I4"
+    ],
+    "msg": "mutant xMP_I4_size_doubled_w (xMP_I4: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_I4_size_doubled_w (xMP_I4: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_I5"
+    ],
+    "msg": "mutant xMP_I5_size_doubled_w (xMP_I5: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_I5_size_doubled_w (xMP_I5: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_O"
+    ],
+    "msg": "mutant xMP_O_size_doubled_w (xMP_O: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_O_size_doubled_w (xMP_O: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_S2"
+    ],
+    "msg": "mutant xMP_S2_size_doubled_w (xMP_S2: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_S2_size_doubled_w (xMP_S2: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_S3"
+    ],
+    "msg": "mutant xMP_S3_size_doubled_w (xMP_S3: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_S3_size_doubled_w (xMP_S3: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_S4"
+    ],
+    "msg": "mutant xMP_S4_size_doubled_w (xMP_S4: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_S4_size_doubled_w (xMP_S4: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_S5"
+    ],
+    "msg": "mutant xMP_S5_size_doubled_w (xMP_S5: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_S5_size_doubled_w (xMP_S5: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_STL"
+    ],
+    "msg": "mutant xMP_STL_size_doubled_w (xMP_STL: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_STL_size_doubled_w (xMP_STL: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_UPD"
+    ],
+    "msg": "mutant xMP_UPD_size_doubled_w (xMP_UPD: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_UPD_size_doubled_w (xMP_UPD: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_UPI"
+    ],
+    "msg": "mutant xMP_UPI_size_doubled_w (xMP_UPI: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_UPI_size_doubled_w (xMP_UPI: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_V2IB"
+    ],
+    "msg": "mutant xMP_V2IB_size_doubled_w (xMP_V2IB: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_V2IB_size_doubled_w (xMP_V2IB: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xMP_V2I"
+    ],
+    "msg": "mutant xMP_V2I_size_doubled_w (xMP_V2I: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xMP_V2I_size_doubled_w (xMP_V2I: w doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xR1"
+    ],
+    "msg": "mutant xR1_size_doubled_r_width (xR1: r_width doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xR1_size_doubled_r_width (xR1: r_width doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xRBIAS_TOP"
+    ],
+    "msg": "mutant xRBIAS_TOP_size_doubled_r_width (xRBIAS_TOP: r_width doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xRBIAS_TOP_size_doubled_r_width (xRBIAS_TOP: r_width doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "bench_strength",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "survivor_size_doubled",
+    "refs": [
+     "xR_V2I"
+    ],
+    "msg": "mutant xR_V2I_size_doubled_r_width (xR_V2I: r_width doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "mutant xR_V2I_size_doubled_r_width (xR_V2I: r_width doubled) survived every bench's bounds - the bench cannot tell this design apart from a faulty one",
+      "file": null,
+      "line": null
+     }
+    ]
+   }
+  ]
+ },
+ "info_context": [],
+ "artifacts": {
+  "workspace": ".",
+  "spec": "spec/spec.yaml"
+ },
+ "scope": "fix ONLY the findings in `cluster`; `info_context` (same gate, below its failing severity) is background only, never its own fix target; do not touch unrelated files; re-run the failed gate when done"
+}

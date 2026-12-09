@@ -1,0 +1,189 @@
+{
+ "script": "gate",
+ "gate": "macro_lib",
+ "phase": "P3",
+ "tool": "macro_lib",
+ "input_digest": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+ "status": "pass",
+ "criteria": {
+  "fail_severities": [
+   "error"
+  ],
+  "max_count": 0
+ },
+ "counts": {
+  "total": 0,
+  "by_severity": {},
+  "by_source": {}
+ },
+ "failing_count": 0,
+ "failing": [],
+ "violations": [],
+ "facts": {
+  "declared": true,
+  "cell": "pll_analog",
+  "netlist_kind": "extracted",
+  "corners": {
+   "tt_025C_3v30": {
+    "lib": "pll_analog__tt_025C_3v30.lib",
+    "vdd": 3.3,
+    "input_cap_pf": {
+     "cp_trim0": {
+      "capacitance": 0.03159060606060606,
+      "rise_capacitance": 0.03043030303030303,
+      "fall_capacitance": 0.03159060606060606
+     },
+     "cp_trim1": {
+      "capacitance": 0.03236,
+      "rise_capacitance": 0.03223242424242424,
+      "fall_capacitance": 0.03236
+     },
+     "pfd_dn": {
+      "capacitance": 0.026279757575757578,
+      "rise_capacitance": 0.026278272727272727,
+      "fall_capacitance": 0.026279757575757578
+     },
+     "pfd_up": {
+      "capacitance": 0.031636363636363636,
+      "rise_capacitance": 0.03156151515151515,
+      "fall_capacitance": 0.031636363636363636
+     },
+     "pll_en": {
+      "capacitance": 0.10358636363636364,
+      "rise_capacitance": 0.1024148484848485,
+      "fall_capacitance": 0.10358636363636364
+     }
+    },
+    "running_mhz_by_load": {
+     "vco_div2": [
+      125.68,
+      125.66,
+      125.66
+     ]
+    }
+   },
+   "ss_125C_3v00": {
+    "lib": "pll_analog__ss_125C_3v00.lib",
+    "vdd": 3.0,
+    "input_cap_pf": {
+     "cp_trim0": {
+      "capacitance": 0.0316691,
+      "rise_capacitance": 0.030597700000000002,
+      "fall_capacitance": 0.0316691
+     },
+     "cp_trim1": {
+      "capacitance": 0.032196166666666665,
+      "rise_capacitance": 0.032051500000000004,
+      "fall_capacitance": 0.032196166666666665
+     },
+     "pfd_dn": {
+      "capacitance": 0.026565066666666665,
+      "rise_capacitance": 0.026564366666666665,
+      "fall_capacitance": 0.026565066666666665
+     },
+     "pfd_up": {
+      "capacitance": 0.0314307,
+      "rise_capacitance": 0.031312266666666665,
+      "fall_capacitance": 0.0314307
+     },
+     "pll_en": {
+      "capacitance": 0.10208799999999998,
+      "rise_capacitance": 0.101036,
+      "fall_capacitance": 0.10208799999999998
+     }
+    },
+    "running_mhz_by_load": {
+     "vco_div2": [
+      95.72,
+      95.72,
+      95.71
+     ]
+    }
+   },
+   "ff_n40C_3v60": {
+    "lib": "pll_analog__ff_n40C_3v60.lib",
+    "vdd": 3.6,
+    "input_cap_pf": {
+     "cp_trim0": {
+      "capacitance": 0.031510555555555556,
+      "rise_capacitance": 0.030297222222222222,
+      "fall_capacitance": 0.031510555555555556
+     },
+     "cp_trim1": {
+      "capacitance": 0.03251972222222222,
+      "rise_capacitance": 0.032419444444444445,
+      "fall_capacitance": 0.03251972222222222
+     },
+     "pfd_dn": {
+      "capacitance": 0.026010305555555554,
+      "rise_capacitance": 0.026010305555555554,
+      "fall_capacitance": 0.02600808333333333
+     },
+     "pfd_up": {
+      "capacitance": 0.03185027777777778,
+      "rise_capacitance": 0.03181083333333334,
+      "fall_capacitance": 0.03185027777777778
+     },
+     "pll_en": {
+      "capacitance": 0.10500472222222222,
+      "rise_capacitance": 0.10384916666666667,
+      "fall_capacitance": 0.10500472222222222
+     }
+    },
+    "running_mhz_by_load": {
+     "vco_div2": [
+      151.35,
+      151.35,
+      151.29
+     ]
+    }
+   }
+  },
+  "slews_ns": [
+   0.1,
+   0.5
+  ],
+  "loads_pf": [
+   0.005,
+   0.02236,
+   0.1
+  ],
+  "clocks": {
+   "vco_div2": {
+    "margin": 0.3,
+    "processes": {
+     "tt": {
+      "recorded_mhz": 275.813,
+      "corner": "tt_pff",
+      "fmax_mhz": 137.906,
+      "period_ns": 7.2513
+     },
+     "ss": {
+      "recorded_mhz": 239.465,
+      "corner": "ss_pff",
+      "fmax_mhz": 119.733,
+      "period_ns": 8.352
+     },
+     "ff": {
+      "recorded_mhz": 289.773,
+      "corner": "ff_m40c_vm10",
+      "fmax_mhz": 144.887,
+      "period_ns": 6.902
+     }
+    }
+   }
+  }
+ },
+ "inputs_at_start": {
+  "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+  "analog_netlist": "dir_text:ba7b88937becba5ab10e589109ea5289e0221f34720bc98d7518f39026afcba5",
+  "analog_sizing": "json_canonical:fc13250c135bbe84a96f74a8a6232fe8844ce16557a7f90ddec70b23e28d6582",
+  "analog_spec": "json_canonical:e998517083b715903bceeb49553d4568d0c832441744c0a73deb4be79ab6b744",
+  "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+  "pdk_models": "dir_text:84e0f27991c27acae27ec5243fd0d1587f7bfb2655e802ed0eb92a811cf5f7f8",
+  "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32"
+ },
+ "strength_at_start": 1,
+ "recorded_ts": "2026-12-01T11:58:38",
+ "attempts": 8
+}

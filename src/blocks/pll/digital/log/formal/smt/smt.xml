@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-10-31T15:35:23" hostname="host" package="smt" id="0" name="default" tests="16" errors="0" failures="2" time="0" skipped="15">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="UNKNOWN"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+<failure type="UNKNOWN" message="Task returned status UNKNOWN." />
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:174.7-174.77" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:174.7-174.77" id="COVER_FB_ILLEGAL">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:173.7-173.77" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:173.7-173.77" id="COVER_FB_N5">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:175.7-175.37" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:175.7-175.37" id="COVER_LOCK">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:176.7-176.69" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:176.7-176.69" id="COVER_LOCK_DROP">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:169.7-169.39" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:169.7-169.39" id="COVER_PFD_DN">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:170.7-170.79" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:170.7-170.79" id="COVER_PFD_RESET">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:168.7-168.39" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:168.7-168.39" id="COVER_PFD_UP">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:171.7-172.75" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:171.7-172.75" id="COVER_PRE_PERIOD">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:144.9-146.78" time="0" type="ASSERT" location="<path>/ihsan_sa_pll_formal.sv:144.9-146.78" id="divider_ratio">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:162.9-162.84" time="0" type="ASSERT" location="<path>/ihsan_sa_pll_formal.sv:162.9-162.84" id="lock_not_while_wide">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:149.7-149.56" time="0" type="ASSERT" location="<path>/ihsan_sa_pll_formal.sv:149.7-149.56" id="pfd_never_both_high">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:156.9-156.55" time="0" type="ASSERT" location="<path>/ihsan_sa_pll_formal.sv:156.9-156.55" id="pfd_reset_on_both">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:137.9-139.78" time="0" type="ASSERT" location="<path>/ihsan_sa_pll_formal.sv:137.9-139.78" id="prescaler_div8" tracefile="engine_0/trace_induct.vcd">
+<failure type="ASSERT" message="Property ASSERT in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:137.9-139.78 failed. Trace file: engine_0/trace_induct.vcd" />
+</testcase>
+<testcase classname="default" name="Property ASSERT in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:127.9-129.62" time="0" type="ASSERT" location="<path>/ihsan_sa_pll_formal.sv:127.9-129.62" id="reset_forces_outputs">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT dut.u_pfd.pfd_fb_q$async_cut_matches_clk2fflogic in ihsan_sa_pll_formal" time="0" type="ASSERT" location="" id="dut.u_pfd.pfd_fb_q$async_cut_matches_clk2fflogic">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT dut.u_pfd.pfd_ref_q$async_cut_matches_clk2fflogic in ihsan_sa_pll_formal" time="0" type="ASSERT" location="" id="dut.u_pfd.pfd_ref_q$async_cut_matches_clk2fflogic">
+<skipped />
+</testcase>
+<system-out>SBY 15:35:23 [<path>/smt] Removing directory '<path>/smt'.
+SBY 15:35:23 [<path>/smt] Copy '<path>/ihsan_sa_pll_formal.sv' to '<path>/ihsan_sa_pll_formal.sv'.
+SBY 15:35:23 [<path>/smt] Copy '<path>/ihsan_sa_pll.v' to '<path>/ihsan_sa_pll.v'.
+SBY 15:35:23 [<path>/smt] Copy '<path>/pll_ctrl_regs.v' to '<path>/pll_ctrl_regs.v'.
+SBY 15:35:23 [<path>/smt] Copy '<path>/pll_divider.v' to '<path>/pll_divider.v'.
+SBY 15:35:23 [<path>/smt] Copy '<path>/pll_lock_det.v' to '<path>/pll_lock_det.v'.
+SBY 15:35:23 [<path>/smt] Copy '<path>/pll_pfd.v' to '<path>/pll_pfd.v'.
+SBY 15:35:23 [<path>/smt] Copy '<path>/pll_prescaler.v' to '<path>/pll_prescaler.v'.
+SBY 15:35:23 [<path>/smt] engine_0: smtbmc yices
+SBY 15:35:23 [<path>/smt] base: starting process &quot;cd <path>/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 15:35:23 [<path>/smt] base: finished (returncode=0)
+SBY 15:35:23 [<path>/smt] prep: starting process &quot;cd <path>/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 15:35:23 [<path>/smt] prep: finished (returncode=0)
+SBY 15:35:23 [<path>/smt] smt2: starting process &quot;cd <path>/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY 15:35:23 [<path>/smt] smt2: finished (returncode=0)
+SBY 15:35:23 [<path>/smt] engine_0.basecase: starting process &quot;cd <path>/smt; yosys-smtbmc -s yices --presat --unroll --noprogress -t 20  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY 15:35:23 [<path>/smt] engine_0.induction: starting process &quot;cd <path>/smt; yosys-smtbmc -s yices --presat --unroll -i --noprogress -t 20  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2&quot;
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Solver: yices
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Solver: yices
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 20..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 19..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 18..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 17..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 16..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 15..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 14..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 13..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 12..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 11..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 5..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 5..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 10..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 6..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 6..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 9..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 8..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 7..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 7..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 7..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 8..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 8..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 6..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 5..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 9..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 9..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 4..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 10..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 10..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 3..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 2..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 11..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 11..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 1..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Trying induction in step 0..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 12..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 12..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Temporal induction failed!
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Assert failed in ihsan_sa_pll_formal: prescaler_div8
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Writing trace to VCD file: engine_0/trace_induct.vcd
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 13..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 13..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 14..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 14..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 15..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 15..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace_induct_tb.v
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Writing trace to constraints file: engine_0/trace_induct.smtc
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace_induct.yw
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 16..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 16..
+SBY 15:35:23 [<path>/smt] engine_0.induction: ##   0:00:00  Status: failed
+SBY 15:35:23 [<path>/smt] engine_0.induction: finished (returncode=1)
+SBY 15:35:23 [<path>/smt] engine_0.induction: Status returned by engine for induction: FAIL
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 17..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 17..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 18..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 18..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 19..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 19..
+SBY 15:35:23 [<path>/smt] engine_0.basecase: ##   0:00:00  Status: passed
+SBY 15:35:23 [<path>/smt] engine_0.basecase: finished (returncode=0)
+SBY 15:35:23 [<path>/smt] engine_0.basecase: Status returned by engine for basecase: pass
+SBY 15:35:23 [<path>/smt] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 15:35:23 [<path>/smt] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 15:35:23 [<path>/smt] summary: engine_0 (smtbmc yices) returned pass for basecase
+SBY 15:35:23 [<path>/smt] summary: engine_0 (smtbmc yices) returned FAIL for induction
+SBY 15:35:23 [<path>/smt] summary: counterexample trace [induction]: <path>/trace_induct.vcd
+SBY 15:35:23 [<path>/smt] summary:   failed assertion ihsan_sa_pll_formal.prescaler_div8 at <path>/ihsan_sa_pll_formal.sv:137.9-139.78
+SBY 15:35:23 [<path>/smt] DONE (UNKNOWN, rc=4)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

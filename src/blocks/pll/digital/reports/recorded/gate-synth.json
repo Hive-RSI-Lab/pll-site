@@ -1,0 +1,68 @@
+{
+ "script": "gate",
+ "gate": "synth",
+ "phase": "P5",
+ "tool": "synth",
+ "input_digest": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+ "status": "pass",
+ "criteria": {
+  "fail_severities": [
+   "error"
+  ],
+  "max_count": 0
+ },
+ "counts": {
+  "total": 0,
+  "by_severity": {},
+  "by_source": {}
+ },
+ "failing_count": 0,
+ "failing": [],
+ "violations": [],
+ "facts": {
+  "top": "ihsan_sa_pll",
+  "std_cell": {
+   "library": "gf180mcu_fd_sc_mcu7t5v0",
+   "corner": "tt_025C_3v30",
+   "source": "tt_template",
+   "liberty": "gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib"
+  },
+  "cells": {
+   "gf180mcu_fd_sc_mcu7t5v0__and2_1": 8,
+   "gf180mcu_fd_sc_mcu7t5v0__and3_1": 3,
+   "gf180mcu_fd_sc_mcu7t5v0__and4_1": 3,
+   "gf180mcu_fd_sc_mcu7t5v0__aoi211_1": 2,
+   "gf180mcu_fd_sc_mcu7t5v0__aoi21_1": 7,
+   "gf180mcu_fd_sc_mcu7t5v0__clkbuf_8": 4,
+   "gf180mcu_fd_sc_mcu7t5v0__clkinv_1": 11,
+   "gf180mcu_fd_sc_mcu7t5v0__dffnrnq_1": 1,
+   "gf180mcu_fd_sc_mcu7t5v0__dffnsnq_1": 1,
+   "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1": 28,
+   "gf180mcu_fd_sc_mcu7t5v0__dlya_1": 2,
+   "gf180mcu_fd_sc_mcu7t5v0__mux2_1": 2,
+   "gf180mcu_fd_sc_mcu7t5v0__nand2_1": 2,
+   "gf180mcu_fd_sc_mcu7t5v0__nand3_1": 2,
+   "gf180mcu_fd_sc_mcu7t5v0__nor2_1": 12,
+   "gf180mcu_fd_sc_mcu7t5v0__nor3_1": 9,
+   "gf180mcu_fd_sc_mcu7t5v0__nor4_1": 2,
+   "gf180mcu_fd_sc_mcu7t5v0__oai211_1": 5,
+   "gf180mcu_fd_sc_mcu7t5v0__oai21_1": 1,
+   "gf180mcu_fd_sc_mcu7t5v0__oai22_1": 1,
+   "gf180mcu_fd_sc_mcu7t5v0__or2_1": 2,
+   "gf180mcu_fd_sc_mcu7t5v0__xnor2_1": 1,
+   "gf180mcu_fd_sc_mcu7t5v0__xor2_1": 3
+  },
+  "area": 3824.0384,
+  "cell_count": 112,
+  "non_liberty_cells": 0,
+  "netlist": "synth/ihsan_sa_pll.v"
+ },
+ "inputs_at_start": {
+  "rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+  "spec_yaml_sans_formal": "json_canonical_sans_formal:eb5c9843c0cc6ab34ab5dcb4b60a0f10b368d6bf90b0f5b61970bd3cf8468200",
+  "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+  "pdk_liberty": "dir_bytes:f09377f057ab484ec9e5a45b205c99a5de399e2bdca886531bf9eefa57783f32"
+ },
+ "recorded_ts": "2026-11-03T05:20:50",
+ "attempts": 13
+}

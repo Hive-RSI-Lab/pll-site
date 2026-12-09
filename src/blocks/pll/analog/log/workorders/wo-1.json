@@ -1,0 +1,1540 @@
+{
+ "id": 1,
+ "created": "2026-09-28T13:59:15",
+ "gate": "netlist_lint",
+ "phase": "P4",
+ "workspace": "blocks/pll/analog",
+ "fixer": "netlist",
+ "role_prompt": "skills/ade/agents/fixer.md",
+ "allowed_scripts": [
+  "engine/scripts/gate.py",
+  "engine/scripts/state.py"
+ ],
+ "guidance": [
+  "Read the remediation reference(s) listed in `remediations` FIRST: what the finding means, known false-positive classes, the cheapest-first fix ladder, and the traps this project already hit. They are keyed to your cluster's kinds.",
+  "Edit netlist/*.cir only (a model, a connection, a missing device); declare netlist_edit, which re-runs every analog gate. Never touch tb/ to make a convergence error go away."
+ ],
+ "remediations": [
+  "<home>/.claude/skills/chip-flow/skills/ade/reference/remediations/declared_device_missing.md"
+ ],
+ "cluster": {
+  "file": "netlist/pll_analog.cir",
+  "module": null,
+  "kinds": [
+   "declared_device_missing"
+  ],
+  "checks": [
+   "netlistlib"
+  ],
+  "severity": "error",
+  "count": 75,
+  "violations": [
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_ENI"
+    ],
+    "msg": "spec.yaml declares device 'MP_ENI' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_ENI' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_ENI"
+    ],
+    "msg": "spec.yaml declares device 'MN_ENI' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_ENI' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_B1"
+    ],
+    "msg": "spec.yaml declares device 'MP_B1' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_B1' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_B2"
+    ],
+    "msg": "spec.yaml declares device 'MP_B2' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_B2' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_B1"
+    ],
+    "msg": "spec.yaml declares device 'MN_B1' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_B1' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_B2"
+    ],
+    "msg": "spec.yaml declares device 'MN_B2' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_B2' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "RBIAS_INT"
+    ],
+    "msg": "spec.yaml declares device 'RBIAS_INT' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'RBIAS_INT' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_STL"
+    ],
+    "msg": "spec.yaml declares device 'MP_STL' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_STL' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_STD"
+    ],
+    "msg": "spec.yaml declares device 'MN_STD' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_STD' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_ST"
+    ],
+    "msg": "spec.yaml declares device 'MN_ST' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_ST' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_STE"
+    ],
+    "msg": "spec.yaml declares device 'MN_STE' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_STE' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_ENB"
+    ],
+    "msg": "spec.yaml declares device 'MP_ENB' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_ENB' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_ENA"
+    ],
+    "msg": "spec.yaml declares device 'MN_ENA' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_ENA' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_ENB"
+    ],
+    "msg": "spec.yaml declares device 'MN_ENB' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_ENB' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_T4"
+    ],
+    "msg": "spec.yaml declares device 'MP_T4' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_T4' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_T1A"
+    ],
+    "msg": "spec.yaml declares device 'MP_T1A' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_T1A' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_SW0"
+    ],
+    "msg": "spec.yaml declares device 'MN_SW0' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_SW0' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_T2"
+    ],
+    "msg": "spec.yaml declares device 'MP_T2' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_T2' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_SW1"
+    ],
+    "msg": "spec.yaml declares device 'MN_SW1' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_SW1' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_T1B"
+    ],
+    "msg": "spec.yaml declares device 'MP_T1B' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_T1B' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_SW0B"
+    ],
+    "msg": "spec.yaml declares device 'MN_SW0B' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_SW0B' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_SW1B"
+    ],
+    "msg": "spec.yaml declares device 'MN_SW1B' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_SW1B' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_CPREF"
+    ],
+    "msg": "spec.yaml declares device 'MN_CPREF' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_CPREF' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_CPREF2"
+    ],
+    "msg": "spec.yaml declares device 'MN_CPREF2' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_CPREF2' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_CPREF"
+    ],
+    "msg": "spec.yaml declares device 'MP_CPREF' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_CPREF' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_UPS"
+    ],
+    "msg": "spec.yaml declares device 'MP_UPS' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_UPS' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_UP"
+    ],
+    "msg": "spec.yaml declares device 'MP_UP' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_UP' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_UPD"
+    ],
+    "msg": "spec.yaml declares device 'MP_UPD' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_UPD' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_UPI"
+    ],
+    "msg": "spec.yaml declares device 'MP_UPI' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_UPI' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_UPI"
+    ],
+    "msg": "spec.yaml declares device 'MN_UPI' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_UPI' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_DNS"
+    ],
+    "msg": "spec.yaml declares device 'MN_DNS' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_DNS' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_DN"
+    ],
+    "msg": "spec.yaml declares device 'MN_DN' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_DN' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_DND"
+    ],
+    "msg": "spec.yaml declares device 'MN_DND' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_DND' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_DNI"
+    ],
+    "msg": "spec.yaml declares device 'MP_DNI' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_DNI' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_DNI"
+    ],
+    "msg": "spec.yaml declares device 'MN_DNI' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_DNI' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_ENP"
+    ],
+    "msg": "spec.yaml declares device 'MP_ENP' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_ENP' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_ENN"
+    ],
+    "msg": "spec.yaml declares device 'MN_ENN' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_ENN' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "R1"
+    ],
+    "msg": "spec.yaml declares device 'R1' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'R1' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "C1"
+    ],
+    "msg": "spec.yaml declares device 'C1' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'C1' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "C2"
+    ],
+    "msg": "spec.yaml declares device 'C2' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'C2' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_V2I"
+    ],
+    "msg": "spec.yaml declares device 'MN_V2I' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_V2I' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "R_V2I"
+    ],
+    "msg": "spec.yaml declares device 'R_V2I' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'R_V2I' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_FLR"
+    ],
+    "msg": "spec.yaml declares device 'MN_FLR' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_FLR' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_ENS"
+    ],
+    "msg": "spec.yaml declares device 'MN_ENS' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_ENS' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_V2I"
+    ],
+    "msg": "spec.yaml declares device 'MP_V2I' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_V2I' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_V2IB"
+    ],
+    "msg": "spec.yaml declares device 'MP_V2IB' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_V2IB' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_V2IM"
+    ],
+    "msg": "spec.yaml declares device 'MN_V2IM' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_V2IM' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_ENV"
+    ],
+    "msg": "spec.yaml declares device 'MP_ENV' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_ENV' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_ENV"
+    ],
+    "msg": "spec.yaml declares device 'MN_ENV' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_ENV' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_S1"
+    ],
+    "msg": "spec.yaml declares device 'MP_S1' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_S1' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_I1"
+    ],
+    "msg": "spec.yaml declares device 'MP_I1' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_I1' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_I1"
+    ],
+    "msg": "spec.yaml declares device 'MN_I1' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_I1' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_S1"
+    ],
+    "msg": "spec.yaml declares device 'MN_S1' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_S1' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_S2"
+    ],
+    "msg": "spec.yaml declares device 'MP_S2' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_S2' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_I2"
+    ],
+    "msg": "spec.yaml declares device 'MP_I2' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_I2' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_I2"
+    ],
+    "msg": "spec.yaml declares device 'MN_I2' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_I2' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_S2"
+    ],
+    "msg": "spec.yaml declares device 'MN_S2' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_S2' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_S3"
+    ],
+    "msg": "spec.yaml declares device 'MP_S3' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_S3' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_I3"
+    ],
+    "msg": "spec.yaml declares device 'MP_I3' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_I3' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_I3"
+    ],
+    "msg": "spec.yaml declares device 'MN_I3' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_I3' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_S3"
+    ],
+    "msg": "spec.yaml declares device 'MN_S3' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_S3' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_S4"
+    ],
+    "msg": "spec.yaml declares device 'MP_S4' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_S4' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_I4"
+    ],
+    "msg": "spec.yaml declares device 'MP_I4' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_I4' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_I4"
+    ],
+    "msg": "spec.yaml declares device 'MN_I4' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_I4' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_S4"
+    ],
+    "msg": "spec.yaml declares device 'MN_S4' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_S4' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_S5"
+    ],
+    "msg": "spec.yaml declares device 'MP_S5' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_S5' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_I5"
+    ],
+    "msg": "spec.yaml declares device 'MP_I5' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_I5' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_I5"
+    ],
+    "msg": "spec.yaml declares device 'MN_I5' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_I5' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_S5"
+    ],
+    "msg": "spec.yaml declares device 'MN_S5' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_S5' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_G1"
+    ],
+    "msg": "spec.yaml declares device 'MP_G1' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_G1' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_G2"
+    ],
+    "msg": "spec.yaml declares device 'MP_G2' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_G2' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_G1"
+    ],
+    "msg": "spec.yaml declares device 'MN_G1' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_G1' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_G2"
+    ],
+    "msg": "spec.yaml declares device 'MN_G2' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_G2' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MP_O"
+    ],
+    "msg": "spec.yaml declares device 'MP_O' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MP_O' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "netlist_lint",
+    "severity": "error",
+    "file": "netlist/pll_analog.cir",
+    "module": null,
+    "line": null,
+    "kind": "declared_device_missing",
+    "refs": [
+     "MN_O"
+    ],
+    "msg": "spec.yaml declares device 'MN_O' but no such instance exists in the netlist",
+    "source": "netlistlib",
+    "items": [
+     {
+      "msg": "spec.yaml declares device 'MN_O' but no such instance exists in the netlist",
+      "file": "netlist/pll_analog.cir",
+      "line": null
+     }
+    ]
+   }
+  ]
+ },
+ "info_context": [],
+ "artifacts": {
+  "workspace": "blocks/pll/analog",
+  "spec": "blocks/pll/analog/spec/spec.yaml"
+ },
+ "scope": "fix ONLY the findings in `cluster`; `info_context` (same gate, below its failing severity) is background only, never its own fix target; do not touch unrelated files; re-run the failed gate when done"
+}

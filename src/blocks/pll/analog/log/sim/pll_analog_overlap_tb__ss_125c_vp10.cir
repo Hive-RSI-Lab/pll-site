@@ -1,0 +1,72 @@
+* pll_analog_overlap_tb.cir - PFD reset-overlap charge bench (spec.yaml:
+* cp_overlap_net_charge_fc). Written from spec/ only, before any netlist.
+*
+* pfd_up and pfd_dn pulse high together for 1 ns (100 ps edges) every 40 ns;
+* vctrl is held by vvc, so the net charge per event is the integral of
+* i(vvc) over one full event period. The third event is scored (the first two
+* let vdump and the switch nodes reach their periodic state). Includes the
+* charge sharing/injection of the switch nodes. Run at vctrl = 0.3 V, vdd/2
+* and vdd-0.3 V; the measure is the largest |Q| of the three, in fC.
+* Operating-point-first .tran (no uic).
+* sim_timeout_s: 300
+
+.include '<path>/design.spice'
+.lib '<path>/sm141064.spice' ss
+.lib '<path>/sm141064.spice' res_ss
+.lib '<path>/sm141064.spice' mimcap_ss
+* the loop filter's MOS caps: the PDK's cap_nmos_03v3_b (sm141064.spice, .lib
+* moscap), written in charge form. The PDK's C(v) = A*(cvar1 + cvar2*tanh(cvar3*v
+* + cvar4)) as a voltage-dependent C makes the transient step collapse ("timestep
+* too small" on its current probe) at most corners on the extracted netlist;
+* Q(v), its integral, is the same device and holds (pex tt_27c: Icp 18.52 vs
+* 18.52 uA, Kvco 72.67 vs 72.66 MHz/V, fmax 203.31 vs 203.29 MHz against the
+* PDK form under Gear). Its corner factor follows the MIM corner's
+* (mim_corner_2p0ff: 1 / 1.1 ss / 0.9 ff, as moscap_<corner> sets it).
+.param cap_nmos_03v3_b_corner=mim_corner_2p0ff
+.subckt cap_nmos_03v3_b 1 2 c_length=1e-6 c_width=1e-6 dtemp=0
+.param cvar1=0.002458 cvar2=0.001533 cvar3=1.515152 cvar4=0.560606
+* ln(cosh(x)) written |x| + ln(1+exp(-2|x|)) - ln 2, the same function, as in
+* spec/moscap.spice and layout_ref/: cosh overflowed on a wild Newton iterate
+* ('Error: 1710.01 out of range for cosh', startup_tb tt_125c_vp10 with MP_HDM).
+C1 1 2 q='cap_nmos_03v3_b_corner*c_length*c_width*(cvar1*v(1,2)+cvar2/cvar3*(abs(cvar3*v(1,2)+cvar4)+ln(1+exp(-2*abs(cvar3*v(1,2)+cvar4)))-ln(2)))'
+.ends cap_nmos_03v3_b
+.include '<path>/pll_analog.cir'
+.param w_bp='4e-06' l_bp='2e-06' w_b1='2e-06' l_b1='2e-06' w_b2='4e-06' l_b2='1e-06' rb_l=0.000366 rbt_l=0.00018 w_cpn='4e-05' l_cpn='4e-06' w_cpp='1e-04' l_cpp='4e-06' w_swn='2e-06' w_swp='4e-06' l_sw='5e-07' r1_l=0.00015 c1_w=3.5e-05 c1_l=1.2e-05 c2_w=4.3e-05 c2_l=1.2e-05 w_v2i='1e-05' l_v2i='1e-06' rv2i_l=4.3e-05 w_flr='2e-06' l_flr='2e-06' w_v2ip='1e-05' w_v2in='4e-06' l_v2i2='5e-07' w_sp='1e-05' w_sn='4e-06' l_s='5e-07' w_rp='6e-06' w_rn='3e-06' l_r=2.8e-07 w_gp='4e-06' w_gn='4e-06' w_op=1.2e-05 w_on='6e-06' m_buft=4 w_bufp='2e-05' l_bufp='1e-06' w_bufn='1e-05' l_bufn='1e-06' w_bufln='4e-06' w_buflp='8e-06' l_bufl='2e-06' w_cl='5e-05' l_cl='1e-06'
+
+.temp 125
+.param vddp=3.63
+.csparam vddp={vddp}
+.csparam vmid={vddp/2}
+.csparam vhi={vddp-0.3}
+
+vdd_src  vdd      0 {vddp}
+vss_src  vss      0 0
+ven      pll_en   0 {vddp}
+vup      pfd_up   0 pulse(0 {vddp} 20n 100p 100p 1n 40n)
+vdn      pfd_dn   0 pulse(0 {vddp} 20n 100p 100p 1n 40n)
+vt0      cp_trim0 0 0
+vt1      cp_trim1 0 0
+vvc      vctrl    0 {vddp/2}
+cload2   vco_div2 0 30f
+xdut vco_div2 pfd_up pfd_dn pll_en cp_trim0 cp_trim1 vctrl bias_ref vdd vss pll_analog
+
+.control
+set noaskquit
+set qmax = "0"
+foreach vc 0.3 $&vmid $&vhi
+  alter vvc dc = $vc
+  tran 10p 140n 0 10p
+  meas tran qev integ i(vvc) from=99n to=139n
+  let x = abs(qev)*1e15
+  if x gt $qmax
+    set qmax = "$&x"
+  end
+  destroy $curplot
+end
+echo
+echo "  Measurements for Transient Analysis (pll_analog_overlap_tb, computed in .control)"
+echo "cp_overlap_net_charge_fc = $qmax"
+echo
+.endc
+
+.end

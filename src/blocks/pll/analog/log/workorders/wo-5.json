@@ -1,0 +1,84 @@
+{
+ "id": 5,
+ "created": "2026-09-28T14:41:25",
+ "gate": "sim_tt",
+ "phase": "P4",
+ "workspace": "blocks/pll/analog",
+ "fixer": "sizing",
+ "role_prompt": "skills/ade/agents/fixer.md",
+ "allowed_scripts": [
+  "engine/scripts/gate.py",
+  "engine/scripts/state.py"
+ ],
+ "guidance": [
+  "Read the remediation reference(s) listed in `remediations` FIRST: what the finding means, known false-positive classes, the cheapest-first fix ladder, and the traps this project already hit. They are keyed to your cluster's kinds.",
+  "Edit sizing/sizing.yaml within its declared bounds, or a device's value in netlist/ when the block has no sizing.yaml entry for it; never tb/ or a .bounds.json. A bench_strength survivor means the BOUNDS are too wide, not the sizing - route it to the testbench domain instead."
+ ],
+ "remediations": [
+  "<home>/.claude/skills/chip-flow/skills/ade/reference/remediations/sim_bound_fail.md",
+  "<home>/.claude/skills/chip-flow/skills/ade/reference/remediations/sim_not_settled.md"
+ ],
+ "cluster": {
+  "file": null,
+  "module": null,
+  "kinds": [
+   "sim_bound_fail",
+   "sim_not_settled"
+  ],
+  "checks": [
+   "ngspice"
+  ],
+  "severity": "error",
+  "count": 2,
+  "violations": [
+   {
+    "check": "sim_tt",
+    "severity": "error",
+    "file": "pll_analog_overlap_tb.cir",
+    "module": null,
+    "line": null,
+    "kind": "sim_bound_fail",
+    "refs": [
+     "cp_overlap_net_charge_fc",
+     "tt"
+    ],
+    "msg": "cp_overlap_net_charge_fc @ tt = 25.1394 outside bound [-inf, 10.0] (|net charge| into vctrl per 1 ns UP+DN overlap, worst of vctrl = 0.3, vdd/2, vdd-0.3 V)",
+    "source": "ngspice",
+    "items": [
+     {
+      "msg": "cp_overlap_net_charge_fc @ tt = 25.1394 outside bound [-inf, 10.0] (|net charge| into vctrl per 1 ns UP+DN overlap, worst of vctrl = 0.3, vdd/2, vdd-0.3 V)",
+      "file": "pll_analog_overlap_tb.cir",
+      "line": null
+     }
+    ]
+   },
+   {
+    "check": "sim_tt",
+    "severity": "error",
+    "file": "pll_analog_startup_tb.cir",
+    "module": null,
+    "line": null,
+    "kind": "sim_not_settled",
+    "refs": [
+     "startup_time_us",
+     "tt"
+    ],
+    "msg": "startup_time_us @ tt: did not settle within the bench's window - no settling time to report",
+    "source": "ngspice",
+    "items": [
+     {
+      "msg": "startup_time_us @ tt: did not settle within the bench's window - no settling time to report",
+      "file": "pll_analog_startup_tb.cir",
+      "line": null
+     }
+    ]
+   }
+  ]
+ },
+ "info_context": [],
+ "artifacts": {
+  "workspace": "blocks/pll/analog",
+  "spec": "blocks/pll/analog/spec/spec.yaml"
+ },
+ "scope": "fix ONLY the findings in `cluster`; `info_context` (same gate, below its failing severity) is background only, never its own fix target; do not touch unrelated files; re-run the failed gate when done"
+}

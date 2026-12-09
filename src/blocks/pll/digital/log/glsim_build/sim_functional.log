@@ -1,0 +1,96 @@
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:242  in gpi_load_users                  Loaded entry library: '/opt/eda-toolchain/iic-osic-tools-2026.09/usr/lib/x86_64-linux-gnu/libpython3.12.so.1.0'
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:233  in gpi_load_users                  Running entry func 'initialize' from loaded library '/opt/eda-toolchain/iic-osic-tools-2026.09/usr/local/lib/python3.12/dist-packages/cocotb/simulator.cpython-312-x86_64-linux-gnu.so'
+     -.--ns INFO     pygpi                              ..ib/pygpi/embed.cpp:114  in initialize                      Using Python 3.12.12 interpreter at /opt/eda-toolchain/iic-osic-tools-2026.09/usr/bin/python3.12
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:74   in gpi_print_registered_impl       GPI: VPI support registered
+     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 1793475497
+     0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0 from /opt/eda-toolchain/iic-osic-tools-2026.09/usr/local/lib/python3.12/dist-packages/cocotb
+     0.00ns INFO     cocotb.initialize                  Running on Icarus Verilog version 14.0 (devel)
+     0.00ns INFO     cocotb.regression                  Running tests
+     0.00ns INFO     cocotb.regression                  running test_pll.test_prescaler_div8 (1/18)
+  4341.00ns INFO     cocotb.regression                  test_pll.test_prescaler_div8 passed
+  4341.00ns INFO     cocotb.regression                  running test_pll.test_obs_sel (2/18)
+ 11743.00ns INFO     cocotb.regression                  test_pll.test_obs_sel passed
+ 11743.00ns INFO     cocotb.regression                  running test_pll.test_divider_ratio (3/18)
+ 26648.00ns INFO     cocotb.regression                  test_pll.test_divider_ratio passed
+ 26648.00ns INFO     cocotb.regression                  running test_pll.test_divider_illegal_codes (4/18)
+ 29831.00ns INFO     cocotb.regression                  test_pll.test_divider_illegal_codes passed
+ 29831.00ns INFO     cocotb.regression                  running test_pll.test_reset_release_clean (5/18)
+ 32679.00ns INFO     cocotb.regression                  test_pll.test_reset_release_clean passed
+ 32679.00ns INFO     cocotb.regression                  running test_pll.test_pfd_up_lead (6/18)
+ 36489.00ns INFO     cocotb.regression                  test_pll.test_pfd_up_lead passed
+ 36489.00ns INFO     cocotb.regression                  running test_pll.test_pfd_dn_lead (7/18)
+ 40299.01ns INFO     cocotb.regression                  test_pll.test_pfd_dn_lead passed
+ 40299.01ns INFO     cocotb.regression                  running test_pll.test_pfd_frequency (8/18)
+ 43871.01ns INFO     cocotb.regression                  test_pll.test_pfd_frequency passed
+ 43871.01ns INFO     cocotb.regression                  running test_pll.test_lock_assert (9/18)
+ 46540.91ns INFO     cocotb.regression                  test_pll.test_lock_assert passed
+ 46540.91ns INFO     cocotb.regression                  running test_pll.test_lock_deassert (10/18)
+ 50730.81ns INFO     cocotb.regression                  test_pll.test_lock_deassert passed
+ 50730.81ns INFO     cocotb.regression                  running test_pll.test_lock_deassert_dn (11/18)
+                                                            Spec: pfd_up OR pfd_dn still high at the clk falling edge is a wide
+ 55000.71ns INFO     cocotb.regression                  test_pll.test_lock_deassert_dn passed
+ 55000.71ns INFO     cocotb.regression                  running test_pll.test_ctrl_regs (12/18)
+ 55626.71ns INFO     cocotb.regression                  test_pll.test_ctrl_regs passed
+ 55626.71ns INFO     cocotb.regression                  running test_pll.test_async_reset_outputs (13/18)
+ 57728.71ns INFO     cocotb.regression                  test_pll.test_async_reset_outputs passed
+ 57728.71ns INFO     cocotb.regression                  running test_pll.test_tt_tieoff (14/18)
+ 57809.71ns INFO     cocotb.regression                  test_pll.test_tt_tieoff passed
+ 57809.71ns INFO     cocotb.regression                  running test_pll.test_no_vctrl_bias_ua (15/18)
+ 57859.71ns ERROR    gpi                                Invalid Index - Index 3 is not in the range of [2:0]
+ 57859.71ns WARNING  gpi                                Failed to find a handle at index 3 via any registered implementation
+ 57859.71ns ERROR    gpi                                Invalid Index - Index 2 is not in the range of [1:0]
+ 57859.71ns WARNING  gpi                                Failed to find a handle at index 2 via any registered implementation
+ 57859.71ns ERROR    gpi                                Invalid Index - Index 8 is not in the range of [7:0]
+ 57859.71ns WARNING  gpi                                Failed to find a handle at index 8 via any registered implementation
+ 57859.71ns ERROR    gpi                                Invalid Index - Index 8 is not in the range of [7:0]
+ 57859.71ns WARNING  gpi                                Failed to find a handle at index 8 via any registered implementation
+ 57859.71ns ERROR    gpi                                Invalid Index - Index 8 is not in the range of [7:0]
+ 57859.71ns WARNING  gpi                                Failed to find a handle at index 8 via any registered implementation
+ 57859.71ns ERROR    gpi                                Invalid Index - Index 8 is not in the range of [7:0]
+ 57859.71ns WARNING  gpi                                Failed to find a handle at index 8 via any registered implementation
+ 57859.71ns ERROR    gpi                                Invalid Index - Index 8 is not in the range of [7:0]
+ 57859.71ns WARNING  gpi                                Failed to find a handle at index 8 via any registered implementation
+ 57859.71ns ERROR    gpi                                Invalid Index - Index 8 is not in the range of [7:0]
+ 57859.71ns WARNING  gpi                                Failed to find a handle at index 8 via any registered implementation
+ 57859.71ns ERROR    gpi                                Invalid Index - Index 8 is not in the range of [7:0]
+ 57859.71ns WARNING  gpi                                Failed to find a handle at index 8 via any registered implementation
+ 57859.71ns ERROR    gpi                                Invalid Index - Index 8 is not in the range of [7:0]
+ 57859.71ns WARNING  gpi                                Failed to find a handle at index 8 via any registered implementation
+ 57859.71ns ERROR    gpi                                Invalid Index - Index 8 is not in the range of [7:0]
+ 57859.71ns WARNING  gpi                                Failed to find a handle at index 8 via any registered implementation
+ 57859.71ns ERROR    gpi                                Invalid Index - Index 8 is not in the range of [7:0]
+ 57859.71ns WARNING  gpi                                Failed to find a handle at index 8 via any registered implementation
+ 57859.71ns INFO     cocotb.regression                  test_pll.test_no_vctrl_bias_ua passed
+ 57859.71ns INFO     cocotb.regression                  running test_pll.test_recover_unlocked (16/18)
+                                                            Feedback never close enough to lock (60 ns UP pulses every cycle):
+244819.71ns INFO     cocotb.regression                  test_pll.test_recover_unlocked passed
+244819.71ns INFO     cocotb.regression                  running test_pll.test_recover_lock_clears (17/18)
+                                                            Lock at any reference edge clears the count: a short locked stretch
+422339.72ns INFO     cocotb.regression                  test_pll.test_recover_lock_clears passed
+422339.72ns INFO     cocotb.regression                  running test_pll.test_recover_pll_en (18/18)
+                                                            pll_en low clears the count and ends a recovery in progress; the
+558179.72ns INFO     cocotb.regression                  test_pll.test_recover_pll_en passed
+558179.72ns INFO     cocotb.regression                  *********************************************************************************************
+                                                        ** TEST                                 STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        *********************************************************************************************
+                                                        ** test_pll.test_prescaler_div8          PASS        4341.00           0.01     571812.00  **
+                                                        ** test_pll.test_obs_sel                 PASS        7402.00           0.00    1588225.58  **
+                                                        ** test_pll.test_divider_ratio           PASS       14905.00           0.01    1140322.91  **
+                                                        ** test_pll.test_divider_illegal_codes   PASS        3183.00           0.00    1094247.24  **
+                                                        ** test_pll.test_reset_release_clean     PASS        2848.00           0.00    1391983.68  **
+                                                        ** test_pll.test_pfd_up_lead             PASS        3810.00           0.00     772511.88  **
+                                                        ** test_pll.test_pfd_dn_lead             PASS        3810.00           0.00     799578.76  **
+                                                        ** test_pll.test_pfd_frequency           PASS        3572.00           0.00     997078.55  **
+                                                        ** test_pll.test_lock_assert             PASS        2669.90           0.00    1027486.88  **
+                                                        ** test_pll.test_lock_deassert           PASS        4189.90           0.00    1070968.30  **
+                                                        ** test_pll.test_lock_deassert_dn        PASS        4269.90           0.00    1096021.43  **
+                                                        ** test_pll.test_ctrl_regs               PASS         626.00           0.00    1870851.47  **
+                                                        ** test_pll.test_async_reset_outputs     PASS        2102.00           0.00    1084387.19  **
+                                                        ** test_pll.test_tt_tieoff               PASS          81.00           0.00     670330.09  **
+                                                        ** test_pll.test_no_vctrl_bias_ua        PASS          50.00           0.03       1605.34  **
+                                                        ** test_pll.test_recover_unlocked        PASS      186960.00           0.19     997987.33  **
+                                                        ** test_pll.test_recover_lock_clears     PASS      177520.00           0.16    1084914.81  **
+                                                        ** test_pll.test_recover_pll_en          PASS      135840.00           0.13    1081810.36  **
+                                                        *********************************************************************************************
+                                                        ** TESTS=18 PASS=18 FAIL=0 SKIP=0                  558179.72           0.57     984437.08  **
+                                                        *********************************************************************************************

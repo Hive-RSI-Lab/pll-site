@@ -1,0 +1,74 @@
+{
+ "script": "gate",
+ "gate": "release",
+ "phase": "P6",
+ "tool": "release",
+ "input_digest": "dir_text:ba7b88937becba5ab10e589109ea5289e0221f34720bc98d7518f39026afcba5",
+ "status": "fail",
+ "criteria": {
+  "fail_severities": [
+   "error"
+  ],
+  "max_count": 0
+ },
+ "counts": {
+  "total": 1,
+  "by_severity": {
+   "error": 1
+  },
+  "by_source": {
+   "attest": 1
+  }
+ },
+ "failing_count": 1,
+ "failing": [
+  {
+   "check": "release",
+   "severity": "error",
+   "file": null,
+   "module": "em_ir",
+   "line": null,
+   "kind": "gate_not_ready",
+   "refs": [],
+   "msg": "em_ir: last recorded result is FAIL",
+   "source": "attest",
+   "items": [
+    {
+     "msg": "em_ir: last recorded result is FAIL",
+     "file": null,
+     "line": null
+    }
+   ]
+  }
+ ],
+ "violations": [
+  {
+   "check": "release",
+   "severity": "error",
+   "file": null,
+   "module": "em_ir",
+   "line": null,
+   "kind": "gate_not_ready",
+   "refs": [],
+   "msg": "em_ir: last recorded result is FAIL",
+   "source": "attest",
+   "items": [
+    {
+     "msg": "em_ir: last recorded result is FAIL",
+     "file": null,
+     "line": null
+    }
+   ]
+  }
+ ],
+ "inputs_at_start": {
+  "netlist": "dir_text:ba7b88937becba5ab10e589109ea5289e0221f34720bc98d7518f39026afcba5",
+  "layout": "dir_text:a5d6529ee6efa71b976dfffaf8359e8976d3bc5cca4c0a26262b55518d89b66d",
+  "sizing": "json_canonical:fc13250c135bbe84a96f74a8a6232fe8844ce16557a7f90ddec70b23e28d6582",
+  "spec_yaml": "json_canonical:e998517083b715903bceeb49553d4568d0c832441744c0a73deb4be79ab6b744",
+  "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2"
+ },
+ "strength_at_start": 0,
+ "recorded_ts": "2026-12-01T12:48:59",
+ "attempts": 8
+}

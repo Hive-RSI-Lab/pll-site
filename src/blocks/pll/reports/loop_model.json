@@ -1,0 +1,65 @@
+{
+ "corner": "tt_27c",
+ "point": {
+  "p_times_n": 16,
+  "pad_f": 0.0,
+  "icp_a": 1.868219175e-05,
+  "kvco_hz_per_v": 105696648.99313688,
+  "r1_ohm": 27018.665863209382,
+  "c1_f": 2.0086713503032652e-11,
+  "c2_f": 2.1322012126388186e-12,
+  "crossover_hz": 538116.7261328646,
+  "phase_margin_deg": 51.42421140229632,
+  "fn_hz": 394502.91778262623,
+  "zeta": 0.6726248033443236,
+  "zero_hz": 293256.2966910664,
+  "pole_hz": 3055920.1483374247,
+  "settle_4_over_zeta_wn_us": 2.399147919621328,
+  "crossover_over_fref": 0.08609867618125834
+ },
+ "sweep": {
+  "pn8": {
+   "crossover_hz": 957620.9681,
+   "phase_margin_deg": 55.5744,
+   "fn_hz": 557911.3767,
+   "zeta": 0.9512,
+   "settle_4_over_zeta_wn_us": 1.1996
+  },
+  "pn16": {
+   "crossover_hz": 538116.7261,
+   "phase_margin_deg": 51.4242,
+   "fn_hz": 394502.9178,
+   "zeta": 0.6726,
+   "settle_4_over_zeta_wn_us": 2.3991
+  },
+  "pn24": {
+   "crossover_hz": 395056.4488,
+   "phase_margin_deg": 46.0468,
+   "fn_hz": 322110.2835,
+   "zeta": 0.5492,
+   "settle_4_over_zeta_wn_us": 3.5987
+  },
+  "pn32": {
+   "crossover_hz": 322463.3485,
+   "phase_margin_deg": 41.6922,
+   "fn_hz": 278955.6884,
+   "zeta": 0.4756,
+   "settle_4_over_zeta_wn_us": 4.7983
+  },
+  "pn40": {
+   "crossover_hz": 277871.0509,
+   "phase_margin_deg": 38.2614,
+   "fn_hz": 249505.5528,
+   "zeta": 0.4254,
+   "settle_4_over_zeta_wn_us": 5.9979
+  },
+  "pn16_pad5p": {
+   "crossover_hz": 438627.8504,
+   "phase_margin_deg": 34.8328,
+   "fn_hz": 394502.9178,
+   "zeta": 0.6726,
+   "settle_4_over_zeta_wn_us": 2.3991
+  }
+ },
+ "pm_min_deg": 45.0
+}

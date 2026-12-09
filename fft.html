@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FFT viewer · PLL</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css?v=1796802243"><script src="site.js?v=1796802243"></script><script src="fft.js?v=1796802243"></script></head><body><header class="top"><a class="home" href="index.html">GF180 PLL</a><nav><span class="g"><i>Understand</i><a href="present.html">Present</a><a href="index.html">Start</a><a href="blocks.html">Blocks</a></span><span class="g"><i>Explore</i><a href="layout.html">Layout</a><a href="loop.html">Loop calc</a><a href="fft.html" class=on>FFT</a><a href="files.html">Files</a></span><span class="g"><i>Judge</i><a href="results.html">Results</a><a href="gallery.html">Real sims</a><a href="bench.html">Datasheet</a><a href="gates.html">Gates</a><a href="review.html">Review</a><a href="verify.html">Verify</a><a href="deck.html">Deck</a></span></nav></header><main><h1>FFT viewer</h1>
+<p>The locked PLL: the ece298a-pll closed loop at 100 MHz from a 6.25 MHz reference, a 30 µs ngspice run with a 50 ps step and an ideal XSPICE PFD and divider (684,391 points), whose noise floor is set by that step size. The tall lines at exact 6.25 MHz multiples are the reference leak. A longer 130 µs transistor-level run exists but is too large to host here. The page loads the simulator's own time points and does the resampling, windowing and FFT in your browser, so every setting below is live.</p>
+<script type="application/json" id="runs">[{"id": "r30", "dir": "fft/", "label": "30 µs run, 50 ps max step"}]</script>
+<div class="calc fftv"><div id="ctl"></div><div style="min-width:0">
+<p class="small dim" id="runnote"></p>
+<div id="msg" class="dim small">Loading…</div>
+<div class="tiles" id="tiles"></div>
+<div class="chart" id="plot"><canvas id="cv"></canvas><div id="ch"></div><div id="sel"></div><div class="tip" id="tip" style="display:none"></div></div>
+<div class="legend" id="legend"></div>
+<p class="dim small">Wheel zooms, drag pans, shift-drag zooms to a span, double-click resets. Dashed lines mark carrier ± k × f ref.</p>
+<canvas id="strip"></canvas>
+<p class="dim small" id="striplbl">vctrl over the whole run. The shaded part is the FFT window; drag across the strip to pick another.</p>
+<p class="small" id="about"></p>
+<h2>Lines</h2><div id="spurs"></div>
+<h2>What sets the floor</h2>
+<p>A transient run has no device noise, so the floor here is numerical. In the 30 µs run ngspice takes its own uneven steps (50 ps median, down to 2.1 fs at edges), and the viewer resamples them onto an even grid for the FFT. Step error and resampling error together set the floor. For vco_out, 10–30 µs, Blackman-Harris 4-term, 2^21 points (100 kHz RBW):</p>
+<table><tr><th>Offset from carrier</th><th class="n">linear</th><th class="n">cubic spline</th><th class="n">PCHIP</th></tr>
+<tr><td>5–15 MHz</td><td class="n">−97 dBc · −147 dBc/Hz</td><td class="n">−97 · −147</td><td class="n">−97 · −147</td></tr>
+<tr><td>20–40 MHz</td><td class="n">−109 · −159</td><td class="n">−111 · −161</td><td class="n">−111 · −161</td></tr>
+<tr><td>60–90 MHz</td><td class="n">−111 · −161</td><td class="n">−116 · −166</td><td class="n">−115 · −165</td></tr>
+<tr><td>10–20 GHz</td><td class="n">−115 · −165</td><td class="n">−124 · −174</td><td class="n">−123 · −173</td></tr></table>
+<p>So per hertz the far floor is already at about −160 dBc/Hz. Per 100 kHz bin it is about −110 dBc. Within about 15 MHz of the carrier the floor is higher, because of the loop's own slow wander and the simulator's step limit. Choose the 7-term Blackman-Harris window and set the bottom to −200 to see how deep the window itself goes. Reaching a lower floor needs a rerun with a tighter time step.</p>
+<h2>Data</h2>
+<p class="small">Little-endian float64, one value per simulator point, 0–30 µs; <a href="fft/time.f64">time.f64</a> is the time axis (5.5 MB each): <a href="fft/vco_out.f64">vco_out</a>, <a href="fft/vco_div2.f64">vco_div2</a>, <a href="fft/vctrl.f64">vctrl</a>, <a href="fft/ref.f64">ref</a>, <a href="fft/clk_fb.f64">clk_fb</a>. <a href="fft/meta.json">meta.json</a> holds the step stats and a min/max overview. The run itself: <a href="fft/pll_loop_30us.spice">netlist</a>, <a href="fft/pll_loop_30us.raw">ngspice raw</a> (49.3 MB). Run: tran 30 us, max step 50 ps, reltol 1e-3.</p>
+</div></div><p class="dim small" style="margin-top:40px">Built from <a href="https://github.com/ihsan-sa/ece298a-pll/tree/ac23bfaf5a4dbf7f71a7ecb534f64ebbf7362c17">ac23bfa</a> on main (2026-12-08). Everything here is a snapshot of that commit.</p></main></body></html>

@@ -1,0 +1,96 @@
+{
+ "extracted": "log/pex_pvt/pll_analog.pex.ordered.spice",
+ "convention": "q_fc > 0 is net charge into vctrl; spo_ps = -Q/Idn if Q > 0 else -Q/Iup",
+ "corners": {
+  "ss_125c_vm10": {
+   "icp_up_ua": 16.273,
+   "icp_dn_ua": 16.143,
+   "points": [
+    {
+     "vctrl_v": 0.3,
+     "point": "low",
+     "q_fc": 0.1458,
+     "spo_ps": -9.0
+    },
+    {
+     "vctrl_v": 1.485,
+     "point": "mid",
+     "q_fc": 0.089,
+     "spo_ps": -5.5
+    },
+    {
+     "vctrl_v": 2.67,
+     "point": "high",
+     "q_fc": -0.5294,
+     "spo_ps": 32.5
+    },
+    {
+     "vctrl_v": 1.988,
+     "point": "lock",
+     "q_fc": 1.2151,
+     "spo_ps": -75.3
+    }
+   ]
+  },
+  "tt_27c": {
+   "icp_up_ua": 18.606,
+   "icp_dn_ua": 18.366,
+   "points": [
+    {
+     "vctrl_v": 0.3,
+     "point": "low",
+     "q_fc": 0.002,
+     "spo_ps": -0.1
+    },
+    {
+     "vctrl_v": 1.65,
+     "point": "mid",
+     "q_fc": 1.2191,
+     "spo_ps": -66.4
+    },
+    {
+     "vctrl_v": 3.0,
+     "point": "high",
+     "q_fc": -0.8862,
+     "spo_ps": 47.6
+    },
+    {
+     "vctrl_v": 1.973,
+     "point": "lock",
+     "q_fc": 1.585,
+     "spo_ps": -86.3
+    }
+   ]
+  },
+  "ff_m40c_vp10": {
+   "icp_up_ua": 21.644,
+   "icp_dn_ua": 21.139,
+   "points": [
+    {
+     "vctrl_v": 0.3,
+     "point": "low",
+     "q_fc": -0.0493,
+     "spo_ps": 2.3
+    },
+    {
+     "vctrl_v": 1.815,
+     "point": "mid",
+     "q_fc": 2.7287,
+     "spo_ps": -129.1
+    },
+    {
+     "vctrl_v": 3.33,
+     "point": "high",
+     "q_fc": -1.1872,
+     "spo_ps": 54.9
+    },
+    {
+     "vctrl_v": 1.555,
+     "point": "lock",
+     "q_fc": 2.0513,
+     "spo_ps": -97.0
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,8 @@
+# running in <home>/projects/ece298a-pll-digital/blocks/pll/digital/log/formal/pdr/src/
+read_rtlil <path>/cut.il
+
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

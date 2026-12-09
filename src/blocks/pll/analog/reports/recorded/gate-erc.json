@@ -1,0 +1,163 @@
+{
+ "script": "gate",
+ "gate": "erc",
+ "phase": "P5",
+ "tool": "analog_erc",
+ "input_digest": "dir_text:a5d6529ee6efa71b976dfffaf8359e8976d3bc5cca4c0a26262b55518d89b66d",
+ "status": "pass",
+ "criteria": {
+  "fail_severities": [
+   "error"
+  ],
+  "max_count": 0
+ },
+ "counts": {
+  "total": 1,
+  "by_severity": {
+   "warning": 1
+  },
+  "by_source": {
+   "cvc": 1
+  }
+ },
+ "failing_count": 0,
+ "failing": [],
+ "violations": [
+  {
+   "check": "analog_erc",
+   "severity": "warning",
+   "file": "layout",
+   "module": "pll_analog",
+   "line": null,
+   "kind": "possible_leak",
+   "refs": [
+    "X175",
+    "XMP_STL",
+    "en_b",
+    "vdd",
+    "vst"
+   ],
+   "msg": "X175 (XMP_STL) pfet_03v3 w=0.5u l=10u at [82.53, 43.45] um: pmos possible leak errors - gate en_b 0..3.3 V; source vdd 3.3 V; drain vst 0 V; bulk vdd 3.3 V",
+   "source": "cvc",
+   "items": [
+    {
+     "msg": "X175 (XMP_STL) pfet_03v3 w=0.5u l=10u at [82.53, 43.45] um: pmos possible leak errors - gate en_b 0..3.3 V; source vdd 3.3 V; drain vst 0 V; bulk vdd 3.3 V",
+     "file": "layout",
+     "line": null
+    }
+   ],
+   "device": "X175",
+   "refdes": "XMP_STL",
+   "model": "pfet_03v3",
+   "terminals": {
+    "gate": {
+     "net": "en_b",
+     "min_v": 0.0,
+     "max_v": 3.3
+    },
+    "source": {
+     "net": "vdd",
+     "min_v": 3.3,
+     "max_v": 3.3
+    },
+    "drain": {
+     "net": "vst",
+     "min_v": 0.0,
+     "max_v": 0.0
+    },
+    "bulk": {
+     "net": "vdd",
+     "min_v": 3.3,
+     "max_v": 3.3
+    }
+   },
+   "nets": {
+    "d": "vst",
+    "g": "en_b",
+    "s": "vdd",
+    "b": "vdd"
+   },
+   "cvc_check": "pmos possible leak errors",
+   "cvc_detail": null,
+   "position": [
+    82.53,
+    43.45
+   ],
+   "positions": [
+    [
+     82.53,
+     43.45
+    ]
+   ],
+   "parallel": []
+  }
+ ],
+ "facts": {
+  "topcell": "pll_analog",
+  "gds": "layout/pll_analog.gds",
+  "netlist": "log/erc/pll_analog.spice",
+  "report": "log/erc/cvc.error.gz",
+  "devices": 226,
+  "pins": {
+   "vco_div2": {
+    "min": 0.0,
+    "max": 3.3
+   },
+   "pfd_up": {
+    "min": 0.0,
+    "max": 3.3
+   },
+   "pfd_dn": {
+    "min": 0.0,
+    "max": 3.3
+   },
+   "pll_en": {
+    "min": 0.0,
+    "max": 3.3
+   },
+   "cp_trim0": {
+    "min": 0.0,
+    "max": 3.3
+   },
+   "cp_trim1": {
+    "min": 0.0,
+    "max": 3.3
+   },
+   "vctrl": {
+    "min": 0.0,
+    "max": 3.3
+   },
+   "bias_ref": {
+    "min": 0.0,
+    "max": 3.3
+   },
+   "vdd": {
+    "power": 3.3
+   },
+   "vss": {
+    "power": 0.0
+   }
+  },
+  "cvc_counts": {
+   "PMOS Possible Leaks": 1
+  },
+  "models": [
+   "cap_nmos_03v3_b",
+   "nfet_03v3",
+   "pfet_03v3",
+   "ppolyf_u"
+  ]
+ },
+ "inputs_at_start": {
+  "layout": "dir_text:a5d6529ee6efa71b976dfffaf8359e8976d3bc5cca4c0a26262b55518d89b66d",
+  "netlist": "dir_text:ba7b88937becba5ab10e589109ea5289e0221f34720bc98d7518f39026afcba5",
+  "spec_yaml": "json_canonical:e998517083b715903bceeb49553d4568d0c832441744c0a73deb4be79ab6b744",
+  "erc_waivers": null,
+  "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+  "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+  "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+ },
+ "strength_at_start": 0,
+ "recorded_ts": "2026-12-01T04:54:42",
+ "attempts": 8
+}

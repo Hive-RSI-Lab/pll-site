@@ -1,0 +1,2223 @@
+{
+ "schema": 1,
+ "block": "pll",
+ "skill": "vde",
+ "ts": "2026-11-03T07:53:11",
+ "released": true,
+ "refused": [],
+ "tree": "release/tt",
+ "versions": {
+  "librelane": "3.1.0.dev3",
+  "yosys": "0.69",
+  "pdk": "gf180mcuD",
+  "open_pdks": "1689ac3f2dc763876eaf967227c7dfe831b031ae",
+  "ciel": "1689ac3f2dc763876eaf967227c7dfe831b031ae",
+  "precheck_tt_support_tools": "01d5d2814fa9dd61e9d211e0b235a4a592a9316a",
+  "checker_version": 1,
+  "toolchain": {
+   "image": "iic-osic-tools-2026.09",
+   "klayout": "0.30.12",
+   "magic": "8.3.684",
+   "netgen": "1.5.323"
+  }
+ },
+ "shipped": [
+  {
+   "workflow": ".github/workflows/gds.yaml",
+   "mode": "custom_gds",
+   "ref": "ttgf26c",
+   "top_module": "tt_um_ihsan_sa_pll",
+   "pdk": "gf180mcuD",
+   "gds_path": "gds/tt_um_ihsan_sa_pll.gds",
+   "gds_sha256": "d4f4fdcd8c80324fb28877bfb5e4ba00ace8815b9283c9349b467a8aaf5f8f58",
+   "lef_path": "lef/tt_um_ihsan_sa_pll.lef",
+   "lef_sha256": "9d9462a8a5d101553e31ba535ea066f7b1d6c86ecbafa5ca250d6ecf20a0179c",
+   "verilog_path": "gl/tt_um_ihsan_sa_pll.v",
+   "verilog_sha256": "6fa4214d8ebbaa78eed8ded3b39ac1dc1c812aec98e277b20c104a724d8a095e",
+   "glsim_sha256": "6fa4214d8ebbaa78eed8ded3b39ac1dc1c812aec98e277b20c104a724d8a095e"
+  }
+ ],
+ "waivers": {
+  "gates": [],
+  "deliverables": []
+ },
+ "deliverables": [
+  {
+   "path": ".github/workflows/gds.yaml",
+   "source": null,
+   "sha256": "b20cf9e6ccf8b161cb2f9ae02c2342af4aca8d388c473c4389ffc15f841bf213",
+   "gates": [
+    {
+     "gate": "release",
+     "relation": "checked",
+     "check": "ttship.ship_problems"
+    }
+   ]
+  },
+  {
+   "path": "gds/tt_um_ihsan_sa_pll.gds",
+   "source": "harden/runs/run/final/gds/tt_um_ihsan_sa_pll.gds",
+   "sha256": "d4f4fdcd8c80324fb28877bfb5e4ba00ace8815b9283c9349b467a8aaf5f8f58",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "produced",
+     "kind": null,
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": "gl/tt_um_ihsan_sa_pll.v",
+   "source": "harden/runs/run/final/pnl/tt_um_ihsan_sa_pll.pnl.v",
+   "sha256": "6fa4214d8ebbaa78eed8ded3b39ac1dc1c812aec98e277b20c104a724d8a095e",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "produced",
+     "kind": null,
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": "info.yaml",
+   "source": "harden/info.yaml",
+   "sha256": "c49f611ff64829b159f2cf6c213966763dff3870369b4b4307f31af8bffd5b1e",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "read",
+     "kind": "harden_info",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": "lef/tt_um_ihsan_sa_pll.lef",
+   "source": "harden/runs/run/final/lef/tt_um_ihsan_sa_pll.lef",
+   "sha256": "9d9462a8a5d101553e31ba535ea066f7b1d6c86ecbafa5ca250d6ecf20a0179c",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "produced",
+     "kind": null,
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": "src/config.json",
+   "source": "harden/config.json",
+   "sha256": "8aba94a47941c4d42bb6a9543338128135383b11f1348baa9cafec03e887ab61",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "read",
+     "kind": "harden_config",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": "src/constraints.sdc",
+   "source": "harden/constraints.sdc",
+   "sha256": "ff632aa8510144e28c641f9894cb92bc00df14548edd43d30b98311a7c04baee",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "read",
+     "kind": "harden_sdc",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": "src/flow.sdc",
+   "source": "harden/flow.sdc",
+   "sha256": "5a3ff75324f756c4ce47cd4e7761eaeba13b59fafa0d537f9ffaa903dbc46078",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "produced",
+     "kind": null,
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": "src/ihsan_sa_pll.v",
+   "source": "rtl/ihsan_sa_pll.v",
+   "sha256": "6a5c8e86dd1651a86db90b40e0d2c6c8699509b927ab0a239638c77b4e817453",
+   "gates": [
+    {
+     "gate": "cdc",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:51",
+     "inputs_sha256": "25166d1354435266b1978f8af2cf36a44c6523ae49c99b05e93ebcc831a74591"
+    },
+    {
+     "gate": "cover",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:48",
+     "inputs_sha256": "fe083b63706dba220cb85f65eeacbedf4a46940bfbb7579ab5e617c10d58eb92"
+    },
+    {
+     "gate": "formal",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:49:10",
+     "inputs_sha256": "49007764851e99ba38f403f672bd04440c3e295b8486b51d2c2567836e203639"
+    },
+    {
+     "gate": "harden",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "holdout",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:40",
+     "inputs_sha256": "715d12b8d56fdee7c106a3db3602b5d7eee50fbfa1fb572ea37298756d87e48a"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lint",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:34",
+     "inputs_sha256": "cd43a4710516033d119496a23b25a1d7bda13fe1aa3163e3b41cf0f6bc207ff9"
+    },
+    {
+     "gate": "mutate",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:49:25",
+     "inputs_sha256": "8b30bfb53433d070473a1c4465004b2a940f7aedcb483ef95ddb474805e99841"
+    },
+    {
+     "gate": "sim",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:38",
+     "inputs_sha256": "48cf15bf5965e9a8ae0e8c10bf449534c8c23d24bed2b67a541c0270e0fabba5"
+    },
+    {
+     "gate": "synth",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:50",
+     "inputs_sha256": "e2ba51ac16a1144c295020e93915559444fe7675bf89b4ed531da0ec60e03dd7"
+    }
+   ]
+  },
+  {
+   "path": "src/pll_ctrl_regs.v",
+   "source": "rtl/pll_ctrl_regs.v",
+   "sha256": "48652f247f7f2e906d3ca37e7a5027e15b7fa798f820691a9ef5377cdeff7828",
+   "gates": [
+    {
+     "gate": "cdc",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:51",
+     "inputs_sha256": "25166d1354435266b1978f8af2cf36a44c6523ae49c99b05e93ebcc831a74591"
+    },
+    {
+     "gate": "cover",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:48",
+     "inputs_sha256": "fe083b63706dba220cb85f65eeacbedf4a46940bfbb7579ab5e617c10d58eb92"
+    },
+    {
+     "gate": "formal",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:49:10",
+     "inputs_sha256": "49007764851e99ba38f403f672bd04440c3e295b8486b51d2c2567836e203639"
+    },
+    {
+     "gate": "harden",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "holdout",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:40",
+     "inputs_sha256": "715d12b8d56fdee7c106a3db3602b5d7eee50fbfa1fb572ea37298756d87e48a"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lint",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:34",
+     "inputs_sha256": "cd43a4710516033d119496a23b25a1d7bda13fe1aa3163e3b41cf0f6bc207ff9"
+    },
+    {
+     "gate": "mutate",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:49:25",
+     "inputs_sha256": "8b30bfb53433d070473a1c4465004b2a940f7aedcb483ef95ddb474805e99841"
+    },
+    {
+     "gate": "sim",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:38",
+     "inputs_sha256": "48cf15bf5965e9a8ae0e8c10bf449534c8c23d24bed2b67a541c0270e0fabba5"
+    },
+    {
+     "gate": "synth",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:50",
+     "inputs_sha256": "e2ba51ac16a1144c295020e93915559444fe7675bf89b4ed531da0ec60e03dd7"
+    }
+   ]
+  },
+  {
+   "path": "src/pll_divider.v",
+   "source": "rtl/pll_divider.v",
+   "sha256": "5ec53ed9eb189dd3c5ccf8e8d59f0106b013bf440a4f389c793b88e0e062f318",
+   "gates": [
+    {
+     "gate": "cdc",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:51",
+     "inputs_sha256": "25166d1354435266b1978f8af2cf36a44c6523ae49c99b05e93ebcc831a74591"
+    },
+    {
+     "gate": "cover",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:48",
+     "inputs_sha256": "fe083b63706dba220cb85f65eeacbedf4a46940bfbb7579ab5e617c10d58eb92"
+    },
+    {
+     "gate": "formal",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:49:10",
+     "inputs_sha256": "49007764851e99ba38f403f672bd04440c3e295b8486b51d2c2567836e203639"
+    },
+    {
+     "gate": "harden",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "holdout",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:40",
+     "inputs_sha256": "715d12b8d56fdee7c106a3db3602b5d7eee50fbfa1fb572ea37298756d87e48a"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lint",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:34",
+     "inputs_sha256": "cd43a4710516033d119496a23b25a1d7bda13fe1aa3163e3b41cf0f6bc207ff9"
+    },
+    {
+     "gate": "mutate",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:49:25",
+     "inputs_sha256": "8b30bfb53433d070473a1c4465004b2a940f7aedcb483ef95ddb474805e99841"
+    },
+    {
+     "gate": "sim",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:38",
+     "inputs_sha256": "48cf15bf5965e9a8ae0e8c10bf449534c8c23d24bed2b67a541c0270e0fabba5"
+    },
+    {
+     "gate": "synth",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:50",
+     "inputs_sha256": "e2ba51ac16a1144c295020e93915559444fe7675bf89b4ed531da0ec60e03dd7"
+    }
+   ]
+  },
+  {
+   "path": "src/pll_lock_det.v",
+   "source": "rtl/pll_lock_det.v",
+   "sha256": "a7786865ee12a9206ee8eb330b626080f02c58358c1deeb08494796f4c6c6ab2",
+   "gates": [
+    {
+     "gate": "cdc",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:51",
+     "inputs_sha256": "25166d1354435266b1978f8af2cf36a44c6523ae49c99b05e93ebcc831a74591"
+    },
+    {
+     "gate": "cover",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:48",
+     "inputs_sha256": "fe083b63706dba220cb85f65eeacbedf4a46940bfbb7579ab5e617c10d58eb92"
+    },
+    {
+     "gate": "formal",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:49:10",
+     "inputs_sha256": "49007764851e99ba38f403f672bd04440c3e295b8486b51d2c2567836e203639"
+    },
+    {
+     "gate": "harden",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "holdout",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:40",
+     "inputs_sha256": "715d12b8d56fdee7c106a3db3602b5d7eee50fbfa1fb572ea37298756d87e48a"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lint",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:34",
+     "inputs_sha256": "cd43a4710516033d119496a23b25a1d7bda13fe1aa3163e3b41cf0f6bc207ff9"
+    },
+    {
+     "gate": "mutate",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:49:25",
+     "inputs_sha256": "8b30bfb53433d070473a1c4465004b2a940f7aedcb483ef95ddb474805e99841"
+    },
+    {
+     "gate": "sim",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:38",
+     "inputs_sha256": "48cf15bf5965e9a8ae0e8c10bf449534c8c23d24bed2b67a541c0270e0fabba5"
+    },
+    {
+     "gate": "synth",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:50",
+     "inputs_sha256": "e2ba51ac16a1144c295020e93915559444fe7675bf89b4ed531da0ec60e03dd7"
+    }
+   ]
+  },
+  {
+   "path": "src/pll_pfd.v",
+   "source": "rtl/pll_pfd.v",
+   "sha256": "89510871eae079078b12087d0db6401760b9e0ca4efbde83d9a4da83ac515b62",
+   "gates": [
+    {
+     "gate": "cdc",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:51",
+     "inputs_sha256": "25166d1354435266b1978f8af2cf36a44c6523ae49c99b05e93ebcc831a74591"
+    },
+    {
+     "gate": "cover",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:48",
+     "inputs_sha256": "fe083b63706dba220cb85f65eeacbedf4a46940bfbb7579ab5e617c10d58eb92"
+    },
+    {
+     "gate": "formal",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:49:10",
+     "inputs_sha256": "49007764851e99ba38f403f672bd04440c3e295b8486b51d2c2567836e203639"
+    },
+    {
+     "gate": "harden",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "holdout",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:40",
+     "inputs_sha256": "715d12b8d56fdee7c106a3db3602b5d7eee50fbfa1fb572ea37298756d87e48a"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lint",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:34",
+     "inputs_sha256": "cd43a4710516033d119496a23b25a1d7bda13fe1aa3163e3b41cf0f6bc207ff9"
+    },
+    {
+     "gate": "mutate",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:49:25",
+     "inputs_sha256": "8b30bfb53433d070473a1c4465004b2a940f7aedcb483ef95ddb474805e99841"
+    },
+    {
+     "gate": "sim",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:38",
+     "inputs_sha256": "48cf15bf5965e9a8ae0e8c10bf449534c8c23d24bed2b67a541c0270e0fabba5"
+    },
+    {
+     "gate": "synth",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:50",
+     "inputs_sha256": "e2ba51ac16a1144c295020e93915559444fe7675bf89b4ed531da0ec60e03dd7"
+    }
+   ]
+  },
+  {
+   "path": "src/pll_prescaler.v",
+   "source": "rtl/pll_prescaler.v",
+   "sha256": "a6943d2b6e027e20683e78101af0414b37e61d86d1a73f7d8871098c33752df3",
+   "gates": [
+    {
+     "gate": "cdc",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:51",
+     "inputs_sha256": "25166d1354435266b1978f8af2cf36a44c6523ae49c99b05e93ebcc831a74591"
+    },
+    {
+     "gate": "cover",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:48",
+     "inputs_sha256": "fe083b63706dba220cb85f65eeacbedf4a46940bfbb7579ab5e617c10d58eb92"
+    },
+    {
+     "gate": "formal",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:49:10",
+     "inputs_sha256": "49007764851e99ba38f403f672bd04440c3e295b8486b51d2c2567836e203639"
+    },
+    {
+     "gate": "harden",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "holdout",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:40",
+     "inputs_sha256": "715d12b8d56fdee7c106a3db3602b5d7eee50fbfa1fb572ea37298756d87e48a"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lint",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:34",
+     "inputs_sha256": "cd43a4710516033d119496a23b25a1d7bda13fe1aa3163e3b41cf0f6bc207ff9"
+    },
+    {
+     "gate": "mutate",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:49:25",
+     "inputs_sha256": "8b30bfb53433d070473a1c4465004b2a940f7aedcb483ef95ddb474805e99841"
+    },
+    {
+     "gate": "sim",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:38",
+     "inputs_sha256": "48cf15bf5965e9a8ae0e8c10bf449534c8c23d24bed2b67a541c0270e0fabba5"
+    },
+    {
+     "gate": "synth",
+     "relation": "read",
+     "kind": "rtl",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T05:20:50",
+     "inputs_sha256": "e2ba51ac16a1144c295020e93915559444fe7675bf89b4ed531da0ec60e03dd7"
+    }
+   ]
+  },
+  {
+   "path": "src/tt_block_1x1_pgvdd.def",
+   "source": "harden/tt_block_1x1_pgvdd.def",
+   "sha256": "2bcac1ecfc10f26e6251f2709333f8d24db14fa1ec7cfbf8db2968f78fc3710d",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "produced",
+     "kind": null,
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": "src/tt_um_ihsan_sa_pll.v",
+   "source": "harden/tt_um_ihsan_sa_pll.v",
+   "sha256": "857a213b88d34aeb7d753a2cb05409739bff1b51008ff5f1e97f040f4f4ac245",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "produced",
+     "kind": null,
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": "test/Makefile",
+   "source": null,
+   "sha256": "250e5ac8cd1002b1af02fd4680ec3cbdc51f949fbe9c4b14a159f185f940f232",
+   "gates": [],
+   "unsigned": "test bench: not silicon, no gate reads it here"
+  },
+  {
+   "path": "test/glsim_harness.v",
+   "source": null,
+   "sha256": "c59631edb7c2e140e57a0a958372b76bcc7f00b267c3835df7c10604dc0110a7",
+   "gates": [],
+   "unsigned": "test bench: not silicon, no gate reads it here"
+  },
+  {
+   "path": "test/named_mutants.py",
+   "source": "tb/named_mutants.py",
+   "sha256": "59572b401a1e3c6b0733ecd0d68dbd6ca9f9312884cc4b62df687b916528db81",
+   "gates": [],
+   "unsigned": "test bench: not silicon, no gate reads it here"
+  },
+  {
+   "path": "test/pll_ref.py",
+   "source": "tb/pll_ref.py",
+   "sha256": "0229cefa785426e7e24a479572379ed0dd66d767f0592ef1ccb1bcf1dfdde7bf",
+   "gates": [],
+   "unsigned": "test bench: not silicon, no gate reads it here"
+  },
+  {
+   "path": "test/requirements.txt",
+   "source": null,
+   "sha256": "c1ba8e1b931e68c3ff600bb849f20975435fedbb7e5f83932095a05d2dca1372",
+   "gates": [],
+   "unsigned": "test bench: not silicon, no gate reads it here"
+  },
+  {
+   "path": "test/test_pll.py",
+   "source": "tb/test_pll.py",
+   "sha256": "af382dca9ed60ff7dba1b5ada6f560474b7a181783e7c6790a10a521e29a2989",
+   "gates": [],
+   "unsigned": "test bench: not silicon, no gate reads it here"
+  },
+  {
+   "path": null,
+   "source": "harden/runs/run/final/pnl/tt_um_ihsan_sa_pll.pnl.v",
+   "sha256": "6fa4214d8ebbaa78eed8ded3b39ac1dc1c812aec98e277b20c104a724d8a095e",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "produced",
+     "kind": null,
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": null,
+   "source": "harden/runs/run/final/sdf/max_ff_n40C_3v60/tt_um_ihsan_sa_pll__max_ff_n40C_3v60.sdf",
+   "sha256": "e8de7f06970d2595b86591f0295c1d4845fac46a1b817738f42a37ebfddd7ef4",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "produced",
+     "kind": null,
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": null,
+   "source": "harden/runs/run/final/sdf/max_ss_125C_3v00/tt_um_ihsan_sa_pll__max_ss_125C_3v00.sdf",
+   "sha256": "4b9880008dc371276da52edd6be347fc75d127e1b37af8f511bc4c6334e5bbca",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "produced",
+     "kind": null,
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": null,
+   "source": "harden/runs/run/final/sdf/max_tt_025C_3v30/tt_um_ihsan_sa_pll__max_tt_025C_3v30.sdf",
+   "sha256": "060a720b51eff68e396951de0561fcfdf6a4349e07f6ed77526ab7f0a8118bd2",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "produced",
+     "kind": null,
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": null,
+   "source": "harden/runs/run/final/sdf/min_ff_n40C_3v60/tt_um_ihsan_sa_pll__min_ff_n40C_3v60.sdf",
+   "sha256": "6694a204e4bd18d4a1339b9e45d0e95eae4fd8d441f8216548b443b467bcedbc",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "produced",
+     "kind": null,
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": null,
+   "source": "harden/runs/run/final/sdf/min_ss_125C_3v00/tt_um_ihsan_sa_pll__min_ss_125C_3v00.sdf",
+   "sha256": "5c8727fd05b8db9596b6c0ce4fbeb8f961da4a01e4f07ee2d59bf96e7c745e08",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "produced",
+     "kind": null,
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": null,
+   "source": "harden/runs/run/final/sdf/min_tt_025C_3v30/tt_um_ihsan_sa_pll__min_tt_025C_3v30.sdf",
+   "sha256": "d5a02bd7bfe118e41af85e22476ed3ef189a9884351f35b831f9adad047fc356",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "produced",
+     "kind": null,
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": null,
+   "source": "harden/runs/run/final/sdf/nom_ff_n40C_3v60/tt_um_ihsan_sa_pll__nom_ff_n40C_3v60.sdf",
+   "sha256": "6da204c5f41287f60e73a9047ac893fd9d21c9020ca422e63c48a730d72d34e2",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "produced",
+     "kind": null,
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": null,
+   "source": "harden/runs/run/final/sdf/nom_ss_125C_3v00/tt_um_ihsan_sa_pll__nom_ss_125C_3v00.sdf",
+   "sha256": "631f0cd7595f7f29434a65930a127ff34446fa376980f25699ee9299549b603e",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "produced",
+     "kind": null,
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": null,
+   "source": "harden/runs/run/final/sdf/nom_tt_025C_3v30/tt_um_ihsan_sa_pll__nom_tt_025C_3v30.sdf",
+   "sha256": "af99d5267cf5dc0af96e318160415d5988e5ce4946ec51892fb78c3194fca2cd",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "produced",
+     "kind": null,
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": null,
+   "source": "harden/runs/run/final/spef/max/tt_um_ihsan_sa_pll.max.spef",
+   "sha256": "5d003c72aa3247b57669d2ef5b6d8279884fa47be57863a93b7aa1f38dd6877a",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "produced",
+     "kind": null,
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": null,
+   "source": "harden/runs/run/final/spef/min/tt_um_ihsan_sa_pll.min.spef",
+   "sha256": "9d6600db7f77e65a1714d9aef0083eee883c9049df720428a92efa0896b79b92",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "produced",
+     "kind": null,
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  },
+  {
+   "path": null,
+   "source": "harden/runs/run/final/spef/nom/tt_um_ihsan_sa_pll.nom.spef",
+   "sha256": "6fc59682c1af080ed19d9f71129bf153b44c42e22a13094dc4789d4bbdf7660a",
+   "gates": [
+    {
+     "gate": "drc",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:44:09",
+     "inputs_sha256": "902b164443421eb606ccd8f74c7fb4f961d49a1f1c744ac71082f4c302e8ccdf"
+    },
+    {
+     "gate": "glsim",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:28",
+     "inputs_sha256": "ff2487f77c4e64686f96206900c401bc48a398bd2280dd3d7dc264fe9cda1d59"
+    },
+    {
+     "gate": "harden",
+     "relation": "produced",
+     "kind": null,
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:52:58",
+     "inputs_sha256": "35644023e966ca7cbea91edecafa933ab6c4382ae510893e9e36ab7c62c32541"
+    },
+    {
+     "gate": "lec",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:43:47",
+     "inputs_sha256": "c3ec2b0dd79b50c64c578cf742988bd8046bfa389cecbcb0deeffc2d062ac0d5"
+    },
+    {
+     "gate": "lvs",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:20:16",
+     "inputs_sha256": "42db18f62a45fb254af087ba4021304d52459752585686b35c2dab1c2b9ab78b"
+    },
+    {
+     "gate": "precheck",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T07:45:15",
+     "inputs_sha256": "757db9c9765598276203f82f266c9785a3c933c1ca27d37c18ef1a61354a1a1f"
+    },
+    {
+     "gate": "timing",
+     "relation": "read",
+     "kind": "harden",
+     "verdict": "pass",
+     "fresh": true,
+     "ts": "2026-11-03T06:15:54",
+     "inputs_sha256": "8c1ca4e9452caffad93da4a344fd5fb097badb3671471eeb897b44d92b9770c2"
+    }
+   ]
+  }
+ ],
+ "manifest_sha256": "66e700ebaba4b804ec624e569e42aeb85e9a596e3edec15aa5c6d8be7b008355"
+}

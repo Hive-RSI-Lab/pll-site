@@ -1,0 +1,27 @@
+[options]
+size 20
+seed 1
+
+[script]
+read_verilog -sv -nosynthesis <path>/ihsan_sa_pll.v
+read_verilog -sv -nosynthesis <path>/pll_ctrl_regs.v
+read_verilog -sv -nosynthesis <path>/pll_divider.v
+read_verilog -sv -nosynthesis <path>/pll_lock_det.v
+read_verilog -sv -nosynthesis <path>/pll_pfd.v
+read_verilog -sv -nosynthesis <path>/pll_prescaler.v
+hierarchy -top ihsan_sa_pll
+proc
+
+[logic]
+if result("sim") == "FAIL":
+    tag("KILLED")
+else:
+    tag("SURVIVED")
+
+[test sim]
+maxbatchsize 1
+expect PASS FAIL
+run python3 <path>/mutate_runner.py --tb <path>/tb --top ihsan_sa_pll
+
+[report]
+print(f"mutants={tags()} killed={tags('KILLED')} survived={tags('SURVIVED')}")

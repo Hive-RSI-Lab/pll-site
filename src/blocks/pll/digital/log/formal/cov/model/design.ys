@@ -1,0 +1,8 @@
+# running in <home>/projects/ece298a-pll-digital/blocks/pll/digital/log/formal/cov/src/
+read_rtlil <path>/cut.il
+chformal -assert2cover
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-10-31T15:36:49" hostname="host" package="cov" id="0" name="default" tests="16" errors="0" failures="0" time="83" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property COVER dut.u_pfd.pfd_fb_q$async_cut_matches_clk2fflogic in ihsan_sa_pll_formal" time="0" type="COVER" location="" id="dut.u_pfd.pfd_fb_q$async_cut_matches_clk2fflogic" tracefile="engine_0/trace0.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER dut.u_pfd.pfd_ref_q$async_cut_matches_clk2fflogic in ihsan_sa_pll_formal" time="0" type="COVER" location="" id="dut.u_pfd.pfd_ref_q$async_cut_matches_clk2fflogic" tracefile="engine_0/trace0.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:174.7-174.77" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:174.7-174.77" id="COVER_FB_ILLEGAL" tracefile="engine_0/trace8.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:173.7-173.77" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:173.7-173.77" id="COVER_FB_N5" tracefile="engine_0/trace9.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:175.7-175.37" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:175.7-175.37" id="COVER_LOCK" tracefile="engine_0/trace10.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:176.7-176.69" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:176.7-176.69" id="COVER_LOCK_DROP" tracefile="engine_0/trace11.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:169.7-169.39" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:169.7-169.39" id="COVER_PFD_DN" tracefile="engine_0/trace5.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:170.7-170.79" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:170.7-170.79" id="COVER_PFD_RESET" tracefile="engine_0/trace6.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:168.7-168.39" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:168.7-168.39" id="COVER_PFD_UP" tracefile="engine_0/trace2.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:171.7-172.75" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:171.7-172.75" id="COVER_PRE_PERIOD" tracefile="engine_0/trace4.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:144.9-146.78" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:144.9-146.78" id="divider_ratio" tracefile="engine_0/trace7.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:162.9-162.84" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:162.9-162.84" id="lock_not_while_wide" tracefile="engine_0/trace1.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:149.7-149.56" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:149.7-149.56" id="pfd_never_both_high" tracefile="engine_0/trace0.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:156.9-156.55" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:156.9-156.55" id="pfd_reset_on_both" tracefile="engine_0/trace6.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:137.9-139.78" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:137.9-139.78" id="prescaler_div8" tracefile="engine_0/trace3.vcd">
+</testcase>
+<testcase classname="default" name="Property COVER in ihsan_sa_pll_formal at <path>/ihsan_sa_pll_formal.sv:127.9-129.62" time="0" type="COVER" location="<path>/ihsan_sa_pll_formal.sv:127.9-129.62" id="reset_forces_outputs" tracefile="engine_0/trace0.vcd">
+</testcase>
+<system-out>SBY 15:35:25 [<path>/cov] Removing directory '<path>/cov'.
+SBY 15:35:25 [<path>/cov] Copy '<path>/ihsan_sa_pll_formal.sv' to '<path>/ihsan_sa_pll_formal.sv'.
+SBY 15:35:25 [<path>/cov] Copy '<path>/ihsan_sa_pll.v' to '<path>/ihsan_sa_pll.v'.
+SBY 15:35:25 [<path>/cov] Copy '<path>/pll_ctrl_regs.v' to '<path>/pll_ctrl_regs.v'.
+SBY 15:35:25 [<path>/cov] Copy '<path>/pll_divider.v' to '<path>/pll_divider.v'.
+SBY 15:35:25 [<path>/cov] Copy '<path>/pll_lock_det.v' to '<path>/pll_lock_det.v'.
+SBY 15:35:25 [<path>/cov] Copy '<path>/pll_pfd.v' to '<path>/pll_pfd.v'.
+SBY 15:35:25 [<path>/cov] Copy '<path>/pll_prescaler.v' to '<path>/pll_prescaler.v'.
+SBY 15:35:25 [<path>/cov] engine_0: smtbmc yices
+SBY 15:35:25 [<path>/cov] base: starting process &quot;cd <path>/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 15:35:25 [<path>/cov] base: finished (returncode=0)
+SBY 15:35:25 [<path>/cov] prep: starting process &quot;cd <path>/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 15:35:25 [<path>/cov] prep: finished (returncode=0)
+SBY 15:35:25 [<path>/cov] smt2: starting process &quot;cd <path>/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY 15:35:25 [<path>/cov] smt2: finished (returncode=0)
+SBY 15:35:25 [<path>/cov] engine_0: starting process &quot;cd <path>/cov; yosys-smtbmc -s yices --presat --unroll -c --noprogress -t 300  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2&quot;
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Solver: yices
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Reached cover statement in step 1 at ihsan_sa_pll_formal: dut.u_pfd.pfd_fb_q$async_cut_matches_clk2fflogic
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Reached cover statement in step 1 at ihsan_sa_pll_formal: dut.u_pfd.pfd_ref_q$async_cut_matches_clk2fflogic
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Reached cover statement in step 1 at ihsan_sa_pll_formal: pfd_never_both_high
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Reached cover statement in step 1 at ihsan_sa_pll_formal: reset_forces_outputs
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Reached cover statement in step 1 at ihsan_sa_pll_formal: lock_not_while_wide
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Reached cover statement in step 2 at ihsan_sa_pll_formal: COVER_PFD_UP
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Reached cover statement in step 3 at ihsan_sa_pll_formal: prescaler_div8
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 15:35:25 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 8..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 9..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 10..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Reached cover statement in step 10 at ihsan_sa_pll_formal: COVER_PRE_PERIOD
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 10..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Reached cover statement in step 10 at ihsan_sa_pll_formal: COVER_PFD_DN
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 10..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Reached cover statement in step 10 at ihsan_sa_pll_formal: COVER_PFD_RESET
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Reached cover statement in step 10 at ihsan_sa_pll_formal: pfd_reset_on_both
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace6.vcd
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace6.smtc
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace6.yw
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 10..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 11..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Reached cover statement in step 11 at ihsan_sa_pll_formal: divider_ratio
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace7.vcd
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace7.smtc
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace7.yw
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 11..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 12..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 13..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 14..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 15..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 16..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 17..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 18..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Reached cover statement in step 18 at ihsan_sa_pll_formal: COVER_FB_ILLEGAL
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace8.vcd
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace8_tb.v
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace8.smtc
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace8.yw
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 18..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Reached cover statement in step 18 at ihsan_sa_pll_formal: COVER_FB_N5
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace9.vcd
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace9_tb.v
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace9.smtc
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace9.yw
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 18..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 19..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 20..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 21..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 22..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 23..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 24..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 25..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 26..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 27..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 28..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 29..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 30..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 31..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 32..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 33..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 34..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 35..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 36..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 37..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 38..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 39..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 40..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 41..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 42..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 43..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 44..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:00  Checking cover reachability in step 45..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:01  Checking cover reachability in step 46..
+SBY 15:35:26 [<path>/cov] engine_0: ##   0:00:01  Checking cover reachability in step 47..
+SBY 15:35:27 [<path>/cov] engine_0: ##   0:00:01  Checking cover reachability in step 48..
+SBY 15:35:27 [<path>/cov] engine_0: ##   0:00:01  Checking cover reachability in step 49..
+SBY 15:35:27 [<path>/cov] engine_0: ##   0:00:01  Checking cover reachability in step 50..
+SBY 15:35:27 [<path>/cov] engine_0: ##   0:00:01  Checking cover reachability in step 51..
+SBY 15:35:27 [<path>/cov] engine_0: ##   0:00:01  Checking cover reachability in step 52..
+SBY 15:35:27 [<path>/cov] engine_0: ##   0:00:01  Checking cover reachability in step 53..
+SBY 15:35:27 [<path>/cov] engine_0: ##   0:00:01  Checking cover reachability in step 54..
+SBY 15:35:27 [<path>/cov] engine_0: ##   0:00:01  Checking cover reachability in step 55..
+SBY 15:35:27 [<path>/cov] engine_0: ##   0:00:01  Checking cover reachability in step 56..
+SBY 15:35:27 [<path>/cov] engine_0: ##   0:00:02  Checking cover reachability in step 57..
+SBY 15:35:28 [<path>/cov] engine_0: ##   0:00:02  Checking cover reachability in step 58..
+SBY 15:35:28 [<path>/cov] engine_0: ##   0:00:02  Checking cover reachability in step 59..
+SBY 15:35:28 [<path>/cov] engine_0: ##   0:00:02  Checking cover reachability in step 60..
+SBY 15:35:28 [<path>/cov] engine_0: ##   0:00:02  Checking cover reachability in step 61..
+SBY 15:35:28 [<path>/cov] engine_0: ##   0:00:02  Checking cover reachability in step 62..
+SBY 15:35:28 [<path>/cov] engine_0: ##   0:00:02  Checking cover reachability in step 63..
+SBY 15:35:29 [<path>/cov] engine_0: ##   0:00:03  Checking cover reachability in step 64..
+SBY 15:35:29 [<path>/cov] engine_0: ##   0:00:03  Checking cover reachability in step 65..
+SBY 15:35:29 [<path>/cov] engine_0: ##   0:00:03  Checking cover reachability in step 66..
+SBY 15:35:29 [<path>/cov] engine_0: ##   0:00:03  Checking cover reachability in step 67..
+SBY 15:35:29 [<path>/cov] engine_0: ##   0:00:03  Checking cover reachability in step 68..
+SBY 15:35:30 [<path>/cov] engine_0: ##   0:00:04  Checking cover reachability in step 69..
+SBY 15:35:30 [<path>/cov] engine_0: ##   0:00:04  Checking cover reachability in step 70..
+SBY 15:35:30 [<path>/cov] engine_0: ##   0:00:04  Checking cover reachability in step 71..
+SBY 15:35:31 [<path>/cov] engine_0: ##   0:00:05  Checking cover reachability in step 72..
+SBY 15:35:31 [<path>/cov] engine_0: ##   0:00:05  Checking cover reachability in step 73..
+SBY 15:35:31 [<path>/cov] engine_0: ##   0:00:05  Checking cover reachability in step 74..
+SBY 15:35:32 [<path>/cov] engine_0: ##   0:00:06  Checking cover reachability in step 75..
+SBY 15:35:32 [<path>/cov] engine_0: ##   0:00:06  Checking cover reachability in step 76..
+SBY 15:35:32 [<path>/cov] engine_0: ##   0:00:06  Checking cover reachability in step 77..
+SBY 15:35:33 [<path>/cov] engine_0: ##   0:00:07  Checking cover reachability in step 78..
+SBY 15:35:33 [<path>/cov] engine_0: ##   0:00:07  Checking cover reachability in step 79..
+SBY 15:35:33 [<path>/cov] engine_0: ##   0:00:08  Checking cover reachability in step 80..
+SBY 15:35:34 [<path>/cov] engine_0: ##   0:00:08  Checking cover reachability in step 81..
+SBY 15:35:34 [<path>/cov] engine_0: ##   0:00:08  Checking cover reachability in step 82..
+SBY 15:35:35 [<path>/cov] engine_0: ##   0:00:09  Checking cover reachability in step 83..
+SBY 15:35:35 [<path>/cov] engine_0: ##   0:00:10  Checking cover reachability in step 84..
+SBY 15:35:36 [<path>/cov] engine_0: ##   0:00:10  Checking cover reachability in step 85..
+SBY 15:35:37 [<path>/cov] engine_0: ##   0:00:11  Checking cover reachability in step 86..
+SBY 15:35:38 [<path>/cov] engine_0: ##   0:00:12  Checking cover reachability in step 87..
+SBY 15:35:38 [<path>/cov] engine_0: ##   0:00:12  Checking cover reachability in step 88..
+SBY 15:35:39 [<path>/cov] engine_0: ##   0:00:13  Checking cover reachability in step 89..
+SBY 15:35:40 [<path>/cov] engine_0: ##   0:00:14  Checking cover reachability in step 90..
+SBY 15:35:41 [<path>/cov] engine_0: ##   0:00:15  Checking cover reachability in step 91..
+SBY 15:35:41 [<path>/cov] engine_0: ##   0:00:16  Checking cover reachability in step 92..
+SBY 15:35:43 [<path>/cov] engine_0: ##   0:00:17  Checking cover reachability in step 93..
+SBY 15:35:44 [<path>/cov] engine_0: ##   0:00:18  Checking cover reachability in step 94..
+SBY 15:35:44 [<path>/cov] engine_0: ##   0:00:19  Checking cover reachability in step 95..
+SBY 15:35:45 [<path>/cov] engine_0: ##   0:00:19  Checking cover reachability in step 96..
+SBY 15:35:46 [<path>/cov] engine_0: ##   0:00:20  Checking cover reachability in step 97..
+SBY 15:35:47 [<path>/cov] engine_0: ##   0:00:21  Checking cover reachability in step 98..
+SBY 15:35:48 [<path>/cov] engine_0: ##   0:00:22  Checking cover reachability in step 99..
+SBY 15:35:49 [<path>/cov] engine_0: ##   0:00:23  Checking cover reachability in step 100..
+SBY 15:35:50 [<path>/cov] engine_0: ##   0:00:24  Checking cover reachability in step 101..
+SBY 15:35:51 [<path>/cov] engine_0: ##   0:00:25  Checking cover reachability in step 102..
+SBY 15:35:52 [<path>/cov] engine_0: ##   0:00:26  Checking cover reachability in step 103..
+SBY 15:35:53 [<path>/cov] engine_0: ##   0:00:27  Checking cover reachability in step 104..
+SBY 15:35:55 [<path>/cov] engine_0: ##   0:00:29  Checking cover reachability in step 105..
+SBY 15:35:56 [<path>/cov] engine_0: ##   0:00:30  Checking cover reachability in step 106..
+SBY 15:35:58 [<path>/cov] engine_0: ##   0:00:32  Checking cover reachability in step 107..
+SBY 15:35:59 [<path>/cov] engine_0: ##   0:00:34  Checking cover reachability in step 108..
+SBY 15:36:01 [<path>/cov] engine_0: ##   0:00:35  Checking cover reachability in step 109..
+SBY 15:36:02 [<path>/cov] engine_0: ##   0:00:37  Checking cover reachability in step 110..
+SBY 15:36:05 [<path>/cov] engine_0: ##   0:00:39  Checking cover reachability in step 111..
+SBY 15:36:07 [<path>/cov] engine_0: ##   0:00:41  Checking cover reachability in step 112..
+SBY 15:36:08 [<path>/cov] engine_0: ##   0:00:43  Checking cover reachability in step 113..
+SBY 15:36:12 [<path>/cov] engine_0: ##   0:00:46  Checking cover reachability in step 114..
+SBY 15:36:14 [<path>/cov] engine_0: ##   0:00:48  Checking cover reachability in step 115..
+SBY 15:36:16 [<path>/cov] engine_0: ##   0:00:50  Checking cover reachability in step 116..
+SBY 15:36:19 [<path>/cov] engine_0: ##   0:00:53  Checking cover reachability in step 117..
+SBY 15:36:21 [<path>/cov] engine_0: ##   0:00:55  Checking cover reachability in step 118..
+SBY 15:36:24 [<path>/cov] engine_0: ##   0:00:58  Checking cover reachability in step 119..
+SBY 15:36:26 [<path>/cov] engine_0: ##   0:01:00  Checking cover reachability in step 120..
+SBY 15:36:29 [<path>/cov] engine_0: ##   0:01:03  Checking cover reachability in step 121..
+SBY 15:36:31 [<path>/cov] engine_0: ##   0:01:05  Checking cover reachability in step 122..
+SBY 15:36:35 [<path>/cov] engine_0: ##   0:01:09  Checking cover reachability in step 123..
+SBY 15:36:37 [<path>/cov] engine_0: ##   0:01:11  Checking cover reachability in step 124..
+SBY 15:36:40 [<path>/cov] engine_0: ##   0:01:14  Reached cover statement in step 124 at ihsan_sa_pll_formal: COVER_LOCK
+SBY 15:36:40 [<path>/cov] engine_0: ##   0:01:14  Writing trace to VCD file: engine_0/trace10.vcd
+SBY 15:36:41 [<path>/cov] engine_0: ##   0:01:15  Writing trace to Verilog testbench: engine_0/trace10_tb.v
+SBY 15:36:41 [<path>/cov] engine_0: ##   0:01:15  Writing trace to constraints file: engine_0/trace10.smtc
+SBY 15:36:41 [<path>/cov] engine_0: ##   0:01:15  Writing trace to Yosys witness file: engine_0/trace10.yw
+SBY 15:36:41 [<path>/cov] engine_0: ##   0:01:15  Checking cover reachability in step 124..
+SBY 15:36:43 [<path>/cov] engine_0: ##   0:01:17  Checking cover reachability in step 125..
+SBY 15:36:46 [<path>/cov] engine_0: ##   0:01:20  Checking cover reachability in step 126..
+SBY 15:36:49 [<path>/cov] engine_0: ##   0:01:23  Reached cover statement in step 126 at ihsan_sa_pll_formal: COVER_LOCK_DROP
+SBY 15:36:49 [<path>/cov] engine_0: ##   0:01:23  Writing trace to VCD file: engine_0/trace11.vcd
+SBY 15:36:49 [<path>/cov] engine_0: ##   0:01:23  Writing trace to Verilog testbench: engine_0/trace11_tb.v
+SBY 15:36:49 [<path>/cov] engine_0: ##   0:01:23  Writing trace to constraints file: engine_0/trace11.smtc
+SBY 15:36:49 [<path>/cov] engine_0: ##   0:01:23  Writing trace to Yosys witness file: engine_0/trace11.yw
+SBY 15:36:49 [<path>/cov] engine_0: ##   0:01:23  Status: passed
+SBY 15:36:49 [<path>/cov] engine_0: finished (returncode=0)
+SBY 15:36:49 [<path>/cov] engine_0: Status returned by engine: pass
+SBY 15:36:49 [<path>/cov] summary: Elapsed clock time [H:MM:SS (secs)]: 0:01:23 (83)
+SBY 15:36:49 [<path>/cov] summary: Elapsed process time [H:MM:SS (secs)]: 0:01:23 (83)
+SBY 15:36:49 [<path>/cov] summary: engine_0 (smtbmc yices) returned pass
+SBY 15:36:49 [<path>/cov] summary: cover trace: <path>/trace0.vcd
+SBY 15:36:49 [<path>/cov] summary:   reached cover statement ihsan_sa_pll_formal.\dut.u_pfd.pfd_fb_q$async_cut_matches_clk2fflogic at  step 1
+SBY 15:36:49 [<path>/cov] summary:   reached cover statement ihsan_sa_pll_formal.\dut.u_pfd.pfd_ref_q$async_cut_matches_clk2fflogic at  step 1
+SBY 15:36:49 [<path>/cov] summary:   reached cover statement ihsan_sa_pll_formal.pfd_never_both_high at <path>/ihsan_sa_pll_formal.sv:149.7-149.56 step 1
+SBY 15:36:49 [<path>/cov] summary:   reached cover statement ihsan_sa_pll_formal.reset_forces_outputs at <path>/ihsan_sa_pll_formal.sv:127.9-129.62 step 1
+SBY 15:36:49 [<path>/cov] summary: cover trace: <path>/trace1.vcd
+SBY 15:36:49 [<path>/cov] summary:   reached cover statement ihsan_sa_pll_formal.lock_not_while_wide at <path>/ihsan_sa_pll_formal.sv:162.9-162.84 step 1
+SBY 15:36:49 [<path>/cov] summary: cover trace: <path>/trace10.vcd
+SBY 15:36:49 [<path>/cov] summary:   reached cover statement ihsan_sa_pll_formal.COVER_LOCK at <path>/ihsan_sa_pll_formal.sv:175.7-175.37 step 124
+SBY 15:36:49 [<path>/cov] summary: cover trace: <path>/trace11.vcd
+SBY 15:36:49 [<path>/cov] summary:   reached cover statement ihsan_sa_pll_formal.COVER_LOCK_DROP at <path>/ihsan_sa_pll_formal.sv:176.7-176.69 step 126
+SBY 15:36:49 [<path>/cov] summary: cover trace: <path>/trace2.vcd
+SBY 15:36:49 [<path>/cov] summary:   reached cover statement ihsan_sa_pll_formal.COVER_PFD_UP at <path>/ihsan_sa_pll_formal.sv:168.7-168.39 step 2
+SBY 15:36:49 [<path>/cov] summary: and 7 further traces
+SBY 15:36:49 [<path>/cov] summary: see <path>/PASS for a complete summary
+SBY 15:36:49 [<path>/cov] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

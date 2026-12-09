@@ -1,0 +1,112 @@
+{
+ "script": "gate",
+ "gate": "mutate",
+ "phase": "P4",
+ "tool": "mutate",
+ "input_digest": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+ "status": "pass",
+ "criteria": {
+  "fail_severities": [
+   "error"
+  ],
+  "max_count": 0
+ },
+ "counts": {
+  "total": 3,
+  "by_severity": {
+   "info": 3
+  },
+  "by_source": {
+   "yosys": 1,
+   "mutant_rulings": 2
+  }
+ },
+ "failing_count": 0,
+ "failing": [],
+ "violations": [
+  {
+   "check": "mutate",
+   "severity": "info",
+   "file": null,
+   "module": null,
+   "line": null,
+   "kind": "equivalent_stuck_other",
+   "refs": [],
+   "msg": "mutant 3 (stuck_other) is proven equivalent to the design and left out of the kill rate: mutate -mode const0 -module pll_ctrl_regs -cell $auto$proc_dff.cc:220:proc_dff$122 -port Y -portbit 0",
+   "source": "yosys",
+   "items": [
+    {
+     "msg": "mutant 3 (stuck_other) is proven equivalent to the design and left out of the kill rate: mutate -mode const0 -module pll_ctrl_regs -cell $auto$proc_dff.cc:220:proc_dff$122 -port Y -portbit 0",
+     "file": null,
+     "line": null
+    }
+   ]
+  },
+  {
+   "check": "mutate",
+   "severity": "info",
+   "file": "rtl/pll_lock_det.v:33.13-33.19",
+   "module": null,
+   "line": null,
+   "kind": "equivalent_conditional_stuck",
+   "refs": [],
+   "msg": "mutant 4 (conditional_stuck) is accepted as equivalent by owner ruling (agent ruling under the owner's standing sign-off (2026-10-28 13:18, 'yea just do it all i signoff we can always go back'), 2026-10-31, not the owner's own ruling on this mutant; the same kind as the 2026-10-29 ruling on the then-id-11 mutant) and left out of the kill rate: mutate -mode cnot1 -module pll_lock_det -cell $procdff$96 -port Q -portbit 6 -ctrlbit 1 -wire wd_cnt -wirebit 6 -src rtl/pll_lock_det.v:33.13-33.19 -src rtl/pll_lock_det.v:50.3-62.8",
+   "source": "mutant_rulings",
+   "items": [
+    {
+     "msg": "mutant 4 (conditional_stuck) is accepted as equivalent by owner ruling (agent ruling under the owner's standing sign-off (2026-10-28 13:18, 'yea just do it all i signoff we can always go back'), 2026-10-31, not the owner's own ruling on this mutant; the same kind as the 2026-10-29 ruling on the then-id-11 mutant) and left out of the kill rate: mutate -mode cnot1 -module pll_lock_det -cell $procdff$96 -port Q -portbit 6 -ctrlbit 1 -wire wd_cnt -wirebit 6 -src rtl/pll_lock_det.v:33.13-33.19 -src rtl/pll_lock_det.v:50.3-62.8",
+     "file": "rtl/pll_lock_det.v:33.13-33.19",
+     "line": null
+    }
+   ]
+  },
+  {
+   "check": "mutate",
+   "severity": "info",
+   "file": "rtl/pll_prescaler.v:24.9-24.15",
+   "module": null,
+   "line": null,
+   "kind": "equivalent_stuck_other",
+   "refs": [],
+   "msg": "mutant 17 (stuck_other) is accepted as equivalent by owner ruling (agent ruling under the owner's standing sign-off (2026-10-28 13:18, 'yea just do it all i signoff we can always go back'), 2026-10-31, not the owner's own ruling on this mutant; the same kind as the 2026-10-29 ruling on the then-id-17 mutant) and left out of the kill rate: mutate -mode const0 -module pll_prescaler -cell $logic_not$rtl/pll_prescaler.v:24$46 -port Y -portbit 0 -src rtl/pll_prescaler.v:24.9-24.15",
+   "source": "mutant_rulings",
+   "items": [
+    {
+     "msg": "mutant 17 (stuck_other) is accepted as equivalent by owner ruling (agent ruling under the owner's standing sign-off (2026-10-28 13:18, 'yea just do it all i signoff we can always go back'), 2026-10-31, not the owner's own ruling on this mutant; the same kind as the 2026-10-29 ruling on the then-id-17 mutant) and left out of the kill rate: mutate -mode const0 -module pll_prescaler -cell $logic_not$rtl/pll_prescaler.v:24$46 -port Y -portbit 0 -src rtl/pll_prescaler.v:24.9-24.15",
+     "file": "rtl/pll_prescaler.v:24.9-24.15",
+     "line": null
+    }
+   ]
+  }
+ ],
+ "facts": {
+  "top": "ihsan_sa_pll",
+  "total_mutants": 19,
+  "equivalent": 3,
+  "equivalent_ids": [
+   3,
+   4,
+   17
+  ],
+  "scored_mutants": 16,
+  "killed": 16,
+  "survived": 0,
+  "kill_rate": 1.0,
+  "survivors_by_class": {},
+  "equivalent_by": {
+   "3": "signal induction (module pll_ctrl_regs alone, at its own ports)",
+   "4": "accepted by owner ruling: agent ruling under the owner's standing sign-off (2026-10-28 13:18, 'yea just do it all i signoff we can always go back'), 2026-10-31, not the owner's own ruling on this mutant; the same kind as the 2026-10-29 ruling on the then-id-11 mutant",
+   "17": "accepted by owner ruling: agent ruling under the owner's standing sign-off (2026-10-28 13:18, 'yea just do it all i signoff we can always go back'), 2026-10-31, not the owner's own ruling on this mutant; the same kind as the 2026-10-29 ruling on the then-id-17 mutant"
+  },
+  "unproven_survivors": {},
+  "wall_s": 13.35
+ },
+ "inputs_at_start": {
+  "rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+  "tb": "dir_text:f7358cd104e39915a80134297d74977c72c5c4f4811ada5e97ec38269be4d0e7",
+  "spec_yaml_sans_formal": "json_canonical_sans_formal:eb5c9843c0cc6ab34ab5dcb4b60a0f10b368d6bf90b0f5b61970bd3cf8468200",
+  "mutant_rulings": "json_canonical:30b8625c1521d5497e8ef85eb8b44a835e832e6c69dab69203c31cf3c5e727c0"
+ },
+ "recorded_ts": "2026-11-03T07:49:25",
+ "attempts": 18
+}

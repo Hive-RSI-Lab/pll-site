@@ -1,0 +1,39 @@
+{
+ "script": "gate",
+ "gate": "lint",
+ "phase": "P4",
+ "tool": "lint",
+ "input_digest": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+ "status": "pass",
+ "criteria": {
+  "fail_severities": [
+   "error"
+  ],
+  "max_count": 0
+ },
+ "counts": {
+  "total": 0,
+  "by_severity": {},
+  "by_source": {}
+ },
+ "failing_count": 0,
+ "failing": [],
+ "violations": [],
+ "facts": {
+  "top": "ihsan_sa_pll",
+  "files": [
+   "rtl/ihsan_sa_pll.v",
+   "rtl/pll_ctrl_regs.v",
+   "rtl/pll_divider.v",
+   "rtl/pll_lock_det.v",
+   "rtl/pll_pfd.v",
+   "rtl/pll_prescaler.v"
+  ]
+ },
+ "inputs_at_start": {
+  "rtl": "dir_text:ce8b987d727336e7b1b2b1567985a24a8a6cfbbabe67a0d4a0de2e80476907db",
+  "spec_yaml_sans_formal": "json_canonical_sans_formal:eb5c9843c0cc6ab34ab5dcb4b60a0f10b368d6bf90b0f5b61970bd3cf8468200"
+ },
+ "recorded_ts": "2026-11-03T05:20:34",
+ "attempts": 20
+}

@@ -1,0 +1,72 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.69 (git sha1 9f75ca1f9, Release, GNU /usr/bin/c++ 13.3.0)
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `ihsan_sa_pll_formal'. Setting top module to ihsan_sa_pll_formal.
+
+2.1. Analyzing design hierarchy..
+Top module:  \ihsan_sa_pll_formal
+
+2.2. Analyzing design hierarchy..
+Top module:  \ihsan_sa_pll_formal
+Removed 0 unused modules.
+Module ihsan_sa_pll_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== ihsan_sa_pll_formal ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      354 wires
+      605 wire bits
+      147 public wires
+      234 public wire bits
+       15 ports
+       18 port bits
+      307 cells
+        8   $add
+        4   $and
+       29   $anyinit
+        8   $assert
+        1   $assume
+        7   $eq
+       11   $eqx
+       39   $ff
+        2   $ge
+        1   $initstate
+        3   $le
+       40   $logic_and
+       25   $logic_not
+        9   $logic_or
+      100   $mux
+        4   $ne
+        6   $not
+        3   $or
+        6   $scopeinfo
+        1   $sub
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module ihsan_sa_pll_formal.
+
+End of script. Logfile hash: e9db9e161f, time: 0.01s, user: 0.01s, system: 0.01s, MEM: 28.27 MB peak
+Yosys 0.69 (git sha1 9f75ca1f9, Release, GNU /usr/bin/c++ 13.3.0)
+Time spent: 55% 2x write_smt2 (0 sec), 32% 2x read_rtlil (0 sec), ...

@@ -1,0 +1,20 @@
+[options]
+mode cover
+depth 300
+multiclock on
+
+[engines]
+smtbmc yices
+
+[script]
+read_rtlil <path>/cut.il
+chformal -assert2cover
+
+[files]
+<path>/ihsan_sa_pll_formal.sv
+<path>/ihsan_sa_pll.v
+<path>/pll_ctrl_regs.v
+<path>/pll_divider.v
+<path>/pll_lock_det.v
+<path>/pll_pfd.v
+<path>/pll_prescaler.v

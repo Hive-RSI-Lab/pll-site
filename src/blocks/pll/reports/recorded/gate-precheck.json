@@ -1,0 +1,42 @@
+{
+ "script": "gate",
+ "gate": "precheck",
+ "phase": "P3",
+ "tool": "precheck",
+ "input_digest": "dir_text:8ae650c021c191a89ade0c9ea0ba2b6014a68c7f58c4acec7876be8529038e38",
+ "status": "pass",
+ "criteria": {
+  "fail_severities": [
+   "error"
+  ],
+  "max_count": 0
+ },
+ "counts": {
+  "total": 0,
+  "by_severity": {},
+  "by_source": {}
+ },
+ "failing_count": 0,
+ "failing": [],
+ "violations": [],
+ "facts": {
+  "top": "tt_um_ihsan_sa_pll",
+  "checks_run": 12,
+  "pad_reset": {
+   "latency": 2,
+   "sync": true,
+   "opt_out_reason": null
+  }
+ },
+ "inputs_at_start": {
+  "top_gds": "dir_text:8ae650c021c191a89ade0c9ea0ba2b6014a68c7f58c4acec7876be8529038e38",
+  "top_lef": "dir_text:599de5d6ace5dbe4649ee9ed4915140cf898e93de4a129fd870429579b05912c",
+  "interface": "json_canonical:30657567db7c0bbe310bf2af0509b5ba7e53f0b8c203641b2504a4ca1c77fc3f",
+  "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+  "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+  "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+ },
+ "strength_at_start": 0,
+ "recorded_ts": "2026-12-01T12:02:27",
+ "attempts": 14
+}

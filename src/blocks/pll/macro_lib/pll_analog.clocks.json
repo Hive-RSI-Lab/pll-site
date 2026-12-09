@@ -1,0 +1,25 @@
+{
+ "vco_div2": {
+  "margin": 0.3,
+  "processes": {
+   "ff": {
+    "corner": "ff_m40c_vm10",
+    "fmax_mhz": 144.887,
+    "period_ns": 6.902,
+    "recorded_mhz": 289.773
+   },
+   "ss": {
+    "corner": "ss_pff",
+    "fmax_mhz": 119.733,
+    "period_ns": 8.352,
+    "recorded_mhz": 239.465
+   },
+   "tt": {
+    "corner": "tt_pff",
+    "fmax_mhz": 137.906,
+    "period_ns": 7.2513,
+    "recorded_mhz": 275.813
+   }
+  }
+ }
+}

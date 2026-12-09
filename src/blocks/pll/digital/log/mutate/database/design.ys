@@ -1,0 +1,10 @@
+read_verilog -sv -nosynthesis <path>/ihsan_sa_pll.v
+read_verilog -sv -nosynthesis <path>/pll_ctrl_regs.v
+read_verilog -sv -nosynthesis <path>/pll_divider.v
+read_verilog -sv -nosynthesis <path>/pll_lock_det.v
+read_verilog -sv -nosynthesis <path>/pll_pfd.v
+read_verilog -sv -nosynthesis <path>/pll_prescaler.v
+hierarchy -top ihsan_sa_pll
+proc
+
+write_rtlil database/design.il

@@ -1,0 +1,35 @@
+* Supply cycle with pll_en tied to the supply: power-up and power-down edges.
+* The stress stage of pex_sim runs this on the extracted netlist and scores every
+* terminal pair of every MOS device. Tokens are filled by str.format().
+* vctrl is pinned at the supply, the fastest the ring can run and the worst case
+* for the divider. cp_trim = 00, bias_ref on its 5 pF pad load.
+.include '{pdk}/libs.tech/ngspice/design.spice'
+.lib '{pdk}/libs.tech/ngspice/sm141064.spice' {corner}
+.lib '{pdk}/libs.tech/ngspice/sm141064.spice' {res_corner}
+.lib '{pdk}/libs.tech/ngspice/sm141064.spice' {mim_corner}
+.param cap_nmos_03v3_b_corner=mim_corner_2p0ff
+.subckt cap_nmos_03v3_b 1 2 c_length=1e-6 c_width=1e-6 dtemp=0
+.param cvar1=0.002458 cvar2=0.001533 cvar3=1.515152 cvar4=0.560606
+C1 1 2 q='cap_nmos_03v3_b_corner*c_length*c_width*(cvar1*v(1,2)+cvar2/cvar3*(abs(cvar3*v(1,2)+cvar4)+ln(1+exp(-2*abs(cvar3*v(1,2)+cvar4)))-ln(2)))'
+.ends cap_nmos_03v3_b
+.include '{extracted}'
+.temp {temp_c}
+.option method=gear reltol=1e-3 itl4=40
+* Every source is 0 at t=0, so 0 V on every node is the operating point.
+* Without this the solver has returned a false -63.5 V on a node that has no
+* DC path at vdd = 0, depending on the extraction's node order.
+.nodeset all=0
+vdd_src vdd 0 pwl(0u 0 1u {vdd} 5u {vdd} 6u 0)
+vss_src vss 0 0
+ben pll_en 0 v=v(vdd)
+vup pfd_up 0 pwl(0u 0 4u 0 4.001u {vdd} 5u {vdd} 5.001u 0)
+vdn pfd_dn 0 pwl(0u 0 3u 0 3.001u {vdd} 4u {vdd} 4.001u 0)
+vt0 cp_trim0 0 0
+vt1 cp_trim1 0 0
+cpadv vctrl 0 5p
+cpadb bias_ref 0 5p
+cload2 vco_div2 0 30f
+bvc vctrl 0 v=v(vdd)
+xdut vco_div2 pfd_up pfd_dn pll_en cp_trim0 cp_trim1 vctrl bias_ref vdd vss pll_analog
+.tran 100p 6u 0 100p
+.end

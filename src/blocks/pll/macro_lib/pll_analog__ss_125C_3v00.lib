@@ -1,0 +1,118 @@
+/* macrolib (ngspice): pll_analog at ss_125C_3v00, 3 V, 125 C, process ss, extracted netlist. Timing and input capacitance only. */
+library(pll_analog__ss_125C_3v00) {
+  delay_model : table_lookup ;
+  library_features(report_delay_calculation, report_power_calculation);
+  time_unit : 1ns ;
+  voltage_unit : 1V ;
+  current_unit : 1mA ;
+  capacitive_load_unit(1, pf);
+  pulling_resistance_unit : 1ohm ;
+  leakage_power_unit : 1uW ;
+  input_threshold_pct_fall : 50 ;
+  input_threshold_pct_rise : 50 ;
+  output_threshold_pct_fall : 50 ;
+  output_threshold_pct_rise : 50 ;
+  slew_derate_from_library : 0.5 ;
+  slew_lower_threshold_pct_fall : 30 ;
+  slew_lower_threshold_pct_rise : 30 ;
+  slew_upper_threshold_pct_fall : 70 ;
+  slew_upper_threshold_pct_rise : 70 ;
+  default_fanout_load : 1.0000000000 ;
+  nom_process : 1 ;
+  nom_temperature : 125 ;
+  nom_voltage : 3.0 ;
+  voltage_map(VNW, 3.0);
+  voltage_map(VDD, 3.0);
+  voltage_map(VSS, 0);
+  voltage_map(VPW, 0);
+  operating_conditions(pll_analog__ss_125C_3v00) {
+    process : 1 ;
+    temperature : 125 ;
+    voltage : 3.0 ;
+  }
+  input_voltage(default) {
+    vil : 0 ;
+    vih : 3.0 ;
+    vimin : 0 ;
+    vimax : 3.0 ;
+  }
+  output_voltage(default) {
+    vol : 0 ;
+    voh : 3.0 ;
+    vomin : 0 ;
+    vomax : 3.0 ;
+  }
+  lu_table_template (macro_slew_load) {
+    variable_1 : input_net_transition;
+    variable_2 : total_output_net_capacitance;
+    index_1 ("1, 2");
+    index_2 ("1, 2, 3");
+  }
+  lu_table_template (macro_load) {
+    variable_1 : total_output_net_capacitance;
+    index_1 ("1, 2, 3");
+  }
+  cell (pll_analog) {
+    is_macro_cell : true;
+    pin ("cp_trim0") {
+      direction : input;
+      capacitance : 0.031669;
+      rise_capacitance : 0.030598;
+      fall_capacitance : 0.031669;
+      max_transition : 3;
+    }
+    pin ("cp_trim1") {
+      direction : input;
+      capacitance : 0.032196;
+      rise_capacitance : 0.032052;
+      fall_capacitance : 0.032196;
+      max_transition : 3;
+    }
+    pin ("pfd_dn") {
+      direction : input;
+      capacitance : 0.026565;
+      rise_capacitance : 0.026564;
+      fall_capacitance : 0.026565;
+      max_transition : 0.5;
+    }
+    pin ("pfd_up") {
+      direction : input;
+      capacitance : 0.031431;
+      rise_capacitance : 0.031312;
+      fall_capacitance : 0.031431;
+      max_transition : 0.5;
+    }
+    pin ("pll_en") {
+      direction : input;
+      capacitance : 0.10209;
+      rise_capacitance : 0.10104;
+      fall_capacitance : 0.10209;
+      max_transition : 3;
+    }
+    pin ("vco_div2") {
+      direction : output;
+      max_capacitance : 0.1;
+      max_transition : 0.5;
+      timing () {
+        related_pin : "pll_en";
+        timing_type : combinational;
+        rise_transition (macro_load) {
+          index_1 ("0.005, 0.02236, 0.1");
+          values ("0.08, 0.13, 0.36");
+        }
+        fall_transition (macro_load) {
+          index_1 ("0.005, 0.02236, 0.1");
+          values ("0.08, 0.128, 0.324");
+        }
+      }
+    }
+    pin ("vctrl") {
+      direction : inout;
+      capacitance : 0;
+    }
+    pin ("bias_ref") {
+      direction : inout;
+      capacitance : 0;
+    }
+  }
+}

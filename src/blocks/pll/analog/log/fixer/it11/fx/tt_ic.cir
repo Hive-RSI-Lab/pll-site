@@ -1,0 +1,30 @@
+* tt_ic
+.include '<home>/.cc/toolchains/iic-osic-tools-2026.09/foss/pdks/gf180mcuD/libs.tech/ngspice/design.spice'
+.lib '<home>/.cc/toolchains/iic-osic-tools-2026.09/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.spice' typical
+.lib '<home>/.cc/toolchains/iic-osic-tools-2026.09/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.spice' res_typical
+.lib '<home>/.cc/toolchains/iic-osic-tools-2026.09/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.spice' mimcap_typical
+.include '/tmp/it11/fx/nl.cir'
+.temp 27
+vdd_src vdd 0 3.3
+vss_src vss 0 0
+ven pll_en 0 3.3
+vup pfd_up 0 0
+vdn pfd_dn 0 0
+vt0 cp_trim0 0 0
+vt1 cp_trim1 0 0
+vvc vctrl 0 0.3
+cload vco_out 0 15f
+xdut vco_out pfd_up pfd_dn pll_en cp_trim0 cp_trim1 vctrl bias_ref vdd vss pll_analog
+.ic v(xdut.r1)=0
+.control
+save vco_out xdut.r1 xdut.r5
+tran 50p 300n 0 50p
+meas tran rx max v(xdut.r1) from=150n to=300n
+meas tran rn min v(xdut.r1) from=150n to=300n
+meas tran vx max v(vco_out) from=150n to=300n
+meas tran ta when v(xdut.r1)=1.65 rise=1 td=150n
+meas tran tb when v(xdut.r1)=1.65 rise=3 td=150n
+let f = 2/(tb-ta)/1e6
+echo "RES tt_ic f=$&f r1=$&rn..$&rx vco_out_max=$&vx"
+.endc
+.end

@@ -1,0 +1,30 @@
+* q_ff_f2
+.include '<home>/.cc/toolchains/iic-osic-tools-2026.09/foss/pdks/gf180mcuD/libs.tech/ngspice/design.spice'
+.lib '<home>/.cc/toolchains/iic-osic-tools-2026.09/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.spice' ff
+.lib '<home>/.cc/toolchains/iic-osic-tools-2026.09/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.spice' res_ff
+.lib '<home>/.cc/toolchains/iic-osic-tools-2026.09/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.spice' mimcap_ff
+.include '/tmp/it11/fx/nl.cir'
+.param w_flr=2e-6
+.temp -40
+vdd_src vdd 0 3.63
+vss_src vss 0 0
+ven pll_en 0 3.63
+vup pfd_up 0 0
+vdn pfd_dn 0 0
+vt0 cp_trim0 0 0
+vt1 cp_trim1 0 0
+vvc vctrl 0 0.3
+cload vco_out 0 15f
+xdut vco_out pfd_up pfd_dn pll_en cp_trim0 cp_trim1 vctrl bias_ref vdd vss pll_analog
+.control
+save vco_out
+alter vvc dc = 3.63
+tran 20p 25n 0 20p
+meas tran vx pp v(vco_out) from=4n to=25n
+meas tran ta when v(vco_out)=1.815 rise=1 td=4n
+meas tran tb when v(vco_out)=1.815 rise=3 td=4n
+let f = 2/(tb-ta)/1e6
+echo "QRES q_ff_f2 vc=3.63 f=$&f pp=$&vx"
+destroy $curplot
+.endc
+.end

@@ -1,0 +1,37 @@
+{
+ "script": "gate",
+ "gate": "top_drc",
+ "phase": "P3",
+ "tool": "top_drc",
+ "input_digest": "dir_text:8ae650c021c191a89ade0c9ea0ba2b6014a68c7f58c4acec7876be8529038e38",
+ "status": "pass",
+ "criteria": {
+  "fail_severities": [
+   "error"
+  ],
+  "max_count": 0
+ },
+ "counts": {
+  "total": 0,
+  "by_severity": {},
+  "by_source": {}
+ },
+ "failing_count": 0,
+ "failing": [],
+ "violations": [],
+ "facts": {
+  "top": "tt_um_ihsan_sa_pll",
+  "magic_count": 0,
+  "klayout_count": 0
+ },
+ "inputs_at_start": {
+  "top_gds": "dir_text:8ae650c021c191a89ade0c9ea0ba2b6014a68c7f58c4acec7876be8529038e38",
+  "top_spec": "json_canonical:06bd81544efed874943e93d3dae6a02fc121e6e7ff8398ccf8027ecf04373941",
+  "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+  "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+  "pdk_klayout": "dir_text:876da90e8aab65b830b36eca12bd720adfe8240a0952872419d9f2b4abda605d"
+ },
+ "strength_at_start": 0,
+ "recorded_ts": "2026-12-01T12:00:45",
+ "attempts": 15
+}

@@ -1,0 +1,411 @@
+{
+ "script": "pex_pvt",
+ "gate": "pex_pvt",
+ "bench": "pll_analog_pex_pvt_tb.cir",
+ "status": "fail",
+ "failing_count": 7,
+ "failing": [
+  {
+   "corner": "ff_m40c",
+   "msg": "ol_pm_pn16_nopad_pvt_deg @ ff_m40c = 29.9789 outside bound [30.0, +inf] (post-layout loop phase margin, P*N = 16, no pad, from the extracted Icp, Kvco and Z(vct"
+  },
+  {
+   "corner": "ff_m40c_vp10",
+   "msg": "ol_pm_pn16_nopad_pvt_deg @ ff_m40c_vp10 = 29.0054 outside bound [30.0, +inf] (post-layout loop phase margin, P*N = 16, no pad, from the extracted Icp, Kvco and "
+  },
+  {
+   "corner": "ff_27c",
+   "msg": "ol_pm_pn16_nopad_pvt_deg @ ff_27c = 29.4233 outside bound [30.0, +inf] (post-layout loop phase margin, P*N = 16, no pad, from the extracted Icp, Kvco and Z(vctr"
+  },
+  {
+   "corner": "ff_27c_vp10",
+   "msg": "ol_pm_pn16_nopad_pvt_deg @ ff_27c_vp10 = 28.4712 outside bound [30.0, +inf] (post-layout loop phase margin, P*N = 16, no pad, from the extracted Icp, Kvco and Z"
+  },
+  {
+   "corner": "ff_125c_vm10",
+   "msg": "ol_pm_pn16_nopad_pvt_deg @ ff_125c_vm10 = 29.3443 outside bound [30.0, +inf] (post-layout loop phase margin, P*N = 16, no pad, from the extracted Icp, Kvco and "
+  },
+  {
+   "corner": "ff_125c",
+   "msg": "ol_pm_pn16_nopad_pvt_deg @ ff_125c = 28.3472 outside bound [30.0, +inf] (post-layout loop phase margin, P*N = 16, no pad, from the extracted Icp, Kvco and Z(vct"
+  },
+  {
+   "corner": "ff_125c_vp10",
+   "msg": "ol_pm_pn16_nopad_pvt_deg @ ff_125c_vp10 = 27.4075 outside bound [30.0, +inf] (post-layout loop phase margin, P*N = 16, no pad, from the extracted Icp, Kvco and "
+  }
+ ],
+ "facts": {
+  "extracted": "blocks/pll/analog/log/pex_sim/pll_analog.pex.ordered.spice (the submitted cell's extraction) with one line added: cpad_vctrl_ua0 vctrl vss 5p; run 2026-12-08",
+  "corners": [
+   "tt_m40c_vm10",
+   "tt_m40c",
+   "tt_m40c_vp10",
+   "tt_27c_vm10",
+   "tt_27c",
+   "tt_27c_vp10",
+   "tt_125c_vm10",
+   "tt_125c",
+   "tt_125c_vp10",
+   "ss_m40c_vm10",
+   "ss_m40c",
+   "ss_m40c_vp10",
+   "ss_27c_vm10",
+   "ss_27c",
+   "ss_27c_vp10",
+   "ss_125c_vm10",
+   "ss_125c",
+   "ss_125c_vp10",
+   "ff_m40c_vm10",
+   "ff_27c_vm10",
+   "ss_pff",
+   "ff_pss",
+   "tt_pss",
+   "tt_pff"
+  ],
+  "swept": [
+   "tt_m40c_vm10",
+   "tt_m40c",
+   "tt_m40c_vp10",
+   "tt_27c_vm10",
+   "tt_27c",
+   "tt_27c_vp10",
+   "tt_125c_vm10",
+   "tt_125c",
+   "tt_125c_vp10",
+   "ss_m40c_vm10",
+   "ss_m40c",
+   "ss_m40c_vp10",
+   "ss_27c_vm10",
+   "ss_27c",
+   "ss_27c_vp10",
+   "ss_125c_vm10",
+   "ss_125c",
+   "ss_125c_vp10",
+   "ff_m40c_vm10",
+   "ff_m40c",
+   "ff_m40c_vp10",
+   "ff_27c_vm10",
+   "ff_27c",
+   "ff_27c_vp10",
+   "ff_125c_vm10",
+   "ff_125c",
+   "ff_125c_vp10",
+   "ss_pff",
+   "ff_pss",
+   "tt_pss",
+   "tt_pff"
+  ],
+  "measured": {
+   "tt_m40c_vm10": {
+    "icp_up_code00_ua": 18.9841,
+    "icp_dn_code00_ua": 18.7844,
+    "vco_kvco_mhz_per_v": 82.775,
+    "vco_fmax_tt_mhz": 205.16,
+    "vco_f_hi_mhz": 205.16,
+    "vco_f_lo_mhz": 8.98315,
+    "vco_f_vdd_mhz": 235.313,
+    "ol_pm_pn16_nopad_pvt_deg": 33.6903
+   },
+   "tt_m40c": {
+    "icp_up_code00_ua": 19.1503,
+    "icp_dn_code00_ua": 18.8828,
+    "vco_kvco_mhz_per_v": 72.8213,
+    "vco_fmax_tt_mhz": 204.332,
+    "vco_f_hi_mhz": 204.332,
+    "vco_f_lo_mhz": 7.71452,
+    "vco_f_vdd_mhz": 232.303,
+    "ol_pm_pn16_nopad_pvt_deg": 32.8322
+   },
+   "tt_m40c_vp10": {
+    "icp_up_code00_ua": 19.3421,
+    "icp_dn_code00_ua": 18.9737,
+    "vco_kvco_mhz_per_v": 64.4646,
+    "vco_fmax_tt_mhz": 202.171,
+    "vco_f_hi_mhz": 202.171,
+    "vco_f_lo_mhz": 6.8433,
+    "vco_f_vdd_mhz": 227.648,
+    "ol_pm_pn16_nopad_pvt_deg": 31.9159
+   },
+   "tt_27c_vm10": {
+    "icp_up_code00_ua": 18.4637,
+    "icp_dn_code00_ua": 18.2795,
+    "vco_kvco_mhz_per_v": 81.4199,
+    "vco_fmax_tt_mhz": 201.302,
+    "vco_f_hi_mhz": 201.302,
+    "vco_f_lo_mhz": 8.33686,
+    "vco_f_vdd_mhz": 226.783,
+    "ol_pm_pn16_nopad_pvt_deg": 33.2426
+   },
+   "tt_27c": {
+    "icp_up_code00_ua": 18.6055,
+    "icp_dn_code00_ua": 18.364,
+    "vco_kvco_mhz_per_v": 72.0129,
+    "vco_fmax_tt_mhz": 201.65,
+    "vco_f_hi_mhz": 201.65,
+    "vco_f_lo_mhz": 7.21521,
+    "vco_f_vdd_mhz": 225.536,
+    "ol_pm_pn16_nopad_pvt_deg": 32.3622
+   },
+   "tt_27c_vp10": {
+    "icp_up_code00_ua": 18.7814,
+    "icp_dn_code00_ua": 18.444,
+    "vco_kvco_mhz_per_v": 64.113,
+    "vco_fmax_tt_mhz": 200.693,
+    "vco_f_hi_mhz": 200.693,
+    "vco_f_lo_mhz": 6.43059,
+    "vco_f_vdd_mhz": 222.736,
+    "ol_pm_pn16_nopad_pvt_deg": 31.45
+   },
+   "tt_125c_vm10": {
+    "icp_up_code00_ua": 17.3745,
+    "icp_dn_code00_ua": 17.2049,
+    "vco_kvco_mhz_per_v": 77.9767,
+    "vco_fmax_tt_mhz": 192.153,
+    "vco_f_hi_mhz": 192.153,
+    "vco_f_lo_mhz": 7.34826,
+    "vco_f_vdd_mhz": 212.378,
+    "ol_pm_pn16_nopad_pvt_deg": 32.3927
+   },
+   "tt_125c": {
+    "icp_up_code00_ua": 17.4976,
+    "icp_dn_code00_ua": 17.275,
+    "vco_kvco_mhz_per_v": 69.37,
+    "vco_fmax_tt_mhz": 193.731,
+    "vco_f_hi_mhz": 193.731,
+    "vco_f_lo_mhz": 6.4319,
+    "vco_f_vdd_mhz": 212.765,
+    "ol_pm_pn16_nopad_pvt_deg": 31.4739
+   },
+   "tt_125c_vp10": {
+    "icp_up_code00_ua": 17.6565,
+    "icp_dn_code00_ua": 17.3441,
+    "vco_kvco_mhz_per_v": 62.163,
+    "vco_fmax_tt_mhz": 194.126,
+    "vco_f_hi_mhz": 194.126,
+    "vco_f_lo_mhz": 5.77215,
+    "vco_f_vdd_mhz": 211.838,
+    "ol_pm_pn16_nopad_pvt_deg": 30.5612
+   },
+   "ss_m40c_vm10": {
+    "icp_up_code00_ua": 17.5239,
+    "icp_dn_code00_ua": 17.3844,
+    "vco_kvco_mhz_per_v": 67.4734,
+    "vco_fmax_tt_mhz": 168.836,
+    "vco_f_hi_mhz": 168.836,
+    "vco_f_lo_mhz": 8.9241,
+    "vco_f_vdd_mhz": 194.138,
+    "ol_pm_pn16_nopad_pvt_deg": 35.7655
+   },
+   "ss_m40c": {
+    "icp_up_code00_ua": 17.6787,
+    "icp_dn_code00_ua": 17.482,
+    "vco_kvco_mhz_per_v": 60.5341,
+    "vco_fmax_tt_mhz": 170.93,
+    "vco_f_hi_mhz": 170.93,
+    "vco_f_lo_mhz": 7.48788,
+    "vco_f_vdd_mhz": 195.108,
+    "ol_pm_pn16_nopad_pvt_deg": 35.1974
+   },
+   "ss_m40c_vp10": {
+    "icp_up_code00_ua": 17.8461,
+    "icp_dn_code00_ua": 17.5683,
+    "vco_kvco_mhz_per_v": 53.8438,
+    "vco_fmax_tt_mhz": 169.679,
+    "vco_f_hi_mhz": 169.679,
+    "vco_f_lo_mhz": 6.53232,
+    "vco_f_vdd_mhz": 192.137,
+    "ol_pm_pn16_nopad_pvt_deg": 34.451
+   },
+   "ss_27c_vm10": {
+    "icp_up_code00_ua": 17.1299,
+    "icp_dn_code00_ua": 16.9978,
+    "vco_kvco_mhz_per_v": 66.6936,
+    "vco_fmax_tt_mhz": 166.346,
+    "vco_f_hi_mhz": 166.346,
+    "vco_f_lo_mhz": 8.28212,
+    "vco_f_vdd_mhz": 188.013,
+    "ol_pm_pn16_nopad_pvt_deg": 35.4672
+   },
+   "ss_27c": {
+    "icp_up_code00_ua": 17.263,
+    "icp_dn_code00_ua": 17.0808,
+    "vco_kvco_mhz_per_v": 59.8155,
+    "vco_fmax_tt_mhz": 168.527,
+    "vco_f_hi_mhz": 168.527,
+    "vco_f_lo_mhz": 7.02517,
+    "vco_f_vdd_mhz": 189.465,
+    "ol_pm_pn16_nopad_pvt_deg": 34.8319
+   },
+   "ss_27c_vp10": {
+    "icp_up_code00_ua": 17.4124,
+    "icp_dn_code00_ua": 17.1576,
+    "vco_kvco_mhz_per_v": 53.4569,
+    "vco_fmax_tt_mhz": 168.14,
+    "vco_f_hi_mhz": 168.14,
+    "vco_f_lo_mhz": 6.16565,
+    "vco_f_vdd_mhz": 187.838,
+    "ol_pm_pn16_nopad_pvt_deg": 34.0649
+   },
+   "ss_125c_vm10": {
+    "icp_up_code00_ua": 16.2725,
+    "icp_dn_code00_ua": 16.1428,
+    "vco_kvco_mhz_per_v": 64.2849,
+    "vco_fmax_tt_mhz": 159.652,
+    "vco_f_hi_mhz": 159.652,
+    "vco_f_lo_mhz": 7.29679,
+    "vco_f_vdd_mhz": 177.097,
+    "ol_pm_pn16_nopad_pvt_deg": 34.8668
+   },
+   "ss_125c": {
+    "icp_up_code00_ua": 16.3861,
+    "icp_dn_code00_ua": 16.2171,
+    "vco_kvco_mhz_per_v": 57.6881,
+    "vco_fmax_tt_mhz": 162.038,
+    "vco_f_hi_mhz": 162.038,
+    "vco_f_lo_mhz": 6.28001,
+    "vco_f_vdd_mhz": 178.903,
+    "ol_pm_pn16_nopad_pvt_deg": 34.1423
+   },
+   "ss_125c_vp10": {
+    "icp_up_code00_ua": 16.5169,
+    "icp_dn_code00_ua": 16.2836,
+    "vco_kvco_mhz_per_v": 51.8289,
+    "vco_fmax_tt_mhz": 162.606,
+    "vco_f_hi_mhz": 162.606,
+    "vco_f_lo_mhz": 5.56431,
+    "vco_f_vdd_mhz": 178.591,
+    "ol_pm_pn16_nopad_pvt_deg": 33.3366
+   },
+   "ff_m40c_vm10": {
+    "icp_up_code00_ua": 21.2134,
+    "icp_dn_code00_ua": 20.9376,
+    "vco_kvco_mhz_per_v": 103.423,
+    "vco_fmax_tt_mhz": 254.575,
+    "vco_f_hi_mhz": 254.575,
+    "vco_f_lo_mhz": 9.46351,
+    "vco_f_vdd_mhz": 289.773,
+    "ol_pm_pn16_nopad_pvt_deg": 30.996
+   },
+   "ff_m40c": {
+    "icp_up_code00_ua": 21.3976,
+    "icp_dn_code00_ua": 21.0365,
+    "vco_kvco_mhz_per_v": 90.6547,
+    "vco_fmax_tt_mhz": 253.046,
+    "vco_f_hi_mhz": 253.046,
+    "vco_f_lo_mhz": 8.27841,
+    "vco_f_vdd_mhz": 285.015,
+    "ol_pm_pn16_nopad_pvt_deg": 29.9789
+   },
+   "ff_m40c_vp10": {
+    "icp_up_code00_ua": 21.6439,
+    "icp_dn_code00_ua": 21.1386,
+    "vco_kvco_mhz_per_v": 80.4436,
+    "vco_fmax_tt_mhz": 251.189,
+    "vco_f_hi_mhz": 251.189,
+    "vco_f_lo_mhz": 7.44483,
+    "vco_f_vdd_mhz": 280.066,
+    "ol_pm_pn16_nopad_pvt_deg": 29.0054
+   },
+   "ff_27c_vm10": {
+    "icp_up_code00_ua": 20.5291,
+    "icp_dn_code00_ua": 20.2772,
+    "vco_kvco_mhz_per_v": 101.687,
+    "vco_fmax_tt_mhz": 249.778,
+    "vco_f_hi_mhz": 249.778,
+    "vco_f_lo_mhz": 8.77973,
+    "vco_f_vdd_mhz": 278.968,
+    "ol_pm_pn16_nopad_pvt_deg": 30.4293
+   },
+   "ff_27c": {
+    "icp_up_code00_ua": 20.6964,
+    "icp_dn_code00_ua": 20.3682,
+    "vco_kvco_mhz_per_v": 89.7166,
+    "vco_fmax_tt_mhz": 249.957,
+    "vco_f_hi_mhz": 249.957,
+    "vco_f_lo_mhz": 7.72214,
+    "vco_f_vdd_mhz": 276.756,
+    "ol_pm_pn16_nopad_pvt_deg": 29.4233
+   },
+   "ff_27c_vp10": {
+    "icp_up_code00_ua": 20.9191,
+    "icp_dn_code00_ua": 20.4546,
+    "vco_kvco_mhz_per_v": 80.0108,
+    "vco_fmax_tt_mhz": 249.4,
+    "vco_f_hi_mhz": 249.4,
+    "vco_f_lo_mhz": 6.96739,
+    "vco_f_vdd_mhz": 273.852,
+    "ol_pm_pn16_nopad_pvt_deg": 28.4712
+   },
+   "ff_125c_vm10": {
+    "icp_up_code00_ua": 19.1217,
+    "icp_dn_code00_ua": 18.8922,
+    "vco_kvco_mhz_per_v": 96.9627,
+    "vco_fmax_tt_mhz": 237.669,
+    "vco_f_hi_mhz": 237.669,
+    "vco_f_lo_mhz": 7.86733,
+    "vco_f_vdd_mhz": 260.656,
+    "ol_pm_pn16_nopad_pvt_deg": 29.3443
+   },
+   "ff_125c": {
+    "icp_up_code00_ua": 19.2676,
+    "icp_dn_code00_ua": 18.9707,
+    "vco_kvco_mhz_per_v": 86.1355,
+    "vco_fmax_tt_mhz": 239.543,
+    "vco_f_hi_mhz": 239.543,
+    "vco_f_lo_mhz": 6.97707,
+    "vco_f_vdd_mhz": 260.782,
+    "ol_pm_pn16_nopad_pvt_deg": 28.3472
+   },
+   "ff_125c_vp10": {
+    "icp_up_code00_ua": 19.4723,
+    "icp_dn_code00_ua": 19.0451,
+    "vco_kvco_mhz_per_v": 77.2562,
+    "vco_fmax_tt_mhz": 240.418,
+    "vco_f_hi_mhz": 240.418,
+    "vco_f_lo_mhz": 6.33162,
+    "vco_f_vdd_mhz": 259.947,
+    "ol_pm_pn16_nopad_pvt_deg": 27.4075
+   },
+   "ss_pff": {
+    "icp_up_code00_ua": 26.6229,
+    "icp_dn_code00_ua": 26.4572,
+    "vco_kvco_mhz_per_v": 88.7703,
+    "vco_fmax_tt_mhz": 222.735,
+    "vco_f_hi_mhz": 222.735,
+    "vco_f_lo_mhz": 12.3493,
+    "vco_f_vdd_mhz": 239.465,
+    "ol_pm_pn16_nopad_pvt_deg": 31.374
+   },
+   "ff_pss": {
+    "icp_up_code00_ua": 13.7788,
+    "icp_dn_code00_ua": 13.3965,
+    "vco_kvco_mhz_per_v": 52.3055,
+    "vco_fmax_tt_mhz": 163.216,
+    "vco_f_hi_mhz": 163.216,
+    "vco_f_lo_mhz": 4.73044,
+    "vco_f_vdd_mhz": 184.545,
+    "ol_pm_pn16_nopad_pvt_deg": 31.9677
+   },
+   "tt_pss": {
+    "icp_up_code00_ua": 15.0877,
+    "icp_dn_code00_ua": 14.8747,
+    "vco_kvco_mhz_per_v": 59.8285,
+    "vco_fmax_tt_mhz": 167.352,
+    "vco_f_hi_mhz": 167.352,
+    "vco_f_lo_mhz": 5.8151,
+    "vco_f_vdd_mhz": 189.448,
+    "ol_pm_pn16_nopad_pvt_deg": 33.8126
+   },
+   "tt_pff": {
+    "icp_up_code00_ua": 24.1245,
+    "icp_dn_code00_ua": 23.8412,
+    "vco_kvco_mhz_per_v": 89.4705,
+    "vco_fmax_tt_mhz": 251.008,
+    "vco_f_hi_mhz": 251.008,
+    "vco_f_lo_mhz": 9.43773,
+    "vco_f_vdd_mhz": 275.813,
+    "ol_pm_pn16_nopad_pvt_deg": 30.7248
+   }
+  }
+ }
+}

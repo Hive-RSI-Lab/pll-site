@@ -1,0 +1,641 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[margin=0.75in,columnsep=0.25in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{siunitx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,calc,backgrounds}
+\usepackage[hidelinks]{hyperref}
+\usepackage{cleveref}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf}
+\sisetup{detect-all,per-mode=symbol}
+\graphicspath{{figs/}}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\dbltopfraction}{0.9}
+\renewcommand{\floatpagefraction}{0.8}
+\renewcommand{\dblfloatpagefraction}{0.8}
+\setcounter{topnumber}{3}
+\setcounter{dbltopnumber}{2}
+\newcommand{\code}[1]{\texttt{\small #1}}
+
+\title{\Large\bfseries A \SI{100}{MHz} Charge-Pump PLL with a Current-Starved Ring VCO\\
+and an In-Macro Divide-by-2 on One GF180 Tiny Tapeout Tile}
+\author{ECE~298A term project, University of Waterloo\\
+\small\url{https://github.com/ihsan-sa/ece298a-pll}}
+\date{December 6, 2026 (commit 18f129f of December 1, as submitted to Tiny Tapeout)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We present a type-II, third-order charge-pump phase-locked loop (PLL) for a
+single $1\times2$ Tiny Tapeout tile in the GF180MCU \SI{3.3}{V} process. A
+self-biased charge pump with current steering and a rail-to-rail dump-node
+buffer drives a passive second-order loop filter built from MOS capacitors;
+a five-stage current-starved ring VCO with a degenerated V-to-I converter, a
+floor current and a bias-tracking ceiling sets the output frequency. A
+static master--slave divide-by-2 inside the analog macro hands the
+standard-cell logic half the VCO frequency, so no library flop has to toggle
+at the VCO's ceiling; the hardened digital half keeps at least
+\SI{2.15}{ns} of setup slack at the slow corner. The digital half
+(phase-frequency detector, /4 prescaler, programmable /$N$ divider, lock
+detector and runaway recovery) is formally checked, fully covered and
+mutation-tested. After layout and parasitic extraction of the submitted
+cell the VCO spans \SIrange{4.7}{12.3}{MHz} to \SIrange{177}{290}{MHz} at
+its ends over 31 process, voltage and temperature (PVT) corners, and the
+loop keeps at least \SI{39.8}{\degree} of phase margin. A mixed-signal
+co-simulation of the extracted analog cell with the hardened gate-level
+digital netlist and its SDF locks at \SI{100}{MHz}
+($6.25\,\text{MHz}\times16$) within \SI{7.7}{\micro s} at all six corners
+that bound the range, with the control voltage settled to \SI{7.5}{mV}
+peak-to-peak or better, and relocks to \SI{150}{MHz} after a divider step
+within \SI{4.9}{\micro s}. The tile passes DRC, LVS and the Tiny Tapeout
+precheck; the analog macro's electromigration check did not pass at
+submission. All of this is pre-silicon simulation: no chip has been
+measured.
+\end{abstract}
+
+\section{Introduction}
+Phase-locked loops are the standard way to synthesise an on-chip clock that
+is a rational multiple of a reference \cite{gardner,razavi}. The charge-pump
+PLL in particular gives zero static phase error with a passive filter and a
+simple phase-frequency detector (PFD). This work implements one on Tiny
+Tapeout's GF180 analog shuttle, which constrains the design in three ways
+that shape most of the decisions below: the whole PLL, analog and digital,
+must fit a $\SI{347}{}\times\SI{325}{\micro m}$ tile; Metal5 is reserved for
+the shuttle, so the process's MIM capacitor (whose top plate is Metal5) is
+unavailable; and the logic is built from the
+\code{gf180mcu\_fd\_sc\_mcu7t5v0} standard cells, which are not fast
+enough at the slow corner to divide the VCO at its own ceiling.
+
+The design was carried from specification to a precheck-clean GDS with open
+tools only (ngspice, Magic, Netgen, KLayout, Yosys, OpenROAD/LibreLane,
+Icarus Verilog, cocotb and cocotbext-ams). This paper describes the revision
+submitted to Tiny Tapeout on 6 December 2026 (commit 18f129f, 1 December). Every number in it is taken
+from a result recorded in the repository for that revision, except where
+the text says otherwise, and every figure is regenerated from those records
+by \code{docs/paper/make\_figs.py}.
+
+\Cref{sec:arch} gives the architecture and frequency plan,
+\cref{sec:analog} the analog circuits, \cref{sec:digital} the digital half,
+\cref{sec:loop} the loop dynamics, \cref{sec:phys} the physical design,
+\cref{sec:results} the post-layout and closed-loop results, and
+\cref{sec:disc} the limitations.
+
+\section{Architecture}\label{sec:arch}
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[
+  >={Stealth[length=2mm]}, font=\small,
+  blk/.style={draw, rounded corners=2pt, minimum height=9mm, minimum width=15mm, align=center, fill=white},
+  ana/.style={blk, fill=blue!6}, dig/.style={blk, fill=orange!8}]
+\node[dig] (pfd) {PFD};
+\node[ana, right=12mm of pfd] (cp) {charge\\pump};
+\node[ana, right=12mm of cp] (lf) {loop\\filter};
+\node[ana, right=12mm of lf] (vco) {V-to-I +\\5-stage ring};
+\node[ana, right=12mm of vco] (tspc) {static\\$\div 2$};
+\node[dig, below=9mm of tspc] (pre) {prescaler\\$\div 4$};
+\node[dig, left=14mm of pre] (div) {divider\\$\div N$, $N{=}1..5$};
+\node[dig, left=14mm of div] (lock) {lock det. +\\recovery};
+\node[ana, above=6mm of cp] (bias) {bias\\$I_b \approx \SI{5}{\micro A}$};
+\node[left=8mm of pfd, align=center] (ref) {\code{clk}\\$f_\text{ref}$};
+\draw[->] (ref) -- (pfd);
+\draw[->] ([yshift=1.5mm]pfd.east) -- node[above,font=\scriptsize]{UP} ([yshift=1.5mm]cp.west);
+\draw[->] ([yshift=-1.5mm]pfd.east) -- node[below,font=\scriptsize]{DN} ([yshift=-1.5mm]cp.west);
+\draw[->] (cp) -- node[above,font=\scriptsize]{$I_{cp}$} (lf);
+\draw[->] (lf) -- node[above,font=\scriptsize]{$v_\text{ctrl}$} (vco);
+\draw[->] (vco) -- node[below,font=\scriptsize]{\code{vco\_out}} (tspc);
+\draw[->] (tspc) -- node[right,font=\scriptsize]{\code{vco\_div2}} (pre);
+\draw[->] (pre) -- node[above,font=\scriptsize]{$f_\text{vco}/8$} (div);
+\draw[->] (div) -- node[above,font=\scriptsize]{\code{clk\_fb}} (lock);
+\draw[->] (div.north) |- ($(pfd.south)+(0,-4mm)$) -- (pfd.south);
+\draw[->] (bias) -- (cp);
+\draw[->] (bias) -| (vco);
+\draw[->] (lf.north) -- ++(0,5mm) node[above,font=\scriptsize,align=center]{pad \code{ua[0]}};
+\draw[->] (pre.east) -- ++(6mm,0) node[right,font=\scriptsize,align=left]{\code{uo[0]}\\$f/8$ or $f/16$};
+\draw[->] (lock.south) -- ++(0,-4mm) node[below,font=\scriptsize]{\code{LOCK} on \code{uo[2]}};
+\draw[->] (pfd.south west) -- ++(-3mm,-6mm) node[below,font=\scriptsize,align=center]{UP, DN on\\\code{uo[3]}, \code{uo[4]}};
+\begin{scope}[on background layer]
+\node[draw=blue!50, dashed, rounded corners, inner sep=3mm, fit=(cp)(lf)(vco)(tspc)(bias),
+  label={[blue!60!black,font=\scriptsize]above right:analog hard macro \code{pll\_analog} (132 devices)}] {};
+\end{scope}
+\end{tikzpicture}
+\caption{Block diagram. Blue: the transistor-level analog macro. Orange:
+standard-cell logic. Locked, $f_\text{vco} = 8N f_\text{ref}$.}
+\label{fig:block}
+\end{figure*}
+
+\Cref{fig:block} shows the loop. The reference on \code{clk}
+(\SIrange{5}{12.5}{MHz}) and the divided VCO clock \code{clk\_fb} drive a
+tri-state PFD, whose UP and DN pulses switch the charge pump into the loop
+filter. The filter voltage $v_\text{ctrl}$ sets the ring VCO's frequency.
+The VCO is divided by 2 in the analog macro, by 4 in a ripple prescaler and
+by a programmable $N\in\{1,\dots,5\}$, so
+\begin{equation}
+  f_\text{vco} = 8N\,f_\text{ref},\qquad P = 8.
+\end{equation}
+The nominal operating point used for every closed-loop test is
+$f_\text{ref} = \SI{6.25}{MHz}$, $N=2$ ($PN=16$), $f_\text{vco} =
+\SI{100}{MHz}$. Six digital signals cross between the halves
+(\code{vco\_div2}, \code{pfd\_up}, \code{pfd\_dn}, \code{pll\_en},
+\code{cp\_trim[1:0]}); $v_\text{ctrl}$ and an optional external bias
+resistor reach the analog pads \code{ua[0]} and \code{ua[1]}. The PFD's UP
+and DN pulses are also brought out on \code{uo[3]} and \code{uo[4]}, so the
+phase detector can be watched on the bench.
+
+\section{Analog design}\label{sec:analog}
+The macro holds 132 devices in eight blocks: an enable inverter, the bias,
+the charge pump with its dump-node buffer, the loop filter, the V-to-I
+converter, the ring, the output buffer and the divide-by-2. Thirteen of the
+devices are standby and trim holds that pin floating nodes to a rail when
+the loop or a trim leg is off. All transistors are \SI{3.3}{V}
+\code{nfet\_03v3}/\code{pfet\_03v3}; resistors are unsalicided P+ poly
+(\code{ppolyf\_u}).
+
+\subsection{Bias}
+A $V_{GS}/R$ self-biased reference sets $I_b = V_{GS,B1}/R_\text{bias}
+\approx \SI{5}{\micro A}$; $R_\text{bias}$ is \SI{546}{\micro m} of poly,
+about \SI{190}{k\ohm}. Biasing $M_{B1}$ near its zero-temperature-coefficient
+current density leaves the resistor's tempco as the main temperature
+dependence. Because the reference's loop also contains a positive-feedback
+path through the PMOS mirror, a pad capacitance placed directly on the loop
+node made it relax (a sawtooth of about \SI{1.3}{\micro s} period in
+simulation). Splitting the resistor so that a \SI{180}{\micro m}
+$R_\text{top}$ isolates the loop node from the pad keeps the input
+admittance's real part positive for any pad capacitance once
+$g_{m1}g_{m2}R_\text{top}^2 > 1$. A start-up branch releases once the
+reference conducts; at \code{ss\_m40c\_vm10} it needed $L=\SI{4}{\micro m}$
+on the release transistor to avoid a second operating point.
+
+\subsection{Charge pump}
+The pump current is a trimmed mirror of $I_b$,
+\begin{equation}
+I_{cp} = (4 + t_0 + 2t_1 + t_0t_1)\,I_b = 20/25/30/\SI{40}{\micro A}
+\end{equation}
+nominally, shared by the UP source and DN sink; the extracted cell gives
+\SI{18.6}{\micro A} at code 00 at \code{tt\_27c} (\cref{tab:summary}). The
+source and sink devices are long-channel, \SI{100}{}/\SI{4}{\micro m} PMOS
+and \SI{40}{}/\SI{4}{\micro m} NMOS, to keep UP/DN mismatch low over
+$v_\text{ctrl}\in[0.3, V_{DD}-0.3]$. They were \SI{2}{\micro m} long until
+a Monte-Carlo run found the mismatch over its bound at the \code{ff\_pss}
+corner; doubling both width and length keeps the current and lowers the
+mismatch spread. Current steering keeps both sources always on: when idle
+their current flows into a dump node that a complementary-input,
+rail-to-rail unity-gain OTA holds at $v_\text{ctrl}$, so a switch event
+finds its source node already at the output voltage and injects little
+charge. The worst net overlap charge over 31 corners is \SI{3.5}{fC}
+against a \SI{10}{fC} bound (\cref{fig:cp}b).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{chargepump}
+\caption{Charge pump over the 31 PVT corners (schematic). (a) UP current
+per trim code; the code-11/code-00 ratio is 1.97--1.99 at every corner.
+(b) UP/DN mismatch at code 00 against net overlap charge, both within their
+\SI{10}{\%} and \SI{10}{fC} bounds.}
+\label{fig:cp}
+\end{figure*}
+
+\subsection{Loop filter}
+The filter is the classic series $R_1C_1$ with a shunt $C_2$:
+\begin{equation}
+Z(s) = \frac{1+sR_1C_1}{s(C_1+C_2)\left(1+sR_1\frac{C_1C_2}{C_1+C_2}\right)},
+\end{equation}
+with $R_1\approx\SI{27}{k\ohm}$ (a \SI{150}{\micro m} poly resistor),
+$C_1 = \SI{20.1}{pF}$ and $C_2 \approx \SI{2.1}{pF}$, which place the zero
+near \SI{0.29}{MHz} and the pole near \SI{3.1}{MHz}. Since Tiny Tapeout's
+GF180 stack forbids Metal5, both capacitors are \code{cap\_nmos\_03v3\_b}
+accumulation-mode MOS capacitors (about \SI{3.9}{fF/\micro m^2} above
+\SI{0.5}{V}) in place of MIM: $C_1$ is twelve $35\times\SI{12}{\micro m}$
+units. The MOS capacitor loses some of its value at low $v_\text{ctrl}$,
+which only affects the lowest output frequencies.
+
+\subsection{VCO}
+The control voltage drives a source-degenerated V-to-I converter,
+\begin{equation}
+I_\text{ctl} = I_\text{floor} + \frac{v_\text{ctrl}-V_{TH}-V_S}{R_\text{V2I}},
+\end{equation}
+with $R_\text{V2I}$ a \SI{43}{\micro m} poly resistor, whose current is
+mirrored into the PMOS and NMOS starving rails of a five-stage inverter
+ring, giving $f \approx I_\text{ctl}/(5\,C_\text{node}V_{DD})$. Two
+additions bound the range. A floor current (a copy of $I_b$) keeps the ring
+oscillating at $v_\text{ctrl}=\SI{0.3}{V}$. A ceiling device in series with
+$R_\text{V2I}$, also mirrored from $I_b$, saturates at high $v_\text{ctrl}$
+and caps $f_\text{max}$, which would otherwise run far past the digital
+half's reach at the fast, cold, high-supply corner. A NAND with
+\code{pll\_en} and an inverter buffer the ring to full swing with
+\SIrange{0.03}{0.06}{ns} edges and a \SIrange{53}{55}{\%} duty cycle
+(schematic, 31 corners).
+
+\subsection{Divide-by-2}\label{sec:div2}
+The first divider stage must toggle at whatever the VCO reaches, including
+during acquisition overshoot; if it drops edges, \code{clk\_fb} looks slow,
+the PFD pumps UP, and the loop runs away to the rail. The standard-cell
+flops have too little margin for this at the slow corner, so the first
+stage sits in the analog macro and the digital half is clocked at
+$f_\text{vco}/2$. It is a static transmission-gate master--slave flip-flop
+with its inverted output fed back, 32 devices in all: a clock inverter and
+a matched pass gate that give the two clock phases equal delay, small gate
+capacitors on the four pass-gate nodes to reduce clock feedthrough, and a
+two-inverter output buffer to the \code{vco\_div2} pin. The slave's output
+stage is a NAND with \code{pll\_en}, so in standby \code{vco\_div2} is
+forced high whatever state the stopped clock leaves, with no driver
+fighting another. Every node is driven at all times. An earlier revision
+used a dynamic true-single-phase-clock flop here; it was replaced on
+10 November 2026. On the schematic at \code{tt\_27c} the divider's
+clock-to-output delay is \SIrange{0.40}{0.44}{ns} and its output duty cycle
+\SI{49.5}{\%}.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{layout}
+\caption{(a) The analog macro as drawn by its generator. (b) The full tile:
+the analog macro in the middle, the standard-cell digital half on both
+sides, and the Metal4 power straps.}
+\label{fig:layout}
+\end{figure*}
+
+\section{Digital design}\label{sec:digital}
+The digital half is synthesised RTL, 112 standard cells before placement.
+\begin{itemize}\setlength\itemsep{1pt}
+\item \textbf{PFD}: two reset flops clocked by \code{clk} and \code{clk\_fb};
+an AND of both outputs resets them through a delay, so both pump switches
+are on together for a short pulse every cycle, which removes the dead zone.
+\item \textbf{Prescaler}: two ripple toggle flops divide \code{vco\_div2} by 4
+(VCO/8); a third gives VCO/16 for observation.
+\item \textbf{Divider}: $N=1..5$ from \code{ui[2:0]}; unsupported codes decode
+as $N=1$ so the divider never stalls.
+\item \textbf{Lock detector}: a UP or DN pulse still high at the falling
+edge of the reference is ``wide''; \code{LOCK} rises after 16 consecutive
+reference cycles without one and falls on the next.
+\item \textbf{Runaway recovery}: if the loop is enabled and unlocked for 1024
+reference cycles, DN is forced for 128 cycles, pulling $v_\text{ctrl}$ to
+ground. The window (\SI{82}{\micro s} at \SI{12.5}{MHz}) exceeds the
+\SI{50}{\micro s} lock-time bound, so it never interrupts a normal
+acquisition.
+\end{itemize}
+\code{pll\_en} is on \code{ui[6]} and the pump trim on \code{uio\_in[1:0]}.
+Verification: line and toggle coverage are \SI{100}{\%}; six safety
+properties (divider ratio, prescaler ratio, PFD reset and no-overlap, lock
+behaviour, asynchronous reset) are proven unbounded, with eight cover points
+reached; all 16 non-equivalent RTL mutants are killed by the testbench (3
+more are equivalent); and gate-level simulation of the hardened netlist
+passes 18 of 18 tests both without and with SDF delays.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{corners}
+\caption{Post-layout results at all 31 corners, coloured by transistor
+process (blue tt, orange ss, green ff). (a) VCO range from
+$v_\text{ctrl}=\SI{0.3}{V}$ to $V_{DD}$; ticks mark the schematic's
+ceiling. (b) Mean VCO gain. (c) Phase margin at $PN = 16$ from each
+corner's extracted $I_{cp}$, $K_\text{vco}$ and filter impedance.}
+\label{fig:corners}
+\end{figure*}
+
+\section{Loop dynamics}\label{sec:loop}
+With the PFD and pump modelled in the continuous-time approximation, the
+open-loop gain is
+\begin{equation}
+H(s) = \frac{I_{cp}}{2\pi}\,\frac{K_\text{vco}}{s}\,\frac{Z(s)}{PN},
+\end{equation}
+and the second-order approximation gives
+$\omega_n = \sqrt{I_{cp}K_\text{vco}/(PN\,C_1)}$ and
+$\zeta = \tfrac{R_1}{2}\sqrt{I_{cp}K_\text{vco}C_1/(PN)}$.
+The filter was chosen with this model calibrated at the \SI{100}{MHz} point
+on an earlier transistor-level cell (31 October 2026: $I_{cp}=\SI{18.8}{\micro A}$,
+local $K_\text{vco}=\SI{116}{MHz/V}$, \SI{585}{kHz} crossover,
+\SI{52.6}{\degree}). Re-calibrated on the submitted cell's schematic
+($I_{cp}=\SI{18.7}{\micro A}$, local $K_\text{vco}=\SI{106}{MHz/V}$), the
+loop at $PN=16$ crosses over at \SI{538}{kHz}, about $f_\text{ref}/11.6$,
+safely below the sampling limit \cite{gardner}, with \SI{51.4}{\degree} of
+phase margin, $f_n=\SI{395}{kHz}$ and $\zeta=0.67$ (\cref{fig:bode}); phase
+margin falls with $PN$ (\SI{55.6}{\degree} at $PN=8$, \SI{38.3}{\degree} at
+$PN=40$) because the crossover moves down toward the zero. The gate's own
+figures for the submitted cell are a mean
+$K_\text{vco}$ of \SI{72.0}{MHz/V} and \SI{46.4}{\degree} of phase margin at
+$PN=16$ after extraction at \code{tt\_27c} (\cref{tab:summary}), and, on the
+schematic at \code{tt\_27c}, \SI{55.3}{\degree} at $PN=8$ and
+\SI{35.5}{\degree} at $PN=40$. A \SI{5}{pF} pad on $v_\text{ctrl}$ adds to
+$C_2$; on the schematic it leaves \SIrange{32.2}{35.2}{\degree} at the
+three typical-transistor corners where it was run (\code{tt\_27c},
+\code{tt\_pss}, \code{tt\_pff}). In closed loop on the submitted cell's
+extraction, with the gate-level digital, the pad leaves lock intact at
+\code{tt\_27c} and \code{ss\_125c\_vm10}: lock in \SI{5.9}{\micro s} and
+\SI{7.0}{\micro s}, re-lock to \SI{150}{MHz} in \SI{3.9}{\micro s} and
+\SI{4.7}{\micro s}, and \SI{1.7}{mV} and \SI{2.9}{mV} of control ripple.
+Small-signal on the submitted cell's extraction with the \SI{5}{pF} added
+on $v_\text{ctrl}$ (re-run 8 December 2026), the phase margin at $PN=16$ is
+\SI{32.4}{\degree} at \code{tt\_27c} and at least \SI{27.4}{\degree} at
+all 31 corners; the seven corners under \SI{30}{\degree} are all fast-fast,
+the lowest \code{ff\_125c\_vp10}.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{bode}
+\caption{Open-loop gain and phase from the linear model at its design
+point (\code{tt\_27c}, \SI{100}{MHz}, calibrated on the submitted cell),
+for three $PN$. Dots: crossover.}
+\label{fig:bode}
+\end{figure}
+
+\section{Physical design}\label{sec:phys}
+The analog layout is written as code (a gdsfactory/KLayout generator,
+\code{gen\_pll\_analog.py}); nobody edits the GDS. Bottom to top
+(\cref{fig:layout}a): the ring block (the five stages, the output NAND and
+inverter and the divide-by-2), the V-to-I and bias rows, the buffer row,
+the poly resistor serpentines ($R_1$, $R_\text{V2I}$ and the bias
+resistor), the pump's NMOS and then PMOS rows with the trim holds, and two
+MOS-capacitor rows ($C_1$ split seven and five, with $C_2$ in the top row).
+The macro is $122\times\SI{299}{\micro m}$; every routed internal net is
+labelled so Magic's extraction keeps its coupling capacitance. It is
+DRC-clean (Magic and KLayout) and LVS-matches the schematic (Netgen).
+
+The digital half is placed and routed around the macro by LibreLane into
+the $1\times2$ tile (\cref{fig:layout}b; 1939 instances including fill and
+taps). The \code{vco\_div2} clock is constrained per process
+(\SI{7.5}{ns} at ss, \SI{5.4}{ns} at tt and ff) with \SI{0.20}{ns} of
+setup uncertainty. Every STA corner meets setup and hold with no waiver
+(\cref{fig:sta}): worst setup slack is \SIrange{2.15}{2.24}{ns} at ss,
+\SIrange{2.64}{2.68}{ns} at tt and \SIrange{3.72}{3.75}{ns} at ff, and worst
+hold slack \SI{0.19}{ns} (ff). The tile passes full-chip DRC (Magic 0,
+KLayout 0), LVS and all 12 Tiny Tapeout precheck checks.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{sta}
+\caption{Worst setup and hold slack of the hardened tile at the nine STA
+corners (min/nom/max parasitics $\times$ ss/tt/ff libraries).}
+\label{fig:sta}
+\end{figure}
+
+\section{Results}\label{sec:results}
+
+\subsection{PVT behaviour before and after layout}
+The analog benches run at 31 corners: tt, ss and ff transistors at
+\SI{-40}{}, \SI{27}{} and \SI{125}{\celsius} and $V_{DD} = 3.3\,\text{V}\pm
+\SI{10}{\%}$, plus four resistor-skew corners (\code{ss\_pff},
+\code{ff\_pss}, \code{tt\_pss}, \code{tt\_pff}) where transistors and
+passives move in opposite directions. \Cref{fig:corners} summarises the
+extracted netlist; \cref{tab:summary} gives the ranges.
+
+\begin{table}[t]
+\centering
+\caption{Summary over the 31 PVT corners (post-layout unless marked).}
+\label{tab:summary}
+\small
+\setlength\tabcolsep{2.5pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Quantity & min & typ. & max \\
+\midrule
+$I_{cp}$, code 00 (\si{\micro A}) & 13.8 & 18.6 & 26.6 \\
+$f_\text{vco}$ at $v_\text{ctrl}=\SI{0.3}{V}$ (MHz) & 4.7 & 7.2 & 12.3 \\
+$f_\text{vco}$ at $v_\text{ctrl}=V_{DD}$ (MHz) & 177 & 226 & 290 \\
+mean $K_\text{vco}$ (MHz/V) & 51.8 & 72.0 & 103.4 \\
+phase margin, $PN=16$ (deg) & 39.8 & 46.4 & 51.0 \\
+UP/DN mismatch (\%), sch. & 2.3 & 3.2 & 7.1 \\
+overlap charge (fC), sch. & 2.0 & 2.4 & 3.5 \\
+standby (\si{\micro A}), sch. & \num{2.0e-4} & \num{2.5e-4} & 0.054 \\
+start-up (\si{\micro s}), sch. & 0.41 & 0.67 & 0.91 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Layout lowers the VCO's ceiling by 17--22\,\% (the ring nodes pick up wiring
+capacitance) and the phase margin by \SIrange{2.0}{5.5}{\degree}. The
+lowest ceiling is at \code{ss\_125c\_vm10} (\SI{177}{MHz} at
+$v_\text{ctrl}=V_{DD}$, \SI{159.7}{MHz} at the bench's top point), the
+highest at \code{ff\_m40c\_vm10} (\SI{290}{MHz}), and the lowest mean
+$K_\text{vco}$ at \code{ss\_125c\_vp10} (\SI{51.8}{MHz/V}). \code{ff\_pss}
+(fast transistors with slow resistors) has the least bias:
+$I_{cp}$ is lowest there, its ceiling is \SI{184.5}{MHz}
+(\SI{163.2}{MHz} at the bench's top point), $K_\text{vco}=\SI{52.3}{MHz/V}$
+and its phase margin \SI{44.2}{\degree}. The lowest phase margin,
+\SI{39.8}{\degree} at \code{ff\_125c\_vp10}, clears the \SI{30}{\degree}
+floor. Every corner reaches \SI{150}{MHz}.
+
+\subsection{Closed loop on the extracted netlist}
+The decisive test runs the whole loop in a mixed-signal co-simulation:
+ngspice simulates the extracted analog macro at a PDK corner, temperature
+and supply, while Icarus Verilog simulates the hardened gate-level digital
+netlist with an SDF of the same process at the nearest characterised
+temperature, the two coupled by cocotbext-ams at a \SI{0.25}{ns}
+synchronisation grid. The SDFs for \SI{125}{\celsius} ff and
+\SI{-40}{\celsius} ss, which the flow does not write, were generated from
+the same netlist, constraints and extracted parasitics. Two mismatches
+remain: the \SI{27}{\celsius} \code{ff\_pss} uses \SI{-40}{\celsius}
+delays, the nearest available, and the libraries tie voltage to process (ff
+\SI{3.6}{V}, ss \SI{3.0}{V}), so the digital delays do not follow the
+analog corner's supply. The corners are the six that bound the post-layout
+sweep: the lowest and highest VCO ceiling (\code{ss\_125c\_vm10},
+\code{ff\_m40c\_vm10}), the lowest and highest phase margin
+(\code{ff\_125c\_vp10}, \code{ss\_m40c\_vm10}), the lowest $K_\text{vco}$
+(\code{ss\_125c\_vp10}) and the least bias (\code{ff\_pss}). Each corner
+locks at $N=2$ for \SI{30}{\micro s}, then the divider steps to $N=3$
+(\SI{150}{MHz}) for \SI{20}{\micro s}; a corner takes 58--77 minutes.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{lock}
+\caption{Lock acquisition at the six bounding corners (extracted analog,
+gate-level digital with SDF), with the divider stepped from $N=2$ to $N=3$
+at \SI{30}{\micro s}: (a) $v_\text{ctrl}$ with the instants \code{LOCK}
+rises; (b) the VCO frequency inferred from successive \code{clk\_fb}
+periods times $8N$.}
+\label{fig:lock}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption{Closed loop at \SI{100}{MHz} ($6.25\,\text{MHz}\times16$),
+extracted analog + gate-level digital with SDF, and re-lock after the step
+to $N=3$ (\SI{150}{MHz}). Bounds: lock $\le\SI{50}{\micro s}$, frequency
+error $\le 10^{-3}$, $v_\text{ctrl}$ p-p $\le\SI{20}{mV}$. SPO: static
+phase offset.}
+\label{tab:cosim}
+\small
+\setlength\tabcolsep{1.8pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Corner & lock & re-lock & $f_\text{vco}$ & $v_\text{ctrl}$ & p-p & SPO \\
+ & (\si{\micro s}) & (\si{\micro s}) & (MHz) & (V) & (mV) & (ns) \\
+\midrule
+\code{ss\_125c\_vm10} & 6.24 & 4.09 & 99.998 & 1.99 & 7.5 & 3.27 \\
+\code{ff\_m40c\_vm10} & 4.16 & 3.28 & 99.999 & 1.56 & 4.8 & 0.92 \\
+\code{ff\_125c\_vp10} & 4.96 & 3.60 & 100.0005 & 1.89 & 6.5 & 1.08 \\
+\code{ss\_m40c\_vm10} & 5.60 & 3.77 & 100.000 & 1.97 & 5.1 & 2.41 \\
+\code{ss\_125c\_vp10} & 6.88 & 4.25 & 99.998 & 2.46 & 7.3 & 3.16 \\
+\code{ff\_pss}        & 7.68 & 4.88 & 100.0015 & 2.43 & 2.8 & 1.01 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\Cref{fig:lock} and \cref{tab:cosim} show the result. The loop locks within
+\SI{7.7}{\micro s} at every corner, \code{LOCK} never drops after it rises,
+and the VCO settles to within about $2\times10^{-5}$ of \SI{100}{MHz}. After
+the divider step to \SI{150}{MHz} every corner re-locks within
+\SI{4.9}{\micro s}. \code{ff\_pss}, with the least bias, is the slowest; it
+settles with $v_\text{ctrl}$ at \SI{2.43}{V}, and \code{ss\_125c\_vp10}
+(lowest $K_\text{vco}$) settles highest, at \SI{2.46}{V}. The ripple on
+$v_\text{ctrl}$ over the last \SI{10}{\micro s} before the step is
+2.8--\SI{7.5}{mV} peak-to-peak; sampled at reference edges only, it is
+0.39--\SI{0.97}{mV}. The static phase offset, read between the tile's
+\code{clk} pin and \code{clk\_fb} on \code{uo\_out[1]}, is
+\SIrange{0.92}{1.08}{ns} at the ff corners and \SIrange{2.41}{3.27}{ns}
+at the ss corners. Most of it is clock tree, not loop error: the loop lines
+the edges up at the PFD's two flops, and the SDF's buffer delays between
+those flops and the two probe points come to 0.76--\SI{1.06}{ns} at ff and
+1.76--\SI{2.43}{ns} at ss, 73--98\,\% of the offset
+(\code{tb/clock\_tree\_offset.py}). The rest, 0.02--\SI{0.25}{ns} at ff
+and 0.65--\SI{0.84}{ns} at ss, has not been broken down further. The
+pump is part of it: alone on its bench its offset is under \SI{0.1}{ns}
+(below), but in the loop a 5--6\,\% pump skew moves the offset by
+0.1--\SI{0.4}{ns}, so its closed-loop share may be larger.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{settle}
+\caption{Ripple on $v_\text{ctrl}$ over the last \SI{10}{\micro s} before
+the divider step, sampled every \SI{5}{ns}, with the RTL digital and with
+the gate-level digital. Ticks: the gate-level run's signal sampled at
+reference edges only.}
+\label{fig:settle}
+\end{figure}
+
+\subsection{RTL against gate-level digital}
+The same bench with the RTL in place of the gate-level netlist also locks
+at all six corners, in \SIrange{4.16}{7.52}{\micro s}, and re-locks after
+the step in \SIrange{3.12}{4.88}{\micro s}, close to the gate-level
+figures. Its ripple differs more: 0.06--\SI{3.7}{mV} peak-to-peak against
+2.8--\SI{7.5}{mV} gate-level, and the ordering of the corners changes
+(\cref{fig:settle}). The two digital models differ in the PFD's reset path
+(zero delay in RTL, the cells' real delays with SDF) and in when the
+divided clock reaches the PFD, and the ripple depends on both, so the
+gate-level figures are the ones we report. We have not isolated which
+difference dominates on this revision.
+
+\subsection{Tests not repeated on the submitted revision}
+Earlier revisions of the cell were also run with a \SI{5}{pF} load on the
+control pad in closed loop and small-signal on the extracted cell, at
+other divider settings ($N=1$, 4 and 5 at a \SI{5}{MHz} reference, and an
+$N=2\to3\to2$ step sequence), with one pump source widened to emulate
+mismatch. Those runs predate
+the static divide-by-2, the longer pump devices and the final layout, and
+were not repeated in full on the submitted revision, so we do not quote
+them here. For the submitted cell the pad results are the schematic phase
+margin, the extracted phase margin at all 31 corners and the closed-loop
+runs at two of the six corners in \cref{sec:loop}, and the only divider
+setting run in closed loop is $N=2$ with the step to $N=3$.
+
+\subsection{Jitter}
+The free-running jitter estimate was repeated on the submitted cell's
+extraction (\code{analog/jitter/RESULT.md}). Every transistor outside the
+output buffer and divider carries a noise source with the model's own white
+and $1/f$ levels at its bias, the resistors carry thermal noise, and the
+supply is ideal. With $v_\text{ctrl}$ held at the \SI{100}{MHz} point, the
+VCO's period jitter is \SIlist{6.8;7.0;7.7}{ps} rms at \code{tt\_27c},
+\code{ss\_125c\_vm10} and \code{ff\_125c\_vm10} (three 520-period seeds
+each), within seed scatter of the run on the previous layout. Over two VCO
+periods (one \code{vco\_div2} period) it is at most \SI{11.7}{ps}, inside the
+\SI{28.6}{ps} rms that the digital timing budget allows. A linear model of
+the locked loop built from the fitted phase noise gives \SIrange{27}{40}{ps}
+rms integrated from \SI{10}{kHz} to \SI{50}{MHz} without the VCO's $1/f$
+noise and \SIrange{56}{76}{ps} with it; the $1/f$ fit scatters by a factor
+of 2 to 4. The model has no reference, PFD, pump or supply noise, so these
+figures do not bound silicon.
+
+\section{Discussion and limitations}\label{sec:disc}
+\textbf{What this shows.} The evidence is simulation only. It supports
+``implemented, and demonstrated to lock in post-layout mixed-signal
+simulation''. It does not support ``silicon-proven'' or ``low-jitter''.
+
+\textbf{Lock range.} After layout the VCO covers about
+\SIrange{12.3}{159.7}{MHz} at every corner, between the highest bottom
+(\SI{12.3}{MHz}) and the lowest ceiling (\SI{159.7}{MHz} at the bench's top
+point, \code{ss\_125c\_vm10}); at typical it is about \SI{7.2}{MHz} to
+\SI{226}{MHz} at $v_\text{ctrl}=V_{DD}$. The slow, hot, low-supply corner sets
+the top of the guaranteed range.
+
+\textbf{Device mismatch.} The analog Monte-Carlo gate draws 1000 mismatch
+samples on each of six benches (pump, open-loop, overlap, power, start-up
+and VCO), at \code{tt\_27c} and at each bench's worst corner (\code{ss\_pff}
+for the pump and overlap, \code{ff\_125c\_vp10} for the open loop,
+\code{tt\_m40c\_vm10} for power, \code{ss\_m40c\_vm10} for start-up and the
+VCO): 12000 samples, of which 11999 meet every bound. The one miss is a
+code-00 UP current of \SI{17.98}{\micro A} at \code{tt\_27c} against an
+\SI{18.0}{\micro A} floor. The pump's UP/DN mismatch averages \SI{3.3}{\%}
+(worst \SI{5.5}{\%}) at \code{tt\_27c} and \SI{7.1}{\%} (worst \SI{8.5}{\%})
+at \code{ss\_pff}, inside the \SI{10}{\%} bound. The recorded lower bound
+on yield at \SI{95}{\%} confidence is 0.965 at typical and 0.967 at the
+worst corners. These samples are schematic-level and mismatch-only (no
+global process draw); they include poly-resistor mismatch but leave out
+layout gradients and capacitor variation, and no closed-loop run with mismatch was made on
+this revision.
+
+\textbf{Electromigration.} The analog macro's EM/IR check failed at
+submission and the release gate records that failure: about 2000 errors at
+roughly 70 places, contacts, vias and wires over their current limits
+at \SI{125}{\celsius} (issue \#68, closed by \#72 on 1 December; the
+check still records FAIL after it). IR drop is within bound (worst \SI{35.1}{mV} on
+$V_{DD}$ against \SI{66}{mV}). The design was submitted with this open;
+it is a reliability risk, not a functional one in these simulations.
+
+\textbf{Open issues.} The pump's own static offset (issue \#62), the
+phase error that nulls its net charge with UP and DN on together, was
+re-measured on the submitted cell: 75--\SI{97}{ps} at the lock point and
+66--\SI{129}{ps} at mid-range $v_\text{ctrl}$ at tt and ff, above the
+$\pm\SI{30}{ps}$ target, so the issue stays open. A false lock seen with $v_\text{ctrl}$ at the rail has been traced to
+a model artefact (\#63). The thirteen standby and trim holds are in the
+netlist and layout but not yet in the block's specification (\#66), and
+are not mutated by the bench-strength check.
+
+\textbf{Coverage of the closed-loop tests.} On the submitted cell the
+extracted loop has been run at the six bounding corners, $N=2$ then a step
+to $N=3$, without the pad, not at all 31. The 31-corner sweep
+characterises analog behaviour; it does not demonstrate acquisition at
+every corner and setting.
+
+\textbf{Bench strength.} A mutation check of the analog benches (each
+device's width doubled, a connection removed or its type flipped;
+capacitors halved or removed) flags mutants that move no
+measure beyond the run-to-run spread. It passes: 287 of 351 mutants are
+killed and the other 64 are ruled to move their measures less than the
+spread. It mutates 119 of the 132 devices.
+
+\section{Conclusion}
+A complete charge-pump PLL---bias, pump, MOS-capacitor filter, ring VCO,
+in-macro divide-by-2 and standard-cell control---fits one $1\times2$ GF180
+Tiny Tapeout tile and is DRC, LVS and precheck clean. Moving the first
+divide stage into the analog macro leaves the digital half at least
+\SI{2.15}{ns} of setup slack at the slow corner. With parasitics extracted
+and the real gate-level digital in the loop, the PLL locks to \SI{100}{MHz}
+in at most \SI{7.7}{\micro s} with at most \SI{7.5}{mV} of control ripple
+at all six corners that bound its range, and re-locks to \SI{150}{MHz}
+after a divider step within \SI{4.9}{\micro s}. It has not been
+fabricated. The unresolved electromigration errors, the control pad's load
+(run in closed loop at two corners only), supply noise, which no simulation here
+includes, and the settings above \SI{150}{MHz} are the risks to check
+first.
+
+\section*{Reproducing this paper}
+\small All results are recorded in the repository with hashes of their
+inputs. \code{docs/paper/make\_figs.py} redraws every figure from those
+records and \code{make -C docs/paper} builds this PDF.
+\code{blocks/pll/tb/README.md} explains the co-simulation benches, and
+\code{blocks/pll/tb/gl/} holds the gate-level netlist, parasitics and SDFs
+those runs read.
+
+\begin{thebibliography}{9}\small
+\bibitem{gardner} F.~M. Gardner, ``Charge-pump phase-lock loops,''
+\emph{IEEE Trans. Commun.}, vol.~28, no.~11, pp.~1849--1858, 1980.
+\bibitem{razavi} B.~Razavi, \emph{Design of CMOS Phase-Locked Loops}.
+Cambridge University Press, 2020.
+\end{thebibliography}
+\end{document}

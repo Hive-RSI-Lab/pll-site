@@ -1,0 +1,71 @@
+{
+ "cell": "pll_analog",
+ "bbox_um": [
+  -1.1,
+  -9.3,
+  120.92,
+  289.29
+ ],
+ "pins": [
+  {
+   "name": "bias_ref",
+   "layer": "metal2",
+   "x": 52.4,
+   "y": -9.1
+  },
+  {
+   "name": "cp_trim0",
+   "layer": "metal2",
+   "x": 120.42,
+   "y": 132.34
+  },
+  {
+   "name": "cp_trim1",
+   "layer": "metal2",
+   "x": 120.42,
+   "y": 133.94
+  },
+  {
+   "name": "pfd_dn",
+   "layer": "metal2",
+   "x": 120.42,
+   "y": 56.17
+  },
+  {
+   "name": "pfd_up",
+   "layer": "metal2",
+   "x": 120.42,
+   "y": 52.17
+  },
+  {
+   "name": "pll_en",
+   "layer": "metal2",
+   "x": 120.42,
+   "y": 8.54
+  },
+  {
+   "name": "vco_div2",
+   "layer": "metal2",
+   "x": 120.42,
+   "y": 2.94
+  },
+  {
+   "name": "vctrl",
+   "layer": "metal2",
+   "x": 31.6,
+   "y": -9.1
+  },
+  {
+   "name": "vdd",
+   "layer": "metal2",
+   "x": 66.8,
+   "y": -9.1
+  },
+  {
+   "name": "vss",
+   "layer": "metal2",
+   "x": 59.6,
+   "y": -9.1
+  }
+ ]
+}

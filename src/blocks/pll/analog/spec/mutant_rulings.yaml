@@ -1,0 +1,449 @@
+below_spread:
+  - id: xMN_B2_size_doubled_w
+    netlist_line: "XMN_B2 vbp va vref vss nfet_03v3 w=w_b2 l=l_b2"
+    measure: startup_time_us
+    delta: -0.011404
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_B2: w doubled: largest move on a non-near-zero tt measure is -1.14% (startup_time_us), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin)."
+  - id: xMN_BUFT_size_doubled_w
+    netlist_line: "XMN_BUFT vnt vref vss vss nfet_03v3 w=w_b1 l=l_b1 m=m_buft"
+    measure: startup_time_us
+    delta: 0.009445
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_BUFT: w doubled: largest move on a non-near-zero tt measure is 0.94% (startup_time_us), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin)."
+  - id: xMN_ENA_size_doubled_w
+    netlist_line: "XMN_ENA va en_b vss vss nfet_03v3 w=1e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: 0.001902
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_ENA: w doubled: largest move on a non-near-zero tt measure is -0.48% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.19%."
+  - id: xMN_ENB_connection_removed
+    netlist_line: "XMN_ENB vref en_b vss vss nfet_03v3 w=1e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: 0.003027
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_ENB: drain (bulk tied to its own source) disconnected: largest move on a non-near-zero tt measure is -0.61% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.06%. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.30%."
+  - id: xMN_ENB_size_doubled_w
+    netlist_line: "XMN_ENB vref en_b vss vss nfet_03v3 w=1e-6 l=2.8e-7"
+    measure: presc_tr_ns
+    delta: -0.000536
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_ENB: w doubled: largest move on a non-near-zero tt measure is -0.05% (presc_tr_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin)."
+  - id: xMN_ENI_size_doubled_w
+    netlist_line: "XMN_ENI en_b pll_en vss vss nfet_03v3 w=1e-6 l=4e-6"
+    measure: ol_fc_pn16_nopad_khz
+    delta: 0.000706
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_ENI: w doubled: largest move on a non-near-zero tt measure is -0.71% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.07%."
+  - id: xMN_ENN_connection_removed
+    netlist_line: "XMN_ENN vcp_n en_b vss vss nfet_03v3 w=1e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: -0.004413
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_ENN: drain (bulk tied to its own source) disconnected: largest move on a non-near-zero tt measure is -0.51% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.12%. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves -0.44%."
+  - id: xMN_ENN_size_doubled_w
+    netlist_line: "XMN_ENN vcp_n en_b vss vss nfet_03v3 w=1e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: -0.001387
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_ENN: w doubled: largest move on a non-near-zero tt measure is -0.14% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.24%. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves -0.14%."
+  - id: xMN_ENS_connection_removed
+    netlist_line: "XMN_ENS vbp_vco pll_en vi vss nfet_03v3 w=1e-5 l=2.8e-7"
+    measure: startup_time_us
+    delta: 0.00535
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_ENS: bulk disconnected: largest move on a non-near-zero tt measure is 0.54% (startup_time_us), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin)."
+  - id: xMN_ENS_size_doubled_w
+    netlist_line: "XMN_ENS vbp_vco pll_en vi vss nfet_03v3 w=1e-5 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: -0.002278
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_ENS: w doubled: largest move on a non-near-zero tt measure is -0.67% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves -0.00%. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves -0.23%."
+  - id: xMN_ENV_connection_removed
+    netlist_line: "XMN_ENV vbn_vco en_b vss vss nfet_03v3 w=1e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: 0.004027
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_ENV: drain (bulk tied to its own source) disconnected: largest move on a non-near-zero tt measure is -0.41% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.18%. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.40%."
+  - id: xMN_ENV_size_doubled_w
+    netlist_line: "XMN_ENV vbn_vco en_b vss vss nfet_03v3 w=1e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: -0.002537
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_ENV: w doubled: largest move on a non-near-zero tt measure is -0.40% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.28%. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves -0.25%."
+  - id: xMN_STD_size_doubled_w
+    netlist_line: "XMN_STD vst vref vss vss nfet_03v3 w=1e-5 l=1e-6"
+    measure: startup_time_us
+    delta: 0.01342
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_STD: w doubled: largest move on a non-near-zero tt measure is 1.34% (startup_time_us), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin)."
+  - id: xMN_STE_size_doubled_w
+    netlist_line: "XMN_STE vst en_b vss vss nfet_03v3 w=1e-6 l=2.8e-7"
+    measure: presc_tr_ns
+    delta: 0.000939
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_STE: w doubled: largest move on a non-near-zero tt measure is -0.05% (presc_tr_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-28 on the pump fix (h2/trim-hold): presc_tr_ns moves 0.09%."
+  - id: xMN_ST_size_doubled_w
+    netlist_line: "XMN_ST vbp vst vss vss nfet_03v3 w=5e-7 l=4e-6"
+    measure: startup_time_us
+    delta: -0.003977
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_ST: w doubled: largest move on a non-near-zero tt measure is -0.40% (startup_time_us), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin)."
+  - id: xMN_SW0B_connection_removed
+    netlist_line: "XMN_SW0B t1c cp_trim0 t1b vss nfet_03v3 w=2e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: 0.001175
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_SW0B: bulk disconnected: largest move on a non-near-zero tt measure is -0.41% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.45%. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.12%."
+  - id: xMN_SW0B_size_doubled_w
+    netlist_line: "XMN_SW0B t1c cp_trim0 t1b vss nfet_03v3 w=2e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: -0.004031
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_SW0B: w doubled: largest move on a non-near-zero tt measure is -0.60% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.46%. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves -0.40%."
+  - id: xMN_SW0_connection_removed
+    netlist_line: "XMN_SW0 vcp_n cp_trim0 t1a vss nfet_03v3 w=2e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: -0.008243
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_SW0: bulk disconnected: largest move on a non-near-zero tt measure is -0.16% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.39%. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves -0.82%."
+  - id: xMN_SW0_size_doubled_w
+    netlist_line: "XMN_SW0 vcp_n cp_trim0 t1a vss nfet_03v3 w=2e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: -0.002820
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_SW0: w doubled: largest move on a non-near-zero tt measure is -0.12% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves -0.28%."
+  - id: xMN_SW1B_connection_removed
+    netlist_line: "XMN_SW1B vcp_n cp_trim1 t1c vss nfet_03v3 w=2e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: 0.000443
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_SW1B: bulk disconnected: largest move on a non-near-zero tt measure is -0.76% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.25%. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.04%."
+  - id: xMN_SW1B_size_doubled_w
+    netlist_line: "XMN_SW1B vcp_n cp_trim1 t1c vss nfet_03v3 w=2e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: -0.006297
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_SW1B: w doubled: largest move on a non-near-zero tt measure is -0.45% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.51%. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves -0.63%."
+  - id: xMN_SW1_connection_removed
+    netlist_line: "XMN_SW1 vcp_n cp_trim1 t2 vss nfet_03v3 w=2e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: -0.002237
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_SW1: bulk disconnected: largest move on a non-near-zero tt measure is -0.44% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves -0.03%. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves -0.22%."
+  - id: xMN_SW1_size_doubled_w
+    netlist_line: "XMN_SW1 vcp_n cp_trim1 t2 vss nfet_03v3 w=2e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: -0.001237
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMN_SW1: w doubled: largest move on a non-near-zero tt measure is -0.54% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.02%. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves -0.12%."
+  - id: xMP_ENB_connection_removed
+    netlist_line: "XMP_ENB vbp pll_en vdd vdd pfet_03v3 w=1e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: -0.003205
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMP_ENB: drain (bulk tied to its own source) disconnected: largest move on a non-near-zero tt measure is -0.63% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.38%. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves -0.32%."
+  - id: xMP_ENB_size_doubled_w
+    netlist_line: "XMP_ENB vbp pll_en vdd vdd pfet_03v3 w=1e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: -0.001045
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMP_ENB: w doubled: largest move on a non-near-zero tt measure is -0.77% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.31%. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves -0.10%."
+  - id: xMP_ENI_size_doubled_w
+    netlist_line: "XMP_ENI en_b pll_en vdd vdd pfet_03v3 w=2e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: 0.001709
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMP_ENI: w doubled: largest move on a non-near-zero tt measure is -0.61% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.17%."
+  - id: xMP_ENP_connection_removed
+    netlist_line: "XMP_ENP vcp_p pll_en vdd vdd pfet_03v3 w=1e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: -0.004487
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMP_ENP: drain (bulk tied to its own source) disconnected: largest move on a non-near-zero tt measure is -0.38% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.22%. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves -0.45%."
+  - id: xMP_ENP_size_doubled_w
+    netlist_line: "XMP_ENP vcp_p pll_en vdd vdd pfet_03v3 w=1e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: -0.001229
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMP_ENP: w doubled: largest move on a non-near-zero tt measure is -0.92% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.11%. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves -0.12%."
+  - id: xMP_ENV_connection_removed
+    netlist_line: "XMP_ENV vbp_vco pll_en vdd vdd pfet_03v3 w=1e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: 0.002244
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMP_ENV: drain (bulk tied to its own source) disconnected: largest move on a non-near-zero tt measure is -1.32% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.41%. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.22%."
+  - id: xMP_ENV_size_doubled_w
+    netlist_line: "XMP_ENV vbp_vco pll_en vdd vdd pfet_03v3 w=1e-6 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: 0.001899
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMP_ENV: w doubled: largest move on a non-near-zero tt measure is -0.33% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.04%. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.19%."
+  - id: xMP_G2_size_doubled_w
+    netlist_line: "XMP_G2 nb pll_en vdd vdd pfet_03v3 w=w_gp l=2.8e-7"
+    measure: vco_out_tf_ns
+    delta: 0.016638
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMP_G2: w doubled: largest move on a non-near-zero tt measure is 1.66% (vco_out_tf_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin)."
+  - id: xMP_STL_size_doubled_w
+    netlist_line: "XMP_STL vst en_b vdd vdd pfet_03v3 w=5e-7 l=1e-5"
+    measure: startup_time_us
+    delta: -0.005016
+    sigma: 0
+    ruling: "perms for Ihsan on his redirect, 2026-10-07 — not his own ruling"
+    evidence: "xMP_STL: w doubled: largest move on a non-near-zero tt measure is -0.65% (startup_time_us), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Re-measured 2026-11-04 on the V2I/clamp resize (h2/vco-margin). Re-measured 2026-11-12 on the trim-hold and mirror change (h2/trim-hold): startup_time_us moves -0.50%."
+  - id: xMN_DCT_connection_removed
+    netlist_line: "XMN_DCT ck vdd vco_out vss nfet_03v3 w=5.0e-07 l=2.8e-7"
+    measure: presc_ckq_r_ns
+    delta: -0.008884
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMN_DCT: bulk disconnected: largest move on a non-near-zero tt measure is -0.89% (presc_ckq_r_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass."
+  - id: xMN_DK1_size_doubled_w
+    netlist_line: "XMN_DK1 mf m2 vss vss nfet_03v3 w=5.0e-07 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: -0.001216
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMN_DK1: w doubled: largest move on a non-near-zero tt measure is 0.17% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves -0.12%."
+  - id: xMN_DK2_size_doubled_w
+    netlist_line: "XMN_DK2 sf dqn vss vss nfet_03v3 w=5.0e-07 l=2.8e-7"
+    measure: presc_ckq_f_ns
+    delta: 0.013454
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMN_DK2: w doubled: largest move on a non-near-zero tt measure is 1.35% (presc_ckq_f_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass."
+  - id: xMN_DT1_connection_removed
+    netlist_line: "XMN_DT1 m1 clkb s1 vss nfet_03v3 w=1.0e-06 l=2.8e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: -0.000955
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMN_DT1: bulk disconnected: largest move on a non-near-zero tt measure is 0.43% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves -0.10%."
+  - id: xMN_DT2_connection_removed
+    netlist_line: "XMN_DT2 m1 ck mf vss nfet_03v3 w=5.0e-07 l=2.8e-7"
+    measure: vco_out_tr_ns
+    delta: 0.000530
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMN_DT2: bulk disconnected: largest move on a non-near-zero tt measure is -1.21% (vco_out_tr_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): vco_out_tr_ns moves 0.05%."
+  - id: xMN_DT2_size_doubled_w
+    netlist_line: "XMN_DT2 m1 ck mf vss nfet_03v3 w=5.0e-07 l=2.8e-7"
+    measure: vco_out_tr_ns
+    delta: -0.008366
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMN_DT2: w doubled: largest move on a non-near-zero tt measure is -0.84% (vco_out_tr_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass."
+  - id: xMN_DT4_connection_removed
+    netlist_line: "XMN_DT4 s1 clkb sf vss nfet_03v3 w=5.0e-07 l=2.8e-7"
+    measure: vco_out_tr_ns
+    delta: 0.000022
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMN_DT4: bulk disconnected: largest move on a non-near-zero tt measure is -1.22% (vco_out_tr_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): vco_out_tr_ns moves 0.00%."
+  - id: xMN_DXA_connection_removed
+    netlist_line: "XMN_DXA vss m1 vss vss nfet_03v3 w=4.0e-06 l=1.0e-06"
+    measure: ol_fc_pn16_nopad_khz
+    delta: -0.005502
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMN_DXA: drain (bulk tied to its own source) disconnected: largest move on a non-near-zero tt measure is 0.51% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves -0.55%."
+  - id: xMN_DXA_type_flipped
+    netlist_line: "XMN_DXA vss m1 vss vss nfet_03v3 w=4.0e-06 l=1.0e-06"
+    measure: ol_fc_pn16_nopad_khz
+    delta: 0.001843
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMN_DXA: nfet_03v3 -> pfet_03v3: largest move on a non-near-zero tt measure is 0.55% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.18%."
+  - id: xMN_DXB_connection_removed
+    netlist_line: "XMN_DXB vss s1 vss vss nfet_03v3 w=4.0e-06 l=1.0e-06"
+    measure: presc_ckq_f_ns
+    delta: -0.011459
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMN_DXB: drain (bulk tied to its own source) disconnected: largest move on a non-near-zero tt measure is -1.15% (presc_ckq_f_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass."
+  - id: xMN_DXB_type_flipped
+    netlist_line: "XMN_DXB vss s1 vss vss nfet_03v3 w=4.0e-06 l=1.0e-06"
+    measure: presc_ckq_f_ns
+    delta: 0.010496
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMN_DXB: nfet_03v3 -> pfet_03v3: largest move on a non-near-zero tt measure is 1.37% (presc_ckq_f_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): presc_ckq_f_ns moves 1.05%."
+  - id: xMN_DXC_connection_removed
+    netlist_line: "XMN_DXC vss mf vss vss nfet_03v3 w=4.0e-06 l=1.0e-06"
+    measure: ol_fc_pn16_nopad_khz
+    delta: 0.000317
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMN_DXC: drain (bulk tied to its own source) disconnected: largest move on a non-near-zero tt measure is 0.65% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.03%."
+  - id: xMN_DXC_size_doubled_w
+    netlist_line: "XMN_DXC vss mf vss vss nfet_03v3 w=4.0e-06 l=1.0e-06"
+    measure: ol_fc_pn16_nopad_khz
+    delta: -0.006397
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMN_DXC: w doubled: largest move on a non-near-zero tt measure is 0.50% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves -0.64%."
+  - id: xMN_DXC_type_flipped
+    netlist_line: "XMN_DXC vss mf vss vss nfet_03v3 w=4.0e-06 l=1.0e-06"
+    measure: ol_fc_pn16_nopad_khz
+    delta: 0.001764
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMN_DXC: nfet_03v3 -> pfet_03v3: largest move on a non-near-zero tt measure is 0.32% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.18%."
+  - id: xMN_DXD_connection_removed
+    netlist_line: "XMN_DXD vss sf vss vss nfet_03v3 w=4.0e-06 l=1.0e-06"
+    measure: ol_fc_pn16_nopad_khz
+    delta: 0.001261
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMN_DXD: drain (bulk tied to its own source) disconnected: largest move on a non-near-zero tt measure is 0.36% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.13%."
+  - id: xMN_DXD_size_doubled_w
+    netlist_line: "XMN_DXD vss sf vss vss nfet_03v3 w=4.0e-06 l=1.0e-06"
+    measure: ol_fc_pn16_nopad_khz
+    delta: 0.001402
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMN_DXD: w doubled: largest move on a non-near-zero tt measure is 0.27% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): ol_fc_pn16_nopad_khz moves 0.14%."
+  - id: xMN_DXD_type_flipped
+    netlist_line: "XMN_DXD vss sf vss vss nfet_03v3 w=4.0e-06 l=1.0e-06"
+    measure: ol_fc_pn16_nopad_khz
+    delta: 0.004117
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMN_DXD: nfet_03v3 -> pfet_03v3: largest move on a non-near-zero tt measure is 0.41% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass."
+  - id: xMN_I2_connection_removed
+    netlist_line: "XMN_I2 r2 r1 n2 vss nfet_03v3 w=w_rn l=l_r"
+    measure: startup_time_us
+    delta: -0.017282
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMN_I2: bulk disconnected: largest move on a non-near-zero tt measure is -1.73% (startup_time_us), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass."
+  - id: xMP_DCT_connection_removed
+    netlist_line: "XMP_DCT ck vss vco_out vdd pfet_03v3 w=1.0e-06 l=2.8e-7"
+    measure: presc_ckq_r_ns
+    delta: -0.012851
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMP_DCT: bulk disconnected: largest move on a non-near-zero tt measure is -1.29% (presc_ckq_r_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass."
+  - id: xMP_DF2R_connection_removed
+    netlist_line: "XMP_DF2R dqn pll_en vdd vdd pfet_03v3 w=1.0e-06 l=2.8e-7"
+    measure: vco_out_tr_ns
+    delta: 0.000022
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMP_DF2R: drain (bulk tied to its own source) disconnected: largest move on a non-near-zero tt measure is -1.22% (vco_out_tr_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): vco_out_tr_ns moves 0.00%."
+  - id: xMP_DF2R_size_doubled_w
+    netlist_line: "XMP_DF2R dqn pll_en vdd vdd pfet_03v3 w=1.0e-06 l=2.8e-7"
+    measure: presc_ckq_f_ns
+    delta: 0.009086
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMP_DF2R: w doubled: largest move on a non-near-zero tt measure is 0.91% (presc_ckq_f_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass."
+  - id: xMP_DK1_size_doubled_w
+    netlist_line: "XMP_DK1 mf m2 vdd vdd pfet_03v3 w=1.0e-06 l=2.8e-7"
+    measure: vco_out_tr_ns
+    delta: -0.012153
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMP_DK1: w doubled: largest move on a non-near-zero tt measure is -1.22% (vco_out_tr_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass."
+  - id: xMP_DT1_connection_removed
+    netlist_line: "XMP_DT1 m1 ck s1 vdd pfet_03v3 w=2.0e-06 l=2.8e-7"
+    measure: vco_out_tr_ns
+    delta: -0.000155
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMP_DT1: bulk disconnected: largest move on a non-near-zero tt measure is -1.26% (vco_out_tr_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): vco_out_tr_ns moves -0.02%."
+  - id: xMP_DT2_connection_removed
+    netlist_line: "XMP_DT2 m1 clkb mf vdd pfet_03v3 w=1.0e-06 l=2.8e-7"
+    measure: vco_out_tr_ns
+    delta: 0.000088
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMP_DT2: bulk disconnected: largest move on a non-near-zero tt measure is -1.21% (vco_out_tr_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): vco_out_tr_ns moves 0.01%."
+  - id: xMP_DT2_size_doubled_w
+    netlist_line: "XMP_DT2 m1 clkb mf vdd pfet_03v3 w=1.0e-06 l=2.8e-7"
+    measure: presc_ckq_r_ns
+    delta: 0.011183
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMP_DT2: w doubled: largest move on a non-near-zero tt measure is 1.37% (presc_ckq_r_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass. Re-measured 2026-11-28 on the pump fix (h2/trim-hold): presc_ckq_r_ns moves 1.12%."
+  - id: xMP_DT3_size_doubled_w
+    netlist_line: "XMP_DT3 s1 clkb m2 vdd pfet_03v3 w=2.0e-06 l=2.8e-7"
+    measure: presc_ckq_f_ns
+    delta: 0.017525
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMP_DT3: w doubled: largest move on a non-near-zero tt measure is 1.75% (presc_ckq_f_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass."
+  - id: xMP_DT4_connection_removed
+    netlist_line: "XMP_DT4 s1 ck sf vdd pfet_03v3 w=1.0e-06 l=2.8e-7"
+    measure: presc_ckq_f_ns
+    delta: -0.003829
+    sigma: 0
+    ruling: "aa04f, under ae868's go in #pll-trim-review, 2026-11-13: not the person's own ruling"
+    evidence: "xMP_DT4: bulk disconnected: largest move on a non-near-zero tt measure is -0.38% (presc_ckq_f_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-13 on the static /2 divider (h2/trim-hold), which joined after the last bench_strength pass."
+  - id: xMN_CKC_connection_removed
+    netlist_line: "XMN_CKC vss clkb vss vss nfet_03v3 w=1.0e-06 l=4.5e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: 0.001139
+    sigma: 0
+    ruling: "af5d4, under ae868's go in #pll-pump-merge, 2026-11-28: not the person's own ruling"
+    evidence: "xMN_CKC: drain disconnected: largest move on a non-near-zero tt measure is 0.11% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-28 on the pump fix (h2/trim-hold). CKC is clkb's ~2 fF load cap, added to cut overstress in the pex stress runs; the stress gate tests that job and no tt bench measures it."
+  - id: xMN_CKC_type_flipped
+    netlist_line: "XMN_CKC vss clkb vss vss nfet_03v3 w=1.0e-06 l=4.5e-7"
+    measure: presc_ckq_f_ns
+    delta: 0.001636
+    sigma: 0
+    ruling: "af5d4, under ae868's go in #pll-pump-merge, 2026-11-28: not the person's own ruling"
+    evidence: "xMN_CKC: type flipped: largest move on a non-near-zero tt measure is 0.16% (presc_ckq_f_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-28 on the pump fix (h2/trim-hold). CKC is clkb's ~2 fF load cap, added to cut overstress in the pex stress runs; the stress gate tests that job and no tt bench measures it."
+  - id: xMP_CKC_connection_removed
+    netlist_line: "XMP_CKC vdd clkb vdd vdd pfet_03v3 w=1.0e-06 l=4.5e-7"
+    measure: presc_ckq_f_ns
+    delta: -0.002920
+    sigma: 0
+    ruling: "af5d4, under ae868's go in #pll-pump-merge, 2026-11-28: not the person's own ruling"
+    evidence: "xMP_CKC: drain disconnected: largest move on a non-near-zero tt measure is -0.29% (presc_ckq_f_ns), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-28 on the pump fix (h2/trim-hold). CKC is clkb's ~2 fF load cap, added to cut overstress in the pex stress runs; the stress gate tests that job and no tt bench measures it."
+  - id: xMP_CKC_type_flipped
+    netlist_line: "XMP_CKC vdd clkb vdd vdd pfet_03v3 w=1.0e-06 l=4.5e-7"
+    measure: ol_fc_pn16_nopad_khz
+    delta: 0.002336
+    sigma: 0
+    ruling: "af5d4, under ae868's go in #pll-pump-merge, 2026-11-28: not the person's own ruling"
+    evidence: "xMP_CKC: type flipped: largest move on a non-near-zero tt measure is 0.23% (ol_fc_pn16_nopad_khz), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-28 on the pump fix (h2/trim-hold). CKC is clkb's ~2 fF load cap, added to cut overstress in the pex stress runs; the stress gate tests that job and no tt bench measures it."
+  - id: xMN_I4_connection_removed
+    netlist_line: "XMN_I4 r4 r3 n4 vss nfet_03v3 w=w_rn l=l_r"
+    measure: startup_time_us
+    delta: -0.018734
+    sigma: 0
+    ruling: "af5d4, under ae868's go in #pll-pump-merge, 2026-11-28: not the person's own ruling"
+    evidence: "xMN_I4: bulk disconnected: largest move on a non-near-zero tt measure is -1.87% (startup_time_us), under the 2% spread floor; no mc sigma yet, so every measure is held to 2%. Measured 2026-11-28 on the pump fix (h2/trim-hold). Close to the floor, like other ring bulk mutants."

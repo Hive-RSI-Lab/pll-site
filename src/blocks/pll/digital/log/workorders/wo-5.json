@@ -1,0 +1,150 @@
+{
+ "id": 5,
+ "created": "2026-10-03T20:46:41",
+ "gate": "formal",
+ "phase": "P4",
+ "workspace": "blocks/pll/digital",
+ "fixer": "formal",
+ "role_prompt": "skills/vde/agents/property-writer.md",
+ "allowed_scripts": [
+  "engine/scripts/gate.py",
+  "engine/scripts/state.py"
+ ],
+ "guidance": [
+  "Read the remediation reference(s) listed in `remediations` FIRST: what the finding means, known false-positive classes, the cheapest-first fix ladder, and the traps this project already hit. They are keyed to your cluster's kinds.",
+  "Edit formal/*.sv, or spec/spec.yaml's own 'formal: {depth}' key ONLY (M5: 'widen the induction depth' has to mean editing this field - depth is not a property-file concept - so this domain's scope explicitly includes it; nothing else in spec.yaml). A bounded-not-proven or cover_not_reached result names the depth reached - widen it, or fix the property itself, never loosen either to make the gate pass."
+ ],
+ "remediations": [
+  "<home>/.claude/skills/chip-flow/skills/vde/reference/remediations/cover_not_reached.md"
+ ],
+ "cluster": {
+  "file": null,
+  "module": null,
+  "kinds": [
+   "cover_not_reached"
+  ],
+  "checks": [
+   "sby-smtbmc"
+  ],
+  "severity": "error",
+  "count": 3,
+  "violations": [
+   {
+    "check": "formal",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "cover_not_reached",
+    "refs": [],
+    "msg": "cover point COVER_LOCK was not reached to depth 100 (spec.yaml formal.cover_depth) - if the state is reachable, raise formal.cover_depth (add it if absent) to at least the cycles its sequence needs; leave formal.depth at what the asserts need for induction - a deep prove depth makes k-induction infeasible",
+    "source": "sby-smtbmc",
+    "items": [
+     {
+      "msg": "cover point COVER_LOCK was not reached to depth 100 (spec.yaml formal.cover_depth) - if the state is reachable, raise formal.cover_depth (add it if absent) to at least the cycles its sequence needs; leave formal.depth at what the asserts need for induction - a deep prove depth makes k-induction infeasible",
+      "file": null,
+      "line": null
+     }
+    ],
+    "depth": 100
+   },
+   {
+    "check": "formal",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "cover_not_reached",
+    "refs": [],
+    "msg": "cover point COVER_LOCK_DROP was not reached to depth 100 (spec.yaml formal.cover_depth) - if the state is reachable, raise formal.cover_depth (add it if absent) to at least the cycles its sequence needs; leave formal.depth at what the asserts need for induction - a deep prove depth makes k-induction infeasible",
+    "source": "sby-smtbmc",
+    "items": [
+     {
+      "msg": "cover point COVER_LOCK_DROP was not reached to depth 100 (spec.yaml formal.cover_depth) - if the state is reachable, raise formal.cover_depth (add it if absent) to at least the cycles its sequence needs; leave formal.depth at what the asserts need for induction - a deep prove depth makes k-induction infeasible",
+      "file": null,
+      "line": null
+     }
+    ],
+    "depth": 100
+   },
+   {
+    "check": "formal",
+    "severity": "error",
+    "file": null,
+    "module": null,
+    "line": null,
+    "kind": "cover_not_reached",
+    "refs": [],
+    "msg": "cover point COVER_PRE_PERIOD was not reached to depth 100 (spec.yaml formal.cover_depth) - if the state is reachable, raise formal.cover_depth (add it if absent) to at least the cycles its sequence needs; leave formal.depth at what the asserts need for induction - a deep prove depth makes k-induction infeasible",
+    "source": "sby-smtbmc",
+    "items": [
+     {
+      "msg": "cover point COVER_PRE_PERIOD was not reached to depth 100 (spec.yaml formal.cover_depth) - if the state is reachable, raise formal.cover_depth (add it if absent) to at least the cycles its sequence needs; leave formal.depth at what the asserts need for induction - a deep prove depth makes k-induction infeasible",
+      "file": null,
+      "line": null
+     }
+    ],
+    "depth": 100
+   }
+  ]
+ },
+ "info_context": [
+  {
+   "file": null,
+   "module": null,
+   "kinds": [
+    "async_reset_cut_applied"
+   ],
+   "checks": [
+    "check_formal"
+   ],
+   "severity": "info",
+   "count": 2,
+   "violations": [
+    {
+     "check": "formal",
+     "severity": "info",
+     "file": null,
+     "module": null,
+     "line": null,
+     "kind": "async_reset_cut_applied",
+     "refs": [],
+     "msg": "formal model cuts the async reset of dut.u_pfd.pfd_ref_q ($adff): its ARST cone reads the cut flops' pre-reset values, not their Q (spec.yaml formal.async_reset_cuts, why: Approved by perms for Ihsan on his redirect, not his own ruling. Classic tri-state PFD: AND(up,dn) through two delay cells clears pfd_ref_q and pfd_fb_q asynchronously, a loop sby cannot model. Cut in the formal model only, RTL unchanged. The reset pulse and its width stay checked by the cocotb PFD tests and the cosim reset-width measurement (sim_pvt passed 2026-10-02).) - every verdict here is the settled zero-delay clear; the glitch and the reset pulse width stay with sim",
+     "source": "check_formal",
+     "items": [
+      {
+       "msg": "formal model cuts the async reset of dut.u_pfd.pfd_ref_q ($adff): its ARST cone reads the cut flops' pre-reset values, not their Q (spec.yaml formal.async_reset_cuts, why: Approved by perms for Ihsan on his redirect, not his own ruling. Classic tri-state PFD: AND(up,dn) through two delay cells clears pfd_ref_q and pfd_fb_q asynchronously, a loop sby cannot model. Cut in the formal model only, RTL unchanged. The reset pulse and its width stay checked by the cocotb PFD tests and the cosim reset-width measurement (sim_pvt passed 2026-10-02).) - every verdict here is the settled zero-delay clear; the glitch and the reset pulse width stay with sim",
+       "file": null,
+       "line": null
+      }
+     ],
+     "signal": "dut.u_pfd.pfd_ref_q"
+    },
+    {
+     "check": "formal",
+     "severity": "info",
+     "file": null,
+     "module": null,
+     "line": null,
+     "kind": "async_reset_cut_applied",
+     "refs": [],
+     "msg": "formal model cuts the async reset of dut.u_pfd.pfd_fb_q ($adff): its ARST cone reads the cut flops' pre-reset values, not their Q (spec.yaml formal.async_reset_cuts, why: Approved by perms for Ihsan on his redirect, not his own ruling. Classic tri-state PFD: AND(up,dn) through two delay cells clears pfd_ref_q and pfd_fb_q asynchronously, a loop sby cannot model. Cut in the formal model only, RTL unchanged. The reset pulse and its width stay checked by the cocotb PFD tests and the cosim reset-width measurement (sim_pvt passed 2026-10-02).) - every verdict here is the settled zero-delay clear; the glitch and the reset pulse width stay with sim",
+     "source": "check_formal",
+     "items": [
+      {
+       "msg": "formal model cuts the async reset of dut.u_pfd.pfd_fb_q ($adff): its ARST cone reads the cut flops' pre-reset values, not their Q (spec.yaml formal.async_reset_cuts, why: Approved by perms for Ihsan on his redirect, not his own ruling. Classic tri-state PFD: AND(up,dn) through two delay cells clears pfd_ref_q and pfd_fb_q asynchronously, a loop sby cannot model. Cut in the formal model only, RTL unchanged. The reset pulse and its width stay checked by the cocotb PFD tests and the cosim reset-width measurement (sim_pvt passed 2026-10-02).) - every verdict here is the settled zero-delay clear; the glitch and the reset pulse width stay with sim",
+       "file": null,
+       "line": null
+      }
+     ],
+     "signal": "dut.u_pfd.pfd_fb_q"
+    }
+   ]
+  }
+ ],
+ "artifacts": {
+  "workspace": "blocks/pll/digital",
+  "spec": "blocks/pll/digital/spec/spec.yaml"
+ },
+ "scope": "fix ONLY the findings in `cluster`; `info_context` (same gate, below its failing severity) is background only, never its own fix target; do not touch unrelated files; re-run the failed gate when done"
+}

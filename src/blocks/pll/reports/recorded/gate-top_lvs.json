@@ -1,0 +1,50 @@
+{
+ "script": "gate",
+ "gate": "top_lvs",
+ "phase": "P3",
+ "tool": "top_lvs",
+ "input_digest": "dir_text:8ae650c021c191a89ade0c9ea0ba2b6014a68c7f58c4acec7876be8529038e38",
+ "status": "pass",
+ "criteria": {
+  "fail_severities": [
+   "error"
+  ],
+  "max_count": 0
+ },
+ "counts": {
+  "total": 0,
+  "by_severity": {},
+  "by_source": {}
+ },
+ "failing_count": 0,
+ "failing": [],
+ "violations": [],
+ "facts": {
+  "top": "tt_um_ihsan_sa_pll",
+  "matched": true,
+  "final": "Circuits match uniquely.",
+  "macro_devices_extracted": {
+   "fet": 191,
+   "cap": 13,
+   "res": 22
+  },
+  "macro_devices_wanted": {
+   "fet": 130,
+   "res": 4,
+   "cap": 13
+  },
+  "report": "log/top_lvs/top_lvs.rpt"
+ },
+ "inputs_at_start": {
+  "top_gds": "dir_text:8ae650c021c191a89ade0c9ea0ba2b6014a68c7f58c4acec7876be8529038e38",
+  "top_spec": "json_canonical:06bd81544efed874943e93d3dae6a02fc121e6e7ff8398ccf8027ecf04373941",
+  "top_macros": "dir_text:dda030f43473cd2d07ba41b352f2579038b6af51831a016bde75b5221b834b0e",
+  "top_pnl": "dir_text:fb1da7534469d80015006341ce999fc5c8ce8f553619df3ecb892889f259a8a0",
+  "pdk_version": "text_eol:ee54c0e187106d2fbaa73699eb7e3089aadba8c9b9d587458e8feac0942b2dd2",
+  "pdk_magic": "dir_text:bb3dc892a68f0253f6cd043a405d7983abc93e0f57633146709166d8ea0c3604",
+  "pdk_netgen": "dir_text:8164f65bb7d1bef6e27af4c13b1c6ede50973cec7aec482556abb23881aceb04"
+ },
+ "strength_at_start": 0,
+ "recorded_ts": "2026-12-01T12:01:22",
+ "attempts": 15
+}

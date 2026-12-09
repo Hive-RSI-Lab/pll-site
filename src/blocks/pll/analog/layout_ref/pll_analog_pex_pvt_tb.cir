@@ -1,0 +1,260 @@
+* pll_analog_pex_pvt_tb.cir - the post-layout bench at every corner the
+* spec scores. pll_analog_pex_tb.cir is the pex_sim gate's own bench, typical
+* only (the gate fills in {pdk}/{extracted} and runs it at tt_27c); this is
+* the same bench with the corner left open, in sim_run's double-brace token form,
+* so layout/pex_pvt.py can run it through the engine's sim_run at each
+* corner of spec_sweep() with {{NETLIST}} = the extracted, parasitic-
+* annotated netlist of a fresh magic extraction of this run's own GDS.
+*
+* Measures and bounds (sidecar .bounds.json = spec.yaml post_layout_bounds,
+* each scoped to the corners the spec scores that measure at):
+*  - icp_up_code00_ua, icp_dn_code00_ua: pump UP source / DN sink, code 00,
+*    vctrl at vdd/2 (every corner).
+*  - vco_kvco_mhz_per_v = (f(vdd-0.3) - f(0.3)) / (vdd-0.6) (every corner).
+*  - vco_fmax_tt_mhz = f(vdd-0.3) (tt_27c only, as in the spec).
+*  - ol_pm_pn16_nopad_pvt_deg: the loop's phase margin at P*N = 16, no
+*    pad (every corner), pll_analog_ol_tb.cir's definition on the extracted
+*    netlist: PM = 90 + arg Z(fc), |H(fc)| = Icp Kvco |Z| / (2 pi fc 16) = 1,
+*    with Icp = the mean of the two pump currents above, Kvco = the mean
+*    slope above (the running ring's, see START-UP KICK) and Z = v(vctrl)
+*    for a 1 A AC current into vctrl, both pump inputs low, ring node r1
+*    held at 0 V through rhold (1 Ohm in the ac, 1 TOhm in the trans): the
+*    ac's op leaves the ring on its balance point, an unstable equilibrium
+*    whose right-half-plane pole couples into vctrl through MN_V2I; on the
+*    MOS-cap layout it gave Z a negative real part and a -67 deg 'margin'
+*    at ss_125c_vm10. A stopped ring loads vctrl as a running one does (the
+*    V2I gate). vctrl's DC
+*    point (vdd/2) set through lfeed (1 nH in the transients, 1 GH in the
+*    ac: open at 1 kHz and up). Added 2026-10-30: Kvco's floor stands in
+*    for the loop's stability, and at ff_pss the post-layout mean slope is
+*    under it while this margin is not (spec.md, revision 2026-10-30).
+* Printed and not bounded post-layout (the spec has no post-layout bound for
+* them): vco_f_hi_mhz = f(vdd-0.3) at every corner, vco_f_lo_mhz = f(0.3)
+* and vco_f_vdd_mhz = f at vctrl = vdd, the ceiling the pre-layout
+* vco_fmax_ff_mhz bounds to 150..370 MHz.
+*
+* Everything that scaled with the 3.3 V supply in pll_analog_pex_tb.cir
+* scales with vddp here: the logic-high inputs, the vdd/2 threshold, the
+* top of the tuning range (vhi = vdd-0.3) and the slow-end ramp (vhi down to
+* 0.3 V). START-UP KICK: 200 uA for 1 ns (200 fC) into ring node r1 at
+* t = 1 ns of every tran, a large-signal start that throws r1 to a rail. The
+* extraction keeps r1 by name because the generator labels r1..r5 (non-pin,
+* metal3 drawing). The pre-layout benches kick r1 with 1 fC, the stand-in
+* for device noise, and pll_analog_pex_tb.cir kicks vctrl through a pin; on
+* the extracted netlist each left the ring on its DC balance point at 11-12
+* of the 31 corners (the vp10, ff and pss ones; at tt_27c_vp10, vctrl = vdd-
+* 0.3 V the 1 fC kick decays to +-25 mV within 10 ns): post-layout that
+* point is locally stable there, where pre-layout it is not. The ring still
+* starts there from a large signal - from pll_en rising with no kick at all,
+* as on silicon, and from this kick - and runs at the same limit cycle
+* either way. What this bench measures is that running ring. Whether it
+* starts from enable is pll_analog_pex_start_tb.cir's question (2026-10-29,
+* extracted layout): at vctrl = vdd-0.3 V it does at all 31 corners; at
+* vctrl = 0.3 V it does not at ff_125c or tt_125c (all three supplies
+* each, 2026-10-30).
+* PUMP: the pre-layout cp bench and pll_analog_pex_tb.cir read the pump
+* currents from an operating point with the input held high. Here the
+* pumps are switched on in a tran, the way the PFD switches them. (Until
+* 2026-10-30 the extracted reference also had a second stable state at
+* ss_m40c_vm10, start-up never released, Icp 168 uA, that an op could land
+* on; MN_ST at l = 4 um removed it, see the netlist's start-up note.)
+* Frequency is f = (n-1)/(t(rise n) - t(rise 1)) over vdd/2 crossings after
+* the settle time. SETTLE: at the top of the range and at vctrl = vdd that
+* is 100 ns, over up to 30 periods to 250 ns. Until 2026-10-30 it was 10 ns
+* over 8 periods to 45 ns, while the bias, which starts from the op with
+* the ring on its balance point, still settles to the running ring's
+* currents: 10..45 ns read 4-8 % under the 100..250 ns value (tt_27c 212 vs
+* 218 MHz, ff_pss 118 vs 127), and the 3 % wobble around it is the
+* ring's ripple on the bias, which the longer average takes out; a stalled ring (< 2 rises) prints f = 0, and then Kvco
+* prints 0 too (a slope between a stalled end and a live one is not a
+* Kvco), so it fails its bound instead of passing on fhi alone. The slow
+* end runs to 1 us (pex_tb: 650 ns) so the slowest pre-layout corner
+* (~7 MHz at ss_125c_vp10) still gives 4 rises after its settle time.
+* sim_timeout_s: 1800
+
+.include '{{PDK}}/libs.tech/ngspice/design.spice'
+.lib '{{PDK}}/libs.tech/ngspice/sm141064.spice' {{CORNER}}
+.lib '{{PDK}}/libs.tech/ngspice/sm141064.spice' {{RES_CORNER}}
+.lib '{{PDK}}/libs.tech/ngspice/sm141064.spice' {{MIM_CORNER}}
+* the loop filter's MOS caps: the PDK's cap_nmos_03v3_b (sm141064.spice, .lib
+* moscap), written in charge form. The PDK's C(v) = A*(cvar1 + cvar2*tanh(cvar3*v
+* + cvar4)) as a voltage-dependent C makes the transient step collapse ("timestep
+* too small" on its current probe) at most corners on the extracted netlist;
+* Q(v), its integral, is the same device and holds (pex tt_27c: Icp 18.52 vs
+* 18.52 uA, Kvco 72.67 vs 72.66 MHz/V, fmax 203.31 vs 203.29 MHz against the
+* PDK form under Gear). Its corner factor follows the MIM corner's
+* (mim_corner_2p0ff: 1 / 1.1 ss / 0.9 ff, as moscap_<corner> sets it).
+.param cap_nmos_03v3_b_corner=mim_corner_2p0ff
+.subckt cap_nmos_03v3_b 1 2 c_length=1e-6 c_width=1e-6 dtemp=0
+.param cvar1=0.002458 cvar2=0.001533 cvar3=1.515152 cvar4=0.560606
+* ln(cosh(x)) written |x| + ln(1+exp(-2|x|)) - ln 2, the same function: cosh
+* overflowed on a wild Newton iterate in the op search ('Error: -10030.2 out
+* of range for cosh', which the engine reads as an ngspice error; ff_27c_vm10).
+C1 1 2 q='cap_nmos_03v3_b_corner*c_length*c_width*(cvar1*v(1,2)+cvar2/cvar3*(abs(cvar3*v(1,2)+cvar4)+ln(1+exp(-2*abs(cvar3*v(1,2)+cvar4)))-ln(2)))'
+.ends cap_nmos_03v3_b
+.include '{{NETLIST}}'
+{{SIZING}}
+
+.temp {{TEMP_C}}
+.param vddp={{VDD}}
+.csparam vddp={vddp}
+.csparam vmid={vddp/2}
+.csparam vhi={vddp-0.3}
+
+vdd_src  vdd      0 dc {vddp}
+vss_src  vss      0 dc 0
+ven      pll_en   0 dc {vddp}
+vup      pfd_up   0 dc 0 pulse(0 {vddp} 10n 1n 1n 300n 1)
+vdn      pfd_dn   0 dc 0 pulse(0 {vddp} 320n 1n 1n 300n 1)
+vt0      cp_trim0 0 dc 0
+vt1      cp_trim1 0 dc 0
+vvc      vfd      vr dc {vddp/2}
+lfeed    vfd      vctrl 1n
+iac      0        vctrl dc 0 ac 1
+* the ring held for the ac only (rhold 1 Ohm there, 1 TOhm in the trans)
+rhold    xdut.r1  vrh 1e12
+vrh      vrh      0 dc 0
+vramp    vr       0 dc 0 pulse(0 0 20n 100n 100n 1 1)
+cload2   vco_div2 0 30f
+xdut vco_div2 pfd_up pfd_dn pll_en cp_trim0 cp_trim1 vctrl bias_ref vdd vss pll_analog
+ikick    0        xdut.r1 pulse(0 200u 1n 50p 50p 1n 1)
+* OP START: vfilt (between R1 and the MOS-cap C1, a DC open) starts its op
+* search at vctrl's DC point. On the 2026-11-04 extraction (R_V2I 43 um,
+* MN_CL 50/1 um) the search from 0 V failed every step at ff_27c (singular
+* matrix on an R1 segment) and only the transient op converged; with this
+* nodeset true gmin stepping converges and the measures match to 0.05%
+* (Kvco 93.05 vs 93.11 MHz/V, PM 43.78 vs 43.82 deg).
+.nodeset v(xdut.vfilt)={vddp/2}
+
+.control
+set noaskquit
+* --- pump currents, code 00, vctrl = vdd/2: UP alone 10..310 ns, DN alone
+* 320..620 ns, each the mean of i(vvc) over its last 200 ns (the ring runs
+* meanwhile, and its ripple on the bias averages out over ~40 periods), in
+* a tran from the all-off operating point (see PUMP above)
+tran 1n 630n 0 1n
+set tp = $curplot
+meas tran iupa avg i(vvc) from=110n to=310n
+meas tran idna avg i(vvc) from=420n to=620n
+let x = iupa*1e6
+set iup = "$&x"
+let x = -idna*1e6
+set idn = "$&x"
+destroy $tp
+alter @vup[pulse] = [ 0 0 10n 1n 1n 300n 1 ]
+alter @vdn[pulse] = [ 0 0 320n 1n 1n 300n 1 ]
+* --- VCO frequency: top of the tuning range, bottom (ramped down from the
+* top with the ring running), and vctrl = vdd
+setplot new
+set rp = $curplot
+let fhi = 0
+let flo = 0
+let fvd = 0
+let vramp_lo = 0.3 - vhi
+foreach pt 0 1 2
+  if $pt eq 0
+    alter vvc dc = $&vhi
+    set tsx = "20p"
+    set tex = "250n"
+    set tdx = "100n"
+    set nmx = "31"
+  end
+  if $pt eq 1
+    alter vvc dc = $&vhi
+    alter @vramp[pulse] = [ 0 $&vramp_lo 20n 100n 100n 1 1 ]
+    set tsx = "250p"
+    set tex = "1000n"
+    set tdx = "200n"
+    set nmx = "5"
+  end
+  if $pt eq 2
+    alter @vramp[pulse] = [ 0 0 20n 100n 100n 1 1 ]
+    alter vvc dc = $&vddp
+    set tsx = "20p"
+    set tex = "250n"
+    set tdx = "100n"
+    set nmx = "31"
+  end
+  tran $tsx $tex 0 $tsx
+  set tp = $curplot
+  let nx = length(time)
+  let nx1 = nx - 1
+  let nx2 = nx - 2
+  let hv = (v(xdut.vco_out) gt vmid)
+  let late = time[0,$&nx2] gt $tdx
+  let nrise = mean(((hv[1,$&nx1] - hv[0,$&nx2]) gt 0.5) and late)*length(late)
+  let fk = 0
+  let nmax = $nmx
+  if nrise ge 2
+    let nr = nrise
+    if nr gt nmax
+      let nr = nmax
+    end
+    meas tran tra when v(xdut.vco_out)=$&vmid rise=1 td=$tdx
+    meas tran trb when v(xdut.vco_out)=$&vmid rise=$&nr td=$tdx
+    let fk = (nr - 1)/(trb - tra)
+  end
+  set fks = "$&fk"
+  setplot $rp
+  if $pt eq 0
+    let fhi = $fks
+  end
+  if $pt eq 1
+    let flo = $fks
+  end
+  if $pt eq 2
+    let fvd = $fks
+  end
+  destroy $tp
+end
+let kv = (fhi - flo)/(vhi - 0.3)/1e6
+if (fhi eq 0) or (flo eq 0)
+  let kv = 0
+end
+* --- loop phase margin, P*N = 16, no pad (see the header); Kvco <= 0 or
+* |H| never crossing 1 prints nothing, a missing measure
+set pmok = "0"
+if kv gt 0
+  set kvh = "$&kv"
+  alter @vramp[pulse] = [ 0 0 20n 100n 100n 1 1 ]
+  alter vvc dc = $&vmid
+  alter lfeed = 1e9
+  alter rhold = 1
+  ac dec 50 1k 100meg
+  set ap = $curplot
+  let zp = 180/pi*ph(v(vctrl))
+  let fr = real(frequency)
+  let h16 = ($iup + $idn)/2*1e-6 * $kvh*1e6 * mag(v(vctrl)) / (2*pi*fr*16)
+  let fc16 = 0
+  meas ac fc16 when h16=1 fall=1
+  if fc16 gt 0
+    meas ac pz16 find zp at=$&fc16
+    let x = 90 + pz16
+    set pms = "$&x"
+    set pmok = "1"
+  end
+  setplot $rp
+  destroy $ap
+end
+let fhm = fhi/1e6
+let flm = flo/1e6
+let fvm = fvd/1e6
+set kvs = "$&kv"
+set fhs = "$&fhm"
+set fls = "$&flm"
+set fvs = "$&fvm"
+echo
+echo "  Measurements for Transient Analysis (pll_analog_pex_pvt_tb, computed in .control)"
+echo "icp_up_code00_ua = $iup"
+echo "icp_dn_code00_ua = $idn"
+echo "vco_kvco_mhz_per_v = $kvs"
+echo "vco_fmax_tt_mhz = $fhs"
+echo "vco_f_hi_mhz = $fhs"
+echo "vco_f_lo_mhz = $fls"
+echo "vco_f_vdd_mhz = $fvs"
+if $pmok eq 1
+  echo "ol_pm_pn16_nopad_pvt_deg = $pms"
+end
+echo
+.endc
+.end

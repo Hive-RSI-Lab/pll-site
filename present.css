@@ -92,3 +92,18 @@ main.wide .pv-doc figcaption,.pv-doc figcaption{margin:6px 0 0;max-width:none;fo
 /* shown pictures: drawn figures and photos sit under the bullets, the transistor sheets stay folded */
 .pv-doc figure.fg.pv-shown,.pv-doc .pv-blk-b>figure.pv-sch,.pv-doc .pv-part-b>figure.pv-sch{margin:12px 0 14px}
 .pv-doc figure.fg.pv-shown figcaption,.pv-doc figure.pv-sch figcaption{color:var(--muted,#666);font-size:.88em;margin-top:4px}
+
+/* cue chains (::: chain): what led to what, boxes joined by arrows; the top rule's colour says the kind */
+.pv-chain-w{margin-top:14px}
+.pv-ch-t{font-size:12.5px;color:var(--ink2);margin-bottom:5px!important}
+.pv-chain{display:flex;align-items:stretch}
+.pv-ch-n{flex:1 1 0;min-width:0;padding:5px 9px 7px;border:1px solid var(--line);border-top:3px solid var(--ink2);border-radius:6px;font-size:13.5px;line-height:1.35;overflow-wrap:anywhere}
+.pv-ch-k{display:block;font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}
+.pv-ch-n[data-k=problem]{border-top-color:var(--bad)}.pv-ch-n[data-k=problem] .pv-ch-k{color:var(--bad)}
+.pv-ch-n[data-k=fix]{border-top-color:var(--link)}.pv-ch-n[data-k=fix] .pv-ch-k{color:var(--link)}
+.pv-ch-n[data-k=cost],.pv-ch-n[data-k=open]{border-top-color:var(--warn)}.pv-ch-n[data-k=cost] .pv-ch-k,.pv-ch-n[data-k=open] .pv-ch-k{color:var(--warn)}
+.pv-ch-n[data-k=result]{border-top-color:var(--good)}.pv-ch-n[data-k=result] .pv-ch-k{color:var(--good)}
+.pv-ch-n[data-k=next]{border-style:dashed;border-top-style:solid}
+.pv-ch-a{align-self:center;flex:none;padding:0 4px;color:var(--ink2);font-size:15px}
+@media(max-width:700px){.pv-chain{flex-direction:column}.pv-ch-n{flex:none}.pv-ch-a{align-self:flex-start;padding:1px 0 1px 18px;line-height:1.2;font-size:0}.pv-ch-a::after{content:"↓";font-size:15px}}
+@media print{.pv-ch-n{break-inside:avoid}}

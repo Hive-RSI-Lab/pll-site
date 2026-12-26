@@ -2,12 +2,13 @@
 <title>Verification flow · PLL</title><link rel="icon" href="data:,"><style>
 :root{--bg:#fff;--fg:#1d1d1f;--dim:#6b6b70;--line:#e3e3e6;--soft:#f5f5f7;--grid:#ececef;
 --s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--s5:#ee7fac;--s6:#008a17;
---good:#0aac23;--warn:#fbb315;--serious:#f18a59;--crit:#dc3c3d;--open:#8a8a90;color-scheme:light dark}
+--good:#0aac23;--warn:#fbb315;--serious:#f18a59;--crit:#dc3c3d;--open:#8a8a90;--under:#8c8c8c;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{--bg:#191919;--fg:#ececec;--dim:#a0a0a6;--line:#333336;--soft:#232325;--grid:#2a2a2d;
---s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--s6:#0aac23}}
+--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--s6:#0aac23;--under:#8a8a8a}}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
-a{color:var(--s1)}main{max-width:1000px;margin:0 auto;padding:8px 20px 60px}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--under);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{text-decoration-color:currentColor}
+main{max-width:1000px;margin:0 auto;padding:8px 20px 60px}
 .hd{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:8px 20px;background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
 .hd .home{font-weight:600;text-decoration:none;color:var(--fg)}
 button{font:inherit;font-size:13px;background:var(--soft);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:3px 10px;cursor:pointer;margin-left:6px}

@@ -1,14 +1,19 @@
-:root{--bg:#fcfcfb;--panel:#f4f3ef;--ink:#0b0b0b;--ink2:#52514e;--line:#dddcd5;--link:#1c5fb0;--c1:#2a78d6;--c2:#eb6834;--c3:#1baf7a;--c4:#eda100;--good:#0a7a50;--bad:#b3261e;--warn:#8a5a00;--code:#f4f3ef;color-scheme:light dark}
-@media(prefers-color-scheme:dark){:root{--bg:#1a1a19;--panel:#242422;--ink:#f0efec;--ink2:#c3c2b7;--line:#3a3a37;--link:#7db4f5;--c1:#3987e5;--c2:#d95926;--c3:#199e70;--c4:#c98500;--good:#55c596;--bad:#f0877f;--warn:#e0b050;--code:#242422}}
+:root{--bg:#fcfcfb;--panel:#f4f3ef;--ink:#0b0b0b;--ink2:#52514e;--line:#dddcd5;--link:#1c5fb0;--under:#8c8c8c;--c1:#2a78d6;--c2:#eb6834;--c3:#1baf7a;--c4:#eda100;--good:#0a7a50;--bad:#b3261e;--warn:#8a5a00;--code:#f4f3ef;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#1a1a19;--panel:#242422;--ink:#f0efec;--ink2:#c3c2b7;--line:#3a3a37;--link:#7db4f5;--under:#8a8a8a;--c1:#3987e5;--c2:#d95926;--c3:#199e70;--c4:#c98500;--good:#55c596;--bad:#f0877f;--warn:#e0b050;--code:#242422}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
-a{color:var(--link)}
+/* links keep the text's colour, with a thin grey underline. --link is only for marks in charts and diagrams. */
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--under);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{text-decoration-color:currentColor}
+svg a{text-decoration:none}
+/* the file list is all links, so its paths have no line until you point at one; a path with nothing to open is grey */
+#t td:first-child a:not(:hover){text-decoration:none}
 main p,main li,main td{overflow-wrap:anywhere}
 header.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px;display:flex;flex-wrap:wrap;gap:4px 22px;align-items:baseline}
 header.top a{text-decoration:none;color:var(--ink2)}
 header.top a.home{color:var(--ink);font-weight:700;margin-right:6px}
 header.top nav{display:flex;flex-wrap:wrap;gap:4px 22px}
-header.top .g{display:flex;gap:12px;align-items:baseline;padding-left:12px;border-left:1px solid var(--line)}
+header.top .g{display:flex;flex-wrap:wrap;gap:0 12px;align-items:baseline;padding-left:12px;border-left:1px solid var(--line)}
 header.top .g i{font-style:normal;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2);opacity:.75}
 header.top a:hover{color:var(--ink)}
 header.top a.on{color:var(--ink);font-weight:600;border-bottom:2px solid var(--ink)}

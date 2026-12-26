@@ -3,11 +3,10 @@
 .dbar{display:none}
 .deck{max-width:1100px;margin:0 auto;padding:16px}
 .sw{margin:0 0 28px}
-.slide{--bg:#fcfcfb;--panel:#f4f3ef;--ink:#0b0b0b;--ink2:#52514e;--line:#dddcd5;--link:#1c5fb0;--c1:#2a78d6;--c2:#eb6834;--c3:#1baf7a;--good:#0a7a50;--bad:#b3261e;--warn:#8a5a00;--code:#f4f3ef;
+.slide{--bg:#fcfcfb;--panel:#f4f3ef;--ink:#0b0b0b;--ink2:#52514e;--line:#dddcd5;--link:#1c5fb0;--under:#8c8c8c;--c1:#2a78d6;--c2:#eb6834;--c3:#1baf7a;--good:#0a7a50;--bad:#b3261e;--warn:#8a5a00;--code:#f4f3ef;
   color-scheme:light;container-type:inline-size;aspect-ratio:16/9;width:100%;box-sizing:border-box;position:relative;overflow:hidden;
   background:var(--bg);color:var(--ink);border:1px solid var(--line);box-shadow:0 1px 6px rgba(0,0,0,.14)}
 .sin{position:absolute;inset:0;padding:3cqw 4cqw 2cqw;display:flex;flex-direction:column;font-size:1.55cqw;line-height:1.38}
-.sin a{color:var(--link)}
 .sh{display:flex;align-items:flex-start;justify-content:space-between;gap:2cqw;border-bottom:.18cqw solid var(--ink);padding-bottom:.8cqw;margin-bottom:1.5cqw}
 .sh h2{margin:0;padding:0;border:0;font-size:2.6cqw;line-height:1.15;font-weight:700;letter-spacing:-.01em}
 .first .sh h2{font-size:3.6cqw}
